@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="2026-11-28 先进反应堆每日文献阅读：X-MOL 英文文献与维普中文文献双语摘要、核心观点、创新点、不足和未来方向。">
+  <meta name="theme-color" content="#071827">
+  <title>2026-11-28 先进反应堆文献阅读</title>
+  <style>
+    :root{--ink:#e8f4f5;--muted:#93aeb5;--bg:#04111c;--panel:#0a2030;--line:#173c4d;--cyan:#59d9df;--blue:#3b82f6;--gold:#f6c85f;--paper:#f4fbfa;--dark:#08202c}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 82% -5%,#123c50 0,transparent 36%),var(--bg);color:var(--ink);font:15px/1.75 Inter,"PingFang SC","Microsoft YaHei",sans-serif}
+    a{color:inherit} .shell{width:min(1180px,calc(100% - 32px));margin:auto}
+    .hero{padding:72px 0 48px;border-bottom:1px solid var(--line)} .eyebrow{color:var(--cyan);font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    h1{font-size:clamp(36px,6vw,70px);line-height:1.05;max-width:900px;margin:14px 0 20px;letter-spacing:-.04em} .lede{max-width:760px;color:#bcd0d4;font-size:18px}
+    .stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px} .stat strong{font-size:30px;display:block;color:white} .stat span{color:var(--muted)}
+    .toolbar{position:sticky;top:0;z-index:9;background:rgba(4,17,28,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .toolbar .shell{display:flex;gap:10px;align-items:center;padding:12px 0;flex-wrap:wrap} button,.search{border:1px solid var(--line);background:#0b2434;color:var(--ink);border-radius:999px;padding:10px 15px;font:inherit}
+    button{cursor:pointer;font-weight:700} button.active{background:var(--cyan);color:#032029;border-color:var(--cyan)} .share{margin-left:auto;background:transparent}
+    .search{min-width:240px;flex:1;outline:none} .search:focus{border-color:var(--cyan)}
+    main{padding:36px 0 80px} .paper-card{background:var(--paper);color:var(--dark);border-radius:18px;padding:26px;margin:0 0 20px;box-shadow:0 10px 35px rgba(0,0,0,.18)}
+    .paper-head{display:grid;grid-template-columns:58px 1fr;gap:16px} .number{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--dark);color:var(--cyan);font-weight:900}
+    h2{font-size:24px;line-height:1.35;margin:8px 0 4px} .title-en{color:#4b6269;font-family:Georgia,serif;font-size:16px;margin:0 0 5px} .meta{color:#5f747b;margin:5px 0;font-size:13px}
+    .chips{display:flex;gap:7px;flex-wrap:wrap} .chips span{background:#dceff0;color:#155362;border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700}
+    .analysis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0} .analysis-grid section{background:white;border:1px solid #d9e8e8;border-radius:12px;padding:15px 18px}
+    h3{margin:0 0 7px;font-size:15px;color:#0c6170} ul{margin:0;padding-left:20px} li+li{margin-top:5px} .muted{color:#657a80}
+    .parameter-alert{border-left:4px solid var(--gold);background:#fff5d9;padding:10px 13px;margin:12px 0;border-radius:0 8px 8px 0}
+    .glossary{margin:22px 0;padding:18px;border:1px solid #c9dfdd;border-radius:14px;background:#edf8f6} .glossary>h3{font-size:17px;margin-bottom:12px} .term-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px} .term{background:white;border:1px solid #d7e7e5;border-radius:10px;padding:13px 14px} .term h4{margin:0 0 7px;color:#0a6470;font-size:15px} .term h4 small{display:block;color:#668087;font-weight:500;font-size:12px;margin-top:2px} .term p{margin:5px 0;font-size:14px} .term .context{color:#536c73} .term .context b{color:#0a6470;margin-right:4px}
+    .research{margin:54px 0 0;padding-top:42px;border-top:1px solid var(--line)} .research>h2{font-size:clamp(30px,5vw,48px);color:white;margin:8px 0} .research-lede{max-width:900px;color:#bed1d5;font-size:17px} .opportunity{margin:18px 0;padding:24px;background:#0b2434;border:1px solid #1c4c5f;border-radius:18px} .opportunity-head{display:flex;gap:14px;align-items:center} .opportunity-head span{flex:none;background:var(--gold);color:#352a08;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:900} .opportunity-head h3{margin:0;color:white;font-size:22px} .opportunity-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px} .opportunity-grid section{background:#102d3e;border-radius:12px;padding:15px 18px} .opportunity h4{color:var(--cyan);margin:0 0 7px} .opportunity p,.opportunity li{color:#c3d6da} .opportunity details{border-top-color:#1d4a5c} .evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px} .research-note{color:#91abb1;font-size:13px;margin-top:18px} .web-research{border-top-color:var(--cyan)} .web-opportunity{border-color:#287489} .priority-change{margin:12px 0 0;color:#9fd4d9!important} .priority-change b{color:var(--gold);margin-right:6px} .source-list{padding-left:21px} .source-list li{margin-bottom:12px} .source-list a{color:var(--cyan);font-weight:800;text-decoration:none} .source-list p{margin:3px 0 0}
+    details{border-top:1px solid #cfdfdf;margin-top:18px;padding-top:14px} summary{cursor:pointer;color:#116978;font-weight:800} .abstracts{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding-top:15px} .abstracts p{margin:0;text-align:justify}
+    footer{display:flex;gap:14px;align-items:center;border-top:1px solid #cfdfdf;margin-top:18px;padding-top:13px;color:#64777c;font-size:13px} footer a{font-weight:800;color:#0b697a;text-decoration:none} footer span{margin-left:auto}
+    .method{margin-top:42px;border:1px solid var(--line);border-radius:14px;padding:22px;color:#b8cdd1} .empty{display:none;text-align:center;padding:70px 0;color:var(--muted)}
+    @media(max-width:720px){.hero{padding-top:46px}.shell{width:min(100% - 22px,1180px)}.share{margin-left:0}.search{order:3;flex-basis:100%}.paper-card{padding:18px}.paper-head{grid-template-columns:1fr}.number{width:38px;height:38px}.analysis-grid,.abstracts,.opportunity-grid,.evidence-grid{grid-template-columns:1fr}footer{flex-wrap:wrap}footer span{margin-left:0;width:100%}}
+    @media print{.toolbar{display:none}body{background:white;color:#111}.hero{color:#111}.paper-card{box-shadow:none;border:1px solid #bbb;break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <header class="hero"><div class="shell"><div class="eyebrow">Daily Reactor Literature Brief</div><h1>先进反应堆<br>每日文献阅读</h1><p class="lede">聚焦地面动力堆、热管堆、气冷堆、燃料碎片/碎片床与核—热—力多物理场耦合，面向反应堆热工安全及 ANSYS 热工结构仿真的中英文摘要研读。</p><div class="stats"><div class="stat"><strong>2026-11-28</strong><span>本期日期</span></div><div class="stat"><strong>4</strong><span>X-MOL 英文文献</span></div><div class="stat"><strong>3</strong><span>维普中文文献</span></div></div></div></header>
+  <nav class="toolbar"><div class="shell"><button class="active" data-filter="all">全部 7</button><button data-filter="xmol">X-MOL 4</button><button data-filter="cqvip">维普 3</button><input class="search" id="search" placeholder="搜索题目、方向、期刊或作者" aria-label="搜索文献"><button class="share" id="share">分享本页</button></div></nav>
+  <main class="shell"><aside class="method">2026-11-28日期归档。本批于2026-12-02实际采集并审读。X-MOL英文近30天未读回溯4篇。维普中文3篇，其中2026年刊1篇，较早方法基线2篇。距最低目标尚差英文6篇、中文4篇。较早中文基线单独标明刊年和用途，不计当期新增目标。</aside><div id="papers">
+    <article class="paper-card" data-source="xmol" data-search="水冷反应堆腔室冷却试验段的翅片作用 numerical modelling of the heated section in a rccs experimental facility 余热排出 nuclear engineering and design · 2026-11-20 · p.f. niemand, c.g. du toit 余热排出 rccs  反应堆腔室冷却系统。 余热排出">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>余热排出</span><span>余热排出</span></div>
+          <h2>水冷反应堆腔室冷却试验段的翅片作用</h2>
+          <p class="title-en">Numerical modelling of the heated section in a RCCS experimental facility</p>
+          <p class="meta">Nuclear Engineering and Design · 2026-11-20 · P.F. Niemand, C.G. du Toit</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>三根上升管的腔内模型中，翅片配置约55.47%热量经翅片传入水侧；去翅后管壁受热更均匀。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>三根上升管的腔内模型中，翅片配置约55.47%热量经翅片传入水侧。</li></ul></section>
+        <section><h3>不足</h3><ul><li>去翅是虚拟改型，不能从传热份额直接推出系统移热能力。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>Fluent耦合辐射与对流，检查分区热流和能量守恒，以试验壁温留出验证。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>RCCS</h4><p>反应堆腔室冷却系统。</p><p class="context"><b>本文语境</b> 余热排出</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>反应堆腔体冷却系统（RCCS）用于移除反应堆腔体内的衰变热。为了获得许可，该系统与反应堆的其他部分一起进行模拟。实验装置可用于测量拟议的RCCS设计。威斯康星大学麦迪逊分校建造了一套RCCS实验装置。该装置采用水冷式RCCS设计的缩小版，通过三根上升管进行散热。这三根上升管通过钢翅片连接，将反应堆腔体分隔成前后腔。本研究重点在于对加热段前后腔体内的流动和传热进行数值模拟。研究考虑了辐射传热和总传热、速度矢量、温度分布以及对流换热系数。此外，还模拟了一个假设模型，在该模型中省略了钢翅片，从而评估了翅片的影响。在带翅片的配置中，翅片贡献了立管内水传递热量的55.47%，立管前壁贡献了38.54%，立管后壁贡献了6.08%。在不带翅片的配置中，立管前壁贡献了53.51%的传热，立管后壁贡献了46.49%。因此，在不带翅片的配置中，立管的加热更加均匀。研究发现，在带翅片的配置中，立管内的部分流动在立管中段由混合对流转变为自由对流，而在不带翅片的配置中，立管内的流动始终保持混合对流状态。</p></div>
+          <div><h3>English abstract</h3><p lang="en">The reactor cavity cooling system (RCCS) removes decay heat from the reactor cavity. This system is simulated along with the rest of the reactor for licencing purposes. Experimental facilities provide measurements of proposed RCCS designs. An RCCS experimental facility was constructed at the University of Wisconsin (Madison). This facility consisted of a scaled down version of a water-cooled RCCS design, with the heat removal occurring by means of three riser tubes. The three riser tubes were connected by steel fins dividing the reactor cavity into front and back cavities. The present study focused on the numerical modelling of the flow and heat transfer in the front and back cavities of the heated section. The radiation and total heat transfer, velocity vectors, temperature profiles and the convection heat transfer coefficients were considered. A hypothetical model was also simulated in which the steel fins were omitted and, in this way, evaluate the effects of the fins. In the finned configuration the fins contributed 55.47% of the heat transferred to the water in the riser tubes, the front sides of the riser tubes 38.54% and the back sides of the riser tubes 6.08%. In the configuration without fins the front sides of the riser tubes contributed 53.51% of the heat transferred to the water and the back sides of the riser tubes 46.49%. In the configuration without fins the riser tubes were therefore heated more uniformly. In the finned configuration it was found that parts of the flow in the riser tube transitioned from mixed convection to free convection halfway up the riser tubes, whilst in the case of the configuration without fins the flow in the riser tubes remained in the mixed convection regime.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2126892741830127616" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.nucengdes.2026.115341" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2126892741830127616" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="vver-1200高燃耗实心与环形燃料性能 assessment of vver-1200 fuel behavior at high burnup using the fuelsim code 燃料热机械 progress in nuclear energy · 2026-11-24 · mahmoud y. hawary, sarah m. khalil, mohamed hassan 燃料热机械 pie  辐照后检验。 燃料热机械">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>燃料热机械</span><span>燃料热机械</span></div>
+          <h2>VVER-1200高燃耗实心与环形燃料性能</h2>
+          <p class="title-en">Assessment of VVER-1200 fuel behavior at high burnup using the FUELSIM code</p>
+          <p class="meta">Progress in Nuclear Energy · 2026-11-24 · Mahmoud Y. Hawary, Sarah M. Khalil, Mohamed Hassan</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>FUELSIM以已有辐照后检验和程序为参照；环形燃料算例中心低约20–30 K，寿期末裂变气体释放高约12%、内压高近1 MPa。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>FUELSIM以已有辐照后检验和程序为参照。</li></ul></section>
+        <section><h3>不足</h3><ul><li>VVER-1200为拓展算例，E110以Zircaloy-4替代，摘要指出输入受限。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>Mechanical分开比较几何和材料替代误差，压力与热源用独立数据约束。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>PIE</h4><p>辐照后检验。</p><p class="context"><b>本文语境</b> 燃料热机械</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>准确预测VVER-1200燃料棒的热力学和裂变气体行为对于评估高燃耗下的燃料性能至关重要。本研究采用FUELSIM/MOD0程序模拟并预测了两种不同芯块设计（实心芯块和环形芯块）的VVER-1200燃料棒的稳态热机械行为。为了验证FUELSIM的有效性，本研究使用了辐照后检验（PIE）数据以及FRAPCON-3和TRANSURANUS等成熟模拟程序的预测结果，这些模拟程序适用于压水堆（PWR）和水-水动力反应堆（VVER）类型的燃料。对于压水堆的基准测试，预测的寿命末期（EOL）平均燃耗（40.47 MWd/kgU）与实测值（42 MWd/kgU）的偏差在3%以内。对于 VVER-1000 基准燃料，预测的平均燃耗与 PIE 数据的偏差在 0.2% 以内，与其他模拟代码（例如 TRANSURANUS 和 TOPRA-2）相当或更优。这些结果验证了 FUELSIM 作为一款可靠的稳态模拟工具，并支持将其扩展到 VVER-1200 燃料。在正常运行和高燃耗条件下，将该代码应用于两种 VVER-1200 设计方案，结果表明燃料芯块几何形状对热力学和裂变气体释放 (FGR) 行为的影响各不相同；环形设计在中心线处的温度比实心设计低约 20-30 K，但其末期 FGR 高约 12%，燃料棒内部压力高近 1 MPa。然而，有限的输入数据以及使用锆-4 替代材料代替 E110 (Zr-1%Nb) 包壳，导致某些参数存在偏差，凸显了继续改进和扩展验证 FUELSIM 及其数据库的必要性。对于瞬态或意外运行条件以及混合氧化物（MOX）燃料等先进燃料，这种需求显得尤为迫切。总而言之，FUELSIM 为核燃料建模领域的研究和工程应用提供了一个快速、灵活的平台。</p></div>
+          <div><h3>English abstract</h3><p lang="en">Accurate prediction of the thermomechanical and fission gas behavior of VVER-1200 fuel rods is essential for evaluating fuel performance at high burnup. In this work, FUELSIM/MOD0 code is used to simulate and predict the steady state thermomechanical behavior of the VVER-1200 fuel rods with two different pellet designs, i.e. solid and annular. For benchmarking FUELSIM, post-irradiation examination (PIE) data were used along with predictions of well-established simulation codes such as FRAPCON-3 and TRANSURANUS; for pressurized water reactor (PWR)- and water-water energetic reactor (VVER)-type fuels. For the PWR benchmark, predicted end-of-life (EOL) average burnup (40.47 MWd/kgU) agreed with the measured value (42 MWd/kgU) to within 3%. For the VVER-1000 benchmark, predicted average burnup matched PIE data to within 0.2%, comparable to or better than other simulation codes such as TRANSURANUS and TOPRA-2. These results validate FUELSIM as a reliable steady-state tool and support its extension to VVER-1200 fuel. Applying the code to both VVER-1200 designs under normal-operation, high-burnup conditions showed that pellet geometry has nuanced effects on thermomechanical and fission gas release (FGR) behavior; the annular design ran roughly 20-30 K cooler at the centerline but exhibited about 12% higher EOL FGR and nearly 1 MPa higher rod internal pressure than the solid design. However, limited input data and the use of a Zircaloy-4 surrogate for the E110 (Zr-1%Nb) cladding introduce discrepancies in certain parameters, highlighting the need for continued refinement and extended validation for FUELSIM and its libraries. This need becomes more critical for transient or accidental operational conditions and advanced fuels, such as mixed-oxide (MOX) fuels. Overall, FUELSIM offers a rapid, adaptable platform for both research and engineering applications in nuclear fuel modeling.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2126906373024526336" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.pnucene.2026.106711" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2126906373024526336" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="u₃si₂燃料孔隙率的机器学习代理 machine learning-based surrogate modeling for fast prediction of porosity evolution in u3si2 nuclear fuel 燃料材料与代理 nuclear engineering and design · 2026-11-25 · jie chen, guangliang yang, xun lan, zhenhai liu, zhipeng sun, yong xin, yong lu 燃料材料与代理 嵌套分组验证  同一轨迹样本作为整体划分。 燃料材料与代理">
+      <header class="paper-head">
+        <span class="number">03</span>
+        <div>
+          <div class="chips"><span>燃料材料与代理</span><span>燃料材料与代理</span></div>
+          <h2>U₃Si₂燃料孔隙率的机器学习代理</h2>
+          <p class="title-en">Machine learning-based surrogate modeling for fast prediction of porosity evolution in U3Si2 nuclear fuel</p>
+          <p class="meta">Nuclear Engineering and Design · 2026-11-25 · Jie Chen, Guangliang Yang, Xun Lan, Zhenhai Liu, Zhipeng Sun, Yong Xin, Yong Lu</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>相场数据313条轨迹做嵌套分组验证，MLP的汇总R²为0.9962，RMSE为0.5518个百分点。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>相场数据313条轨迹做嵌套分组验证，MLP的汇总R²为0.9962，RMSE为0.5518个百分点。</li></ul></section>
+        <section><h3>不足</h3><ul><li>标签来自相场，SHAP解释代理贡献，工程耦合尚待实施和验证。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>将孔隙演化代理向宏观燃料性能模型集成。</li></ul><b>分析推导</b><ul><li>用独立工况数据先校核孔隙率，再比较其对导热与温度的影响。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>嵌套分组验证</h4><p>同一轨迹样本作为整体划分。</p><p class="context"><b>本文语境</b> 燃料材料与代理</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>为了支持对耐事故铀硅化物燃料中模拟辐照诱导孔隙率演化的快速评估，本研究开发了多场耦合相场模拟的机器学习代理模型。该相场模型生成了一个涵盖所研究温度和裂变率条件的微观结构数据集，并将其用作模型训练和评估的参考。本研究系统地对四种代表性算法的预测性能进行了基准测试：随机森林（RF）、基于直方图的梯度提升（HGBoost）、极限梯度提升（XGBoost）和多层感知器（MLP）。在包含五个外折叠和三个内折叠的嵌套分组感知评估中，MLP 在所有外折叠中均被选中，并取得了较高的外折叠 R² 值。2 孔隙率的均方根误差 (RMSE) 为 0.5518 个百分点，误差为 0.9962 个百分点。对最终多层感知器 (MLP) 进行的 SHapley 附加解释 (SHAP) 分析表明，在所考察的样本子集中，燃耗和温度是预测孔隙率的最大贡献因素。这些归因描述的是模型行为，而非独立的物理因果关系。该代理模型能够在所代表的模拟条件下快速预测相场孔隙率。建议将其与宏观燃料性能计算相结合，作为未来的耦合途径，这需要在工程应用之前进行实施和验证。</p></div>
+          <div><h3>English abstract</h3><p lang="en">To support rapid evaluation of simulated irradiation-induced porosity evolution in uranium silicide accident-tolerant fuel, this study develops a machine-learning surrogate of multi-field coupled phase-field simulations. A microstructural dataset covering the examined temperature and fission-rate conditions was generated from the phase-field model and used as the reference for surrogate training and assessment. The predictive performance of four representative algorithms was systematically benchmarked: Random Forest (RF), Histogram-based Gradient Boosting (HGBoost), Extreme Gradient Boosting (XGBoost), and Multilayer Perceptron (MLP). In nested group-aware assessment with five outer folds and three inner folds on 313 development trajectories, the MLP was selected in every outer fold and achieved pooled outer-fold R2 = 0.9962 and RMSE = 0.5518 percentage points of porosity. SHapley Additive exPlanations (SHAP) analysis of the final MLP identified burnup and temperature as the largest contributors to predicted porosity in the examined sample subset. These attributions describe model behavior rather than independent physical causality. The surrogate provides rapid predictions of phase-field porosity within the represented simulation conditions. Integration with macroscopic fuel-performance calculations is proposed as a future coupling pathway, requiring implementation and validation before engineering use.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2126892739112218624" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.nucengdes.2026.115335" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2126892739112218624" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="铅铋固相控氧传质器的加热效应 numerical simulation of a heated mass exchanger with solid-phase oxygen control for liquid lead-bismuth eutectic 铅铋热工与材料 annals of nuclear energy · 2026-11-26 · jinyu yue, yang zhang, xian zeng, ziyi liang, qin wang 铅铋热工与材料 固相控氧  依靠固态含氧介质和液态铅铋之间的传质调节溶解氧。 铅铋热工与材料">
+      <header class="paper-head">
+        <span class="number">04</span>
+        <div>
+          <div class="chips"><span>铅铋热工与材料</span><span>铅铋热工与材料</span></div>
+          <h2>铅铋固相控氧传质器的加热效应</h2>
+          <p class="title-en">Numerical simulation of a heated mass exchanger with solid-phase oxygen control for liquid lead-bismuth eutectic</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-11-26 · Jinyu Yue, Yang Zhang, Xian Zeng, Ziyi Liang, Qin Wang</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>数值计算中加热功率、运行温度和反应接触面积与平均供氧率正相关，运动工况增强供氧。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>数值计算中加热功率、运行温度和反应接触面积与平均供氧率正相关，运动工况增强供氧。</li></ul></section>
+        <section><h3>不足</h3><ul><li>没有实测供氧和腐蚀率闭环，运动规律和适用范围须核对。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>Fluent分别校核传热和溶质传输，以控氧试验比较均值与局部缺氧。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>固相控氧</h4><p>依靠固态含氧介质和液态铅铋之间的传质调节溶解氧。</p><p class="context"><b>本文语境</b> 铅铋热工与材料</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>在铅铋共晶（LBE）体系中，氧浓度对结构材料的腐蚀具有显著影响。通过固相氧控制动态调节液态铅铋中溶解氧浓度，可以有效缓解材料腐蚀，其中传质换热器是实现固相氧控制的关键部件。本文创新性地设计了一种新型的固相氧控制加热式传质换热器。通过数值模拟，系统地研究了加热功率、工作温度和反应接触面积对其供氧性能的影响。此外，考虑到该传质换热器在海洋环境中的适用性，对比了其在运动和静态条件下的供氧特性。计算结果表明，加热功率、工作温度和反应接触面积均与平均供氧速率呈显著正相关，运动条件可以提高传质换热器的供氧性能。本研究可为铅铋快堆中固相氧控制装置的优化设计提供理论依据。</p></div>
+          <div><h3>English abstract</h3><p lang="en">In lead–bismuth eutectic (LBE) systems, the oxygen concentration has a significant effect on the corrosion of structural materials. Dynamic regulation of the dissolved oxygen concentration in liquid lead–bismuth via solid-phase oxygen control can effectively mitigate material corrosion, wherein the mass exchanger serves as a key component for achieving solid-state oxygen control. In this paper, a novel heated mass exchanger with solid-phase oxygen control is innovatively designed. Numerical simulations are performed to systematically investigate the effects of heating power, operating temperature, and reaction contact area on its oxygen-supply performance. In addition, taking advantage of the applicability of this mass exchanger in ocean environments, the oxygen-supply characteristics under motion condition are compared with that under static condition. The computational results indicate that heating power, operating temperature, and reaction contact area all exhibit a significantly positive correlation with the average oxygen-supply rate, the motion condition can enhance the oxygen supply performance of the mass exchanger. This study can provide a theoretical basis for the optimal design of solid-phase oxygen control devices in lead–bismuth fast reactors.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2126854647189876736" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.113068" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2126854647189876736" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="热管反应堆堆芯缩比模块瞬态特性分析  热管堆电加热瞬态 原子能科学技术 · 2021 · 孙兴昂 郭自翼 刘碧帆 周湛钊 柴翔
+sun xing’ang;guo ziyi;liu bifan;zhou zhanzhao;chai xiang(school of nuclear science and engineering,shanghai jiao tong university,shanghai 200240,china) 热管堆电加热瞬态 热惯性  由储热和传热共同决定的温度响应滞后。 热管堆电加热瞬态">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>热管堆电加热瞬态</span><span>热管堆电加热瞬态</span></div>
+          <h2>热管反应堆堆芯缩比模块瞬态特性分析</h2>
+          
+          <p class="meta">原子能科学技术 · 2021 · 孙兴昂 郭自翼 刘碧帆 周湛钊 柴翔
+SUN Xing’ang;GUO Ziyi;LIU Bifan;ZHOU Zhanzhao;CHAI Xiang(School of Nuclear Science and Engineering,Shanghai Jiao Tong University,Shanghai 200240,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>半物理平台用缩比模块测温并用点堆模型算输出功率，观察热容量引起的滞后及其工况依赖性。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>半物理平台用缩比模块测温并用点堆模型算输出功率，观察热容量引起的滞后及其工况依赖性。</li></ul></section>
+        <section><h3>不足</h3><ul><li>实测的是缩比模块温度，功率与反应性来自模型。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>分别用温度阶跃校准热容、热阻，保留另一工况验证。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>热惯性</h4><p>由储热和传热共同决定的温度响应滞后。</p><p class="context"><b>本文语境</b> 热管堆电加热瞬态</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>热管堆具有长寿期、高可靠性等优势,是当下空间核反应堆的研究焦点之一。为研究热管堆瞬态过程中的核热耦合现象,本文基于半物理仿真技术,搭建了针对热管反应堆堆芯缩比模块的核热耦合实验平台,通过实验模块测量了堆芯缩比模块的温度分布,在仿真模块中基于点堆模型计算了输出功率随时间的变化情况。通过耦合实验模块和仿真模块,探索了瞬态条件下堆芯缩比模块核热耦合特性,分析了引入不同初始反应性时堆芯温度、加热功率和剩余反应性的瞬态演变过程,揭示了系统热容量造成的温度迟滞变化效应,即热惯性现象。结果表明,堆芯缩比模块的热惯性随引入的初始反应性的增大及初始功率水平的增加而减小,且与基体材料的热扩散率呈反比。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7105678112" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7105678112" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="14英尺核燃料组件变形超声波测量技术及应用  燃料组件变形测量 核动力工程 · 2024 · 曾源 梁军 谢伟戎 王刚
+zeng yuan;liang jun;xie weirong;wang gang(taishan nuclear power joint venture co.,ltd.,jiangmen,guangdong,529200,china;suzhou nuclear power research institute co.,ltd.,shenzhen,guangdong,518000,china) 燃料组件变形测量 超声测距  利用传播时间计算探头与表面距离。 燃料组件变形测量">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>燃料组件变形测量</span><span>燃料组件变形测量</span></div>
+          <h2>14英尺核燃料组件变形超声波测量技术及应用</h2>
+          
+          <p class="meta">核动力工程 · 2024 · 曾源 梁军 谢伟戎 王刚
+Zeng Yuan;Liang Jun;Xie Weirong;Wang Gang(Taishan Nuclear Power Joint Venture Co.,Ltd.,Jiangmen,Guangdong,529200,China;Suzhou Nuclear Power Research Institute Co.,Ltd.,Shenzhen,Guangdong,518000,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>超声测距与图像处理给出卸料时全堆组件变形分布，外围组件循环末不同程度向外侧变形。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>超声测距与图像处理给出卸料时全堆组件变形分布，外围组件循环末不同程度向外侧变形。</li></ul></section>
+        <section><h3>不足</h3><ul><li>实际测量条件、姿态及分辨率决定可用于建模的精度。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>几何扫描输入壳模型验证最大弯曲和轴向分布。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>超声测距</h4><p>利用传播时间计算探头与表面距离。</p><p class="context"><b>本文语境</b> 燃料组件变形测量</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>为了解辐照后燃料组件变形情况,对换料设计优化、调整装料步序提供辅助手段,本测量技术利用超声波测距及后期的图像处理技术,能够在反应堆卸料期间快速测量燃料组件变形,并绘制全堆芯燃料组件变形分布情况。测量结果表明,同一机组循环末全堆芯燃料组件变形情况趋于一致,外围组件在循环末均不同程度朝反应堆外侧变形。本技术可为换料设计优化提供依据,避免落棒试验风险以及外围燃料组件格架磨损。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7113553484" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7113553484" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="窄矩形通道内液态铅铋换热特性研究  液态金属换热 核技术 · 2026 · 成正澳 赵鹏程 沈梦思
+cheng zheng&#x27;ao;zhao pengcheng;shen mengsi(school of nuclear science and technology,university of south china,hengyang 421000,china) 液态金属换热 prt  湍流动量扩散系数与湍流热扩散系数之比。 液态金属换热">
+      <header class="paper-head">
+        <span class="number">03</span>
+        <div>
+          <div class="chips"><span>液态金属换热</span><span>液态金属换热</span></div>
+          <h2>窄矩形通道内液态铅铋换热特性研究</h2>
+          
+          <p class="meta">核技术 · 2026 · 成正澳 赵鹏程 沈梦思
+CHENG Zheng&#x27;ao;ZHAO Pengcheng;SHEN Mengsi(School of Nuclear Science and Technology,University of South China,Hengyang 421000,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>Fluent窄矩形通道比较不同湍流与湍流普朗特数模型，推荐的组合相对经验Nu关系式误差在±10%内。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>Fluent窄矩形通道比较不同湍流与湍流普朗特数模型，推荐的组合相对经验Nu关系式误差在±10%内。</li></ul></section>
+        <section><h3>不足</h3><ul><li>以关联式作参考，超出几何及Re适用区间需要额外验证。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>在同一网格比较Prt敏感度与局部壁温，有独立测量后再迁移至板式通道。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 获取完整研究参数与对照工况后再判断是否复现。在同一网格比较Prt敏感度与局部壁温，有独立测量后再迁移至板式通道。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>Prt</h4><p>湍流动量扩散系数与湍流热扩散系数之比。</p><p class="context"><b>本文语境</b> 液态金属换热</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>窄矩形通道由于其紧凑的结构,具备良好的换热能力,可广泛运用于反应堆工程领域,液态铅铋合金(Lead-Bismuth Eutectic,LBE)为第四代液态金属反应堆候选冷却剂。相对于常规流体如水或空气,液态铅铋合金有着更小的普朗特数(Pr),其换热特性与常规流体有很大的不同,因此不能直接采用雷诺类比方法进行数值模拟。本文采用计算流体动力学(Computational Fluid Dynamics,CFD)软件Fluent对窄矩形通道内湍流流动开展数值模拟,并选用湍流普朗特数(Prt)模型对数值模型进行修正,将数值模拟的努塞尔数(Nu)结果与液态金属湍流换热关联式进行了对比,分析了不同湍流模型和湍流普朗特数模型的适用性。根据窄矩形通道内液态金属换热特性和湍流边界层结构分析,本文推荐湍流模型使用Standard k-ω或者Realizable k-ε模型,湍流普朗特数模型使用Cheng&amp;Tak模型,推荐模型组合计算的Nu数与经验关系式误差小于±10%;随着Prt的增大,温度边界层内对数区无量纲温度减小,温度边界层厚度减小。研究结果对准确模拟窄矩形通道内液态铅铋合金的湍流换热具有重要参考价值。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7202700059" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7202700059" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article></div><div class="empty" id="empty">没有找到匹配的文献。</div><aside class="method"><strong>阅读说明</strong><br>本页依据公开题录和摘要判断研究内容，提炼核心观点、创新点、不足与未来方向；“参数提醒”标出适合进一步下载全文并提取结构参数的文献。研究判断属于摘要证据上的分析推导，引用或开展工程分析前，请回到 DOI 或来源页面核对原文。<p>本轮检索X-MOL 544条候选，成功读取55篇详情，Crossref核对55篇DOI和题名，正式选入47篇。维普15组检索，读取60个详情，选入52篇。按DOI、规范题名和来源URL跨历史归档去重。研究判断以可见完整摘要及所列证据为依据。</p></aside></main>
+  <script>
+    const buttons=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('.paper-card')],search=document.querySelector('#search'),empty=document.querySelector('#empty');let filter='all';
+    function update(){const q=search.value.trim().toLowerCase();let shown=0;cards.forEach(c=>{const ok=(filter==='all'||c.dataset.source===filter)&&(!q||c.dataset.search.includes(q));c.hidden=!ok;if(ok)shown++});empty.style.display=shown?'none':'block'}
+    buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;update()}));search.addEventListener('input',update);
+    document.querySelector('#share').addEventListener('click',async()=>{const data={title:document.title,text:'先进反应堆每日文献阅读',url:location.href};if(navigator.share){await navigator.share(data)}else{await navigator.clipboard.writeText(location.href);const b=document.querySelector('#share');b.textContent='链接已复制';setTimeout(()=>b.textContent='分享本页',1800)}});
+  </script>
+</body></html>

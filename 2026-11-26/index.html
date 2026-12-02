@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="2026-11-26 先进反应堆每日文献阅读：X-MOL 英文文献与维普中文文献双语摘要、核心观点、创新点、不足和未来方向。">
+  <meta name="theme-color" content="#071827">
+  <title>2026-11-26 先进反应堆文献阅读</title>
+  <style>
+    :root{--ink:#e8f4f5;--muted:#93aeb5;--bg:#04111c;--panel:#0a2030;--line:#173c4d;--cyan:#59d9df;--blue:#3b82f6;--gold:#f6c85f;--paper:#f4fbfa;--dark:#08202c}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 82% -5%,#123c50 0,transparent 36%),var(--bg);color:var(--ink);font:15px/1.75 Inter,"PingFang SC","Microsoft YaHei",sans-serif}
+    a{color:inherit} .shell{width:min(1180px,calc(100% - 32px));margin:auto}
+    .hero{padding:72px 0 48px;border-bottom:1px solid var(--line)} .eyebrow{color:var(--cyan);font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    h1{font-size:clamp(36px,6vw,70px);line-height:1.05;max-width:900px;margin:14px 0 20px;letter-spacing:-.04em} .lede{max-width:760px;color:#bcd0d4;font-size:18px}
+    .stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px} .stat strong{font-size:30px;display:block;color:white} .stat span{color:var(--muted)}
+    .toolbar{position:sticky;top:0;z-index:9;background:rgba(4,17,28,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .toolbar .shell{display:flex;gap:10px;align-items:center;padding:12px 0;flex-wrap:wrap} button,.search{border:1px solid var(--line);background:#0b2434;color:var(--ink);border-radius:999px;padding:10px 15px;font:inherit}
+    button{cursor:pointer;font-weight:700} button.active{background:var(--cyan);color:#032029;border-color:var(--cyan)} .share{margin-left:auto;background:transparent}
+    .search{min-width:240px;flex:1;outline:none} .search:focus{border-color:var(--cyan)}
+    main{padding:36px 0 80px} .paper-card{background:var(--paper);color:var(--dark);border-radius:18px;padding:26px;margin:0 0 20px;box-shadow:0 10px 35px rgba(0,0,0,.18)}
+    .paper-head{display:grid;grid-template-columns:58px 1fr;gap:16px} .number{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--dark);color:var(--cyan);font-weight:900}
+    h2{font-size:24px;line-height:1.35;margin:8px 0 4px} .title-en{color:#4b6269;font-family:Georgia,serif;font-size:16px;margin:0 0 5px} .meta{color:#5f747b;margin:5px 0;font-size:13px}
+    .chips{display:flex;gap:7px;flex-wrap:wrap} .chips span{background:#dceff0;color:#155362;border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700}
+    .analysis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0} .analysis-grid section{background:white;border:1px solid #d9e8e8;border-radius:12px;padding:15px 18px}
+    h3{margin:0 0 7px;font-size:15px;color:#0c6170} ul{margin:0;padding-left:20px} li+li{margin-top:5px} .muted{color:#657a80}
+    .parameter-alert{border-left:4px solid var(--gold);background:#fff5d9;padding:10px 13px;margin:12px 0;border-radius:0 8px 8px 0}
+    .glossary{margin:22px 0;padding:18px;border:1px solid #c9dfdd;border-radius:14px;background:#edf8f6} .glossary>h3{font-size:17px;margin-bottom:12px} .term-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px} .term{background:white;border:1px solid #d7e7e5;border-radius:10px;padding:13px 14px} .term h4{margin:0 0 7px;color:#0a6470;font-size:15px} .term h4 small{display:block;color:#668087;font-weight:500;font-size:12px;margin-top:2px} .term p{margin:5px 0;font-size:14px} .term .context{color:#536c73} .term .context b{color:#0a6470;margin-right:4px}
+    .research{margin:54px 0 0;padding-top:42px;border-top:1px solid var(--line)} .research>h2{font-size:clamp(30px,5vw,48px);color:white;margin:8px 0} .research-lede{max-width:900px;color:#bed1d5;font-size:17px} .opportunity{margin:18px 0;padding:24px;background:#0b2434;border:1px solid #1c4c5f;border-radius:18px} .opportunity-head{display:flex;gap:14px;align-items:center} .opportunity-head span{flex:none;background:var(--gold);color:#352a08;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:900} .opportunity-head h3{margin:0;color:white;font-size:22px} .opportunity-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px} .opportunity-grid section{background:#102d3e;border-radius:12px;padding:15px 18px} .opportunity h4{color:var(--cyan);margin:0 0 7px} .opportunity p,.opportunity li{color:#c3d6da} .opportunity details{border-top-color:#1d4a5c} .evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px} .research-note{color:#91abb1;font-size:13px;margin-top:18px} .web-research{border-top-color:var(--cyan)} .web-opportunity{border-color:#287489} .priority-change{margin:12px 0 0;color:#9fd4d9!important} .priority-change b{color:var(--gold);margin-right:6px} .source-list{padding-left:21px} .source-list li{margin-bottom:12px} .source-list a{color:var(--cyan);font-weight:800;text-decoration:none} .source-list p{margin:3px 0 0}
+    details{border-top:1px solid #cfdfdf;margin-top:18px;padding-top:14px} summary{cursor:pointer;color:#116978;font-weight:800} .abstracts{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding-top:15px} .abstracts p{margin:0;text-align:justify}
+    footer{display:flex;gap:14px;align-items:center;border-top:1px solid #cfdfdf;margin-top:18px;padding-top:13px;color:#64777c;font-size:13px} footer a{font-weight:800;color:#0b697a;text-decoration:none} footer span{margin-left:auto}
+    .method{margin-top:42px;border:1px solid var(--line);border-radius:14px;padding:22px;color:#b8cdd1} .empty{display:none;text-align:center;padding:70px 0;color:var(--muted)}
+    @media(max-width:720px){.hero{padding-top:46px}.shell{width:min(100% - 22px,1180px)}.share{margin-left:0}.search{order:3;flex-basis:100%}.paper-card{padding:18px}.paper-head{grid-template-columns:1fr}.number{width:38px;height:38px}.analysis-grid,.abstracts,.opportunity-grid,.evidence-grid{grid-template-columns:1fr}footer{flex-wrap:wrap}footer span{margin-left:0;width:100%}}
+    @media print{.toolbar{display:none}body{background:white;color:#111}.hero{color:#111}.paper-card{box-shadow:none;border:1px solid #bbb;break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <header class="hero"><div class="shell"><div class="eyebrow">Daily Reactor Literature Brief</div><h1>先进反应堆<br>每日文献阅读</h1><p class="lede">聚焦地面动力堆、热管堆、气冷堆、燃料碎片/碎片床与核—热—力多物理场耦合，面向反应堆热工安全及 ANSYS 热工结构仿真的中英文摘要研读。</p><div class="stats"><div class="stat"><strong>2026-11-26</strong><span>本期日期</span></div><div class="stat"><strong>4</strong><span>X-MOL 英文文献</span></div><div class="stat"><strong>3</strong><span>维普中文文献</span></div></div></div></header>
+  <nav class="toolbar"><div class="shell"><button class="active" data-filter="all">全部 7</button><button data-filter="xmol">X-MOL 4</button><button data-filter="cqvip">维普 3</button><input class="search" id="search" placeholder="搜索题目、方向、期刊或作者" aria-label="搜索文献"><button class="share" id="share">分享本页</button></div></nav>
+  <main class="shell"><aside class="method">2026-11-26日期归档。本批于2026-12-02实际采集并审读。X-MOL英文近30天未读回溯4篇。维普中文3篇，其中2026年刊1篇，较早方法基线2篇。距最低目标尚差英文6篇、中文4篇。较早中文基线单独标明刊年和用途，不计当期新增目标。</aside><div id="papers">
+    <article class="paper-card" data-source="xmol" data-search="高温气冷堆控制棒永磁涡流缓速器 analysis of structural parameter effects on a permanent magnet eddy current retarder in htgr 控制棒与结构 annals of nuclear energy · 2026-11-19 · hongyu wu, he yan, yujie dong, xingzhong diao 控制棒与结构 涡流缓速  相对运动诱发涡电流并产生反向转矩。 控制棒与结构">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>控制棒与结构</span><span>控制棒与结构</span></div>
+          <h2>高温气冷堆控制棒永磁涡流缓速器</h2>
+          <p class="title-en">Analysis of structural parameter effects on a permanent magnet eddy current retarder in HTGR</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-11-19 · Hongyu Wu, He Yan, Yujie Dong, Xingzhong Diao</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>用经试验验证的有限元模型做转矩敏感性，优化体积约减37%、磁体材料体积约减53%，保持所评价转矩—转速特性。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>用经试验验证的有限元模型做转矩敏感性，优化体积约减37%、磁体材料体积约减53%，保持所评价转矩—转速特性。</li></ul></section>
+        <section><h3>不足</h3><ul><li>静态转矩特性不能替代完整落棒瞬态验证；摘要未指定软件。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>用Maxwell或同类电磁程序生成转矩曲线，Mechanical或动力学程序验证下落减速与温升。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>涡流缓速</h4><p>相对运动诱发涡电流并产生反向转矩。</p><p class="context"><b>本文语境</b> 控制棒与结构</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>永磁涡流减速器（PMECR）是高温气冷堆（HTGR）控制棒系统中的关键限速部件。为了研究结构参数对PMECR转矩-转速特性的影响，本文建立了有限元仿真模型并进行了实验验证。基于该模型，分析了参数敏感性，并利用仿真数据构建了转矩与关键结构参数之间的映射模型。随后，提出了一种将该映射模型与遗传算法相结合的优化框架，以最小化器件体积。结果表明，转矩对气隙长度和磁体尺寸最为敏感。结构参数主要通过调节磁场强度或涡流强度来影响转矩；然而，过大的涡流强度虽然可以提高转矩，但会降低转矩-转速跟踪特性。通过本文提出的框架优化得到的结构，在不影响转矩-转速特性的前提下，实现了约37%的体积缩减和约53%的永磁体体积缩减。所提出的框架为工程应用中 PMECR 的结构设计提供了一种高效实用的方法。</p></div>
+          <div><h3>English abstract</h3><p lang="en">The permanent magnet eddy current retarder (PMECR) serves as a critical speed-limiting component in the control rod system of the high temperature gas-cooled reactor (HTGR). To investigate the structural parameter effects on the torque-speed characteristics of the PMECR, a finite-element simulation model was established and experimentally validated. Based on this model, parametric sensitivity was analyzed, and a mapping model relating torque to key structural parameters was constructed from simulation data. An optimization framework integrating this mapping model with a genetic algorithm was then proposed to minimize device volume. Results show that torque is most sensitive to the air gap length and magnet dimensions. Structural parameters affect torque primarily by modulating the magnetic field strength or eddy-current intensity; however, excessive eddy-current intensity, while enhancing torque, deteriorates the torque-speed following characteristic. The optimized structure obtained via the proposed framework achieves a volume reduction of approximately 37% and a permanent magnet volume reduction of about 53%, without compromising the torque-speed characteristics. The proposed framework provides an efficient and practical approach for the structural design of PMECRs in engineering applications.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2125677980786372608" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.113029" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2125677980786372608" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="核级阀门湍动能热点随开度与压力迁移 energy response and migration of dangerous cross sections in nuclear-grade special valves under variable operating conditions 流致载荷与结构 annals of nuclear energy · 2026-11-23 · xiongtao lv, yufeng su, fuqiang chen 流致载荷与结构 tke  湍流动能。 流致载荷与结构">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>流致载荷与结构</span><span>流致载荷与结构</span></div>
+          <h2>核级阀门湍动能热点随开度与压力迁移</h2>
+          <p class="title-en">Energy response and migration of dangerous cross sections in nuclear-grade special valves under variable operating conditions</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-11-23 · Xiongtao Lv, Yufeng Su, Fuqiang Chen</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>瞬态可压缩有限体积计算显示，全开时随进口压力增加最大时均TKE截面下移约150 mm；随开度改变先下移后回移。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>瞬态可压缩有限体积计算显示，全开时随进口压力增加最大时均TKE截面下移约150 mm。</li></ul></section>
+        <section><h3>不足</h3><ul><li>作者定义的危险截面是时均TKE最大截面，机械应力和疲劳危险位置需独立确定。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>Fluent输出壁面压力谱，Mechanical校核模态和应变测点，比较TKE与载荷危险位置。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>TKE</h4><p>湍流动能。</p><p class="context"><b>本文语境</b> 流致载荷与结构</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>核级特殊阀门面临的一个关键挑战是危险截面会随运行工况而变化，这使得监测位置的选择变得复杂。本文将危险截面定义为具有最高时间平均湍动能（TKE）的截面。射流穿透深度和峰值TKE位置如何随入口压力和阀门开度变化尚不清楚。为了解决这个问题，我们进行了可压缩流的瞬态有限体积模拟，以获得30个监测平面上的TKE、涡量大小、马赫数和静压的流向剖面。在不同的模拟系列中，入口总压从0.14 MPa变化到0.26 MPa，阀门开度从20%变化到100%。首先，在全开状态下，增加入口压力会使高马赫数区域向下游延伸，并将危险截面向下游移动约150 mm，从19号平面移动到32号平面。在 0.23 MPa 时，湍动能 (TKE) 和涡量均在 31 号平面达到峰值，该平面也是压力序列中观测到最高 TKE 的位置。其次，在入口总表压固定为 0.14 MPa 的情况下，随着阀门开度的增加，危险截面先向下游移动，然后向上游移动。在 40% 开度时，TKE 峰值出现在涡量最大值下游约 50 mm 处，且高 TKE 值延伸至下游多个截面。这些发现确定了可用于进一步评估不同工况下流动诱导载荷的候选截面。</p></div>
+          <div><h3>English abstract</h3><p lang="en">A key challenge in nuclear-grade special valves is that the dangerous cross section shifts with operating conditions, complicating the selection of monitoring locations. Here, the dangerous cross section is defined as the section with the highest time-averaged turbulent kinetic energy (TKE). How jet penetration and the location of peak TKE vary with inlet pressure and valve opening remains unclear. To address this, transient finite-volume simulations of compressible flow were performed to obtain streamwise profiles of TKE, vorticity magnitude, Mach number, and static gauge pressure at 30 monitoring planes. The inlet total gauge pressure was varied from 0.14 to 0.26 MPa and the valve opening from 20 % to 100 % in separate simulation series. First, at full opening, increasing inlet pressure extended the high Mach number region downstream and shifted the dangerous cross section approximately 150 mm downstream, from Plane-19 to Plane-32. At 0.23 MPa, both TKE and vorticity magnitude peaked at Plane-31, where the highest TKE in the pressure series was observed. Second, the dangerous cross section shifted downstream and then moved upstream as valve opening increased at a fixed inlet total gauge pressure of 0.14 MPa. At 40 % opening, the TKE peak occurred approximately 50 mm downstream of the vorticity maximum, and elevated TKE extended across several downstream sections. These findings identify candidate sections for further assessment of flow-induced loading under variable operating conditions.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2125687479379177472" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.113052" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2125687479379177472" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="transuranus对快堆mox燃料实验的评估 assessment of the transuranus fuel performance code against a batch of fr-mox experiments 燃料热机械 nuclear engineering and design · 2026-11-25 · a. formosi, d. jaramillo-sierra, p. aragón, g. grasso, m. gherardi, p. van uffelen 燃料热机械 jog  包壳内壁附近形成的燃料—包壳界面反应层。 燃料热机械">
+      <header class="paper-head">
+        <span class="number">03</span>
+        <div>
+          <div class="chips"><span>燃料热机械</span><span>燃料热机械</span></div>
+          <h2>TRANSURANUS对快堆MOX燃料实验的评估</h2>
+          <p class="title-en">Assessment of the TRANSURANUS fuel performance code against a batch of FR-MOX experiments</p>
+          <p class="meta">Nuclear Engineering and Design · 2026-11-25 · A. Formosi, D. Jaramillo-Sierra, P. Aragón, G. Grasso, M. Gherardi, P. Van Uffelen</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>比较Superfact-1等四组实验的尺寸、间隙、裂变气体及压力，并对B5D-2熔区面积和起熔功率作对照。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>比较Superfact-1等四组实验的尺寸、间隙、裂变气体及压力，并对B5D-2熔区面积和起熔功率作对照。</li></ul></section>
+        <section><h3>不足</h3><ul><li>EGIFE属独立程序对比；仍需改进JOG、燃料迁移和气体行为。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>完善高燃耗下接合氧化物生成、燃料迁移及裂变气体释放模型。</li></ul><b>分析推导</b><ul><li>Mechanical用公开几何和温边界做间隙导热及热膨胀验证，分开治理本构与接触误差。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>JOG</h4><p>包壳内壁附近形成的燃料—包壳界面反应层。</p><p class="context"><b>本文语境</b> 燃料热机械</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>本文利用国际原子能机构协调研究项目“快堆燃料材料”中收集的四个快堆混合氧化物燃料数据集，对TRANSURANUS燃料性能代码进行了综合评估：Superfact-1、FBTR MOX、Joyo B5D-2系列和Santenay。在先前工作中进行的独立效应评估之后，TRANSURANUS代码模拟中选择了MOX燃料热力学性质的标准选项。计算得到的燃料燃耗、燃料和包壳直径、燃料堆伸长率、燃料重构直径、间隙尺寸、裂变气体释放（FGR）和内压等量与实验值进行了比较。此外，还计算了B5D-2系列实验的熔融面积分数和熔化功率，结果与实验数据吻合良好。EGIFE基准测试结合参考燃料性能代码和GERMINAL结果，为Superfact-1、FBTR、B5D-2和Santenay案例研究提供了独立的代码间评估。本文给出了温度、燃料-包壳间隙直径和间隙电导率等一些性能指标随辐照时间变化的数值结果。分析结果表明，可以进一步改进代码，例如引入联合氧化物生成（JOG）模型、模拟燃料-包壳界面裂变产物层的形成、建立MOX燃料的特定重定位模型以及研究裂变气体行为，这些内容将在国际原子能机构即将开展的联合研究项目中予以考虑。</p></div>
+          <div><h3>English abstract</h3><p lang="en">An integral assessment of the TRANSURANUS fuel performance code was carried out against four fast-reactor mixed-oxide fuel datasets gathered within the IAEA Coordinated Research Project Fuel Materials for Fast Reactors: Superfact-1, FBTR MOX, Joyo B5D-2 series and Santenay. A standard option for the thermomechanical properties of MOX fuel was selected for the simulations with the TRANSURANUS code after a separate-effects assessment conducted in previous work. Calculated quantities such as fuel burnup, fuel and clad diameters, fuel stack elongation, fuel restructuring diameters, gap size, fission gas release (FGR) and internal pressure were compared with the experimental values. The molten area fraction and power-to-melt were also computed for the B5D-2 series experiments showing good agreement with the experimental data. The EGIFE benchmark with reference fuel performance codes and GERMINAL results provide an independent code-to-code assessment for Superfact-1, FBTR, B5D-2 and Santenay case studies. Numerical results are presented for some figures of merit, such as temperature, fuel-to-clad gap diameter and gap conductance as functions of irradiation time. The analysis enables to suggest further code improvements such as the implementation of a model for Joint Oxyde Gaine (JOG) formation, the development of a fission product layer at the fuel-clad interface, specific relocation model for MOX and fission gas behaviour to be considered in the frame of the upcoming coordinated research project of the IAEA.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2126892747060424704" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.nucengdes.2026.115356" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2126892747060424704" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="ss304点蚀的moose相场模型与实验 development of moose-based phase field model for pitting corrosion of ss304: numerical verification and experimental validation 材料与腐蚀 progress in nuclear energy · 2026-11-26 · pilhyeon ju, kwanil chae, nakkyu chae, samuel park, richard i. foster, kyoungdoc kim, sungyeol choi 材料与腐蚀 相场  以连续变量追踪腐蚀前沿。 材料与腐蚀">
+      <header class="paper-head">
+        <span class="number">04</span>
+        <div>
+          <div class="chips"><span>材料与腐蚀</span><span>材料与腐蚀</span></div>
+          <h2>SS304点蚀的MOOSE相场模型与实验</h2>
+          <p class="title-en">Development of MOOSE-based phase field model for pitting corrosion of SS304: Numerical verification and experimental validation</p>
+          <p class="meta">Progress in Nuclear Energy · 2026-11-26 · Pilhyeon Ju, Kwanil Chae, Nakkyu Chae, Samuel Park, Richard I. Foster, Kyoungdoc Kim, Sungyeol Choi</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>有限元相场给出蚀坑深度、离子浓度和电势，并和COMSOL对照；SS304线材实验用于参数标定和温度效应验证。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>有限元相场给出蚀坑深度、离子浓度和电势，并和COMSOL对照。</li></ul></section>
+        <section><h3>不足</h3><ul><li>COMSOL比较属于数值校核，线材试验的环境与几何约束迁移到容器须重新验证。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>ANSYS用实测蚀坑轮廓对照等效减薄的局部应力；按温度留出蚀坑增长数据。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>相场</h4><p>以连续变量追踪腐蚀前沿。</p><p class="context"><b>本文语境</b> 材料与腐蚀</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>为确保乏核燃料（SNF）容器的完整性，必须了解各种候选材料在多种环境下的化学稳定性及其对腐蚀的耐受性。本研究旨在开发一种数值模拟模型，用于描述容器表面的点蚀，从而定量预测容器安全隔离乏核燃料与环境的能力。本文特别构建了一个结合数值模拟和内部实验的框架，用于描述和分析点蚀行为。数值模拟采用基于MOOSE的相场模型，并使用有限元方法，通过与公开文献中报道的SS304点蚀结果进行验证和确认。计算了点蚀深度、离子浓度分布和电解质电位分布，并与COMSOL数据的结果进行了比较，结果表明在各种条件下，两者数值和趋势相似。此外，本文还进行了SS304的一维线材点蚀实验，实验结果用于模型校准（通过确定材料属性）和模型验证（考虑点蚀深度随时间变化的温度效应）。这项研究的意义在于为点蚀分析提供了一个新的框架，通过进一步应用相关的化学和多物理场耦合，该框架可以扩展到各种候选材料和含有乏燃料的罐体的深冷退火环境。</p></div>
+          <div><h3>English abstract</h3><p lang="en">To ensure the integrity of a canister which contains spent nuclear fuel (SNF), chemical stability against corrosion must be understood for various candidate materials exposed to a range of environments. This study aims to develop a numerical simulation model which can describe pitting corrosion at the canister surface, enabling quantitative predictions of a canister&#x27;s ability to safely isolate SNF from the environment. This paper, in particular, develops a framework which involves numerical simulation and in-house experiment to describe and analyze the pitting corrosion behavior. A MOOSE-based Phase Field model using finite element method is developed for the numerical simulation, which is verified and validated with existing results for the pitting corrosion of SS304 reported in the open literatures. The pit depth, ion concentration distribution and electrolyte potential distribution have been calculated and compared to the results from the COMSOL data, showing similar values and trends with regard to each condition. Additional 1D wire pitting corrosion experiment for SS304 has also been conducted in this paper, the results of which were utilized for model calibration by determining material properties and model validation with considering the temperature effects of pit depth as a function of time. This study has its meaning in providing a new framework on pitting corrosion analysis, which may be able to expand to various candidate materials and DGR environment for canisters containing SNFs with further application of relevant chemistry and multiphysics coupling.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2126906370189176832" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.pnucene.2026.106702" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2126906370189176832" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="固态热管反应堆模拟装置热工水力特性分析  热管部件实验 原子能科学技术 · 2021 · 张胤 王成龙 唐思邈 李建 张大林 秋穗正 田文喜 苏光辉
+zhang yin;wang chenglong;tang simiao;li jian;zhang dalin;qiu suizheng;tian wenxi;su guanghui(school of nuclear science and technology,xi’an jiaotong university,xi’an 710049,china;nuclear power institute of china,chengdu 610041,china) 热管部件实验 热端  热电转换器与上游热源耦合的一侧。 热管部件实验">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>热管部件实验</span><span>热管部件实验</span></div>
+          <h2>固态热管反应堆模拟装置热工水力特性分析</h2>
+          
+          <p class="meta">原子能科学技术 · 2021 · 张胤 王成龙 唐思邈 李建 张大林 秋穗正 田文喜 苏光辉
+ZHANG Yin;WANG Chenglong;TANG Simiao;LI Jian;ZHANG Dalin;QIU Suizheng;TIAN Wenxi;SU Guanghui(School of Nuclear Science and Technology,Xi’an Jiaotong University,Xi’an 710049,China;Nuclear Power Institute of China,Chengdu 610041,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>CFD对比固态模拟装置试验，热管测点温度相对误差不超过5.5%，热电器件热端不超过3.1%。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>CFD对比固态模拟装置试验，热管测点温度相对误差不超过5.5%，热电器件热端不超过3.1%。</li></ul></section>
+        <section><h3>不足</h3><ul><li>摘要限于稳态测点，未量化瞬态或其他工况。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>比较不同等效导热边界，并以不参与标定的测点检查误差。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>热端</h4><p>热电转换器与上游热源耦合的一侧。</p><p class="context"><b>本文语境</b> 热管部件实验</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>热管反应堆具有小型化、结构简单、固有安全性高等优势,有着广泛的应用前景和研究意义。本文采用CFD方法对热管反应堆模拟装置进行了稳态工况下的热工水力特性分析,并与实验结果进行对比。结果表明,热管各测点温度相对误差不超过5.5%,温差发电器热端各测点温度相对误差不超过3.1%,证明了该模型方法的可行性和正确性。本研究为热管反应堆的数值模拟提供理论指导与方法支撑。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7104848612" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7104848612" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="静默式热管反应堆热工水力特性不确定性分析  热管堆不确定性 原子能科学技术 · 2023 · 韩睿钰 王成龙 郭凯伦 苏光辉 秋穗正 田文喜
+han ruiyu;wang chenglong;guo kailun;su guanghui;qiu suizheng;tian wenxi(department of nuclear science and technology,xi’an jiaotong university,xi’an 710049,china) 热管堆不确定性 敏感度  输入变化对输出的影响程度。 热管堆不确定性">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>热管堆不确定性</span><span>热管堆不确定性</span></div>
+          <h2>静默式热管反应堆热工水力特性不确定性分析</h2>
+          
+          <p class="meta">原子能科学技术 · 2023 · 韩睿钰 王成龙 郭凯伦 苏光辉 秋穗正 田文喜
+HAN Ruiyu;WANG Chenglong;GUO Kailun;SU Guanghui;QIU Suizheng;TIAN Wenxi(Department of Nuclear Science and Technology,Xi’an Jiaotong University,Xi’an 710049,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>DAKOTA与HEART对六个参数做稳态概率分析，燃料热导率对五个输出最敏感，所设概率模型下热管超温概率0.67%。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>DAKOTA与HEART对六个参数做稳态概率分析，燃料热导率对五个输出最敏感，所设概率模型下热管超温概率0.67%。</li></ul></section>
+        <section><h3>不足</h3><ul><li>输入分布和单通道假设决定概率结果。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>用测量约束输入分布，比较单通道与多通道温度分位数。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>敏感度</h4><p>输入变化对输出的影响程度。</p><p class="context"><b>本文语境</b> 热管堆不确定性</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>基于不确定性分析软件DAKOTA和自编程热管反应堆单通道热工分析程序HEART,对静默式热管反应堆(NUSTER)稳态热工水力特性进行了不确定性分析。根据热管反应堆相关实验数据,选取运行功率、燃料热导率、气隙宽度、包壳厚度、热管蒸发段长度和基体厚度6个关键热工参数并确定其基准值与概率密度分布,通过大量重复性计算,获得了95%置信水平下热管蒸发段温度、热管冷凝段温度、燃料峰值温度、包壳峰值温度及基体温度的统计分布,并对各参数的不确定性对热管反应堆安全性的影响进行了分析。分析结果表明:热管蒸发段及冷凝段温度有0.67%的概率超过热管温度限值;由于热管反应堆堆芯为固态堆芯,传热以纯导热为主,输入变量的不确定性对不同目标参数的影响相同,燃料热导率的不确定性对5个目标参数的影响最为显著,且为负相关。本研究获得的结果可为热管反应堆的优化及其后续发展提供方向指引。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7109624709" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7109624709" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="基于大变形梁理论的弹簧片刚度计算模型研究  格架弹簧等效 核动力工程 · 2026 · 李金鸣 李鹏 陈克非 黄国燕 黄晓林
+li jinming;li peng;chen kefei;huang guoyan;huang xiaolin(school of mechanics and aerospace engineering,southwest jiaotong university,chengdu,610031,china) 格架弹簧等效 后屈曲  跨过失稳点后的平衡与变形路径。 格架弹簧等效">
+      <header class="paper-head">
+        <span class="number">03</span>
+        <div>
+          <div class="chips"><span>格架弹簧等效</span><span>格架弹簧等效</span></div>
+          <h2>基于大变形梁理论的弹簧片刚度计算模型研究</h2>
+          
+          <p class="meta">核动力工程 · 2026 · 李金鸣 李鹏 陈克非 黄国燕 黄晓林
+Li Jinming;Li Peng;Chen Kefei;Huang Guoyan;Huang Xiaolin(School of Mechanics and Aerospace Engineering,Southwest Jiaotong University,Chengdu,610031,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>大变形后屈曲梁和双重牛顿打靶法求刚度，以试验对照预变形插入式弹簧片。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>大变形后屈曲梁和双重牛顿打靶法求刚度，以试验对照预变形插入式弹簧片。</li></ul></section>
+        <section><h3>不足</h3><ul><li>试验简化弹簧片不能替代真实格架装配和温态松弛。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>Mechanical重现预变形，留出加载区间校核斜率与预紧。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>后屈曲</h4><p>跨过失稳点后的平衡与变形路径。</p><p class="context"><b>本文语境</b> 格架弹簧等效</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>在压水堆燃料组件中,格架弹簧为燃料棒提供关键夹持预紧力,其力学性能直接影响燃料组件的结构刚度及燃料棒包壳与格架间的振动磨损行为。本文为简化燃料组件力学实验模型设计了一种预变形插入式弹簧片,基于后屈曲变形梁理论提出了弹簧片等效刚度计算模型。首先基于大变形假设推导出了弹簧片大变形的非线性控制方程;然后采用双重嵌套的牛顿打靶法得到了系统控制方程的半解析解,对比实验结果验证了理论计算的可靠性;最后研究了设计参数对弹簧预紧力影响的规律,得到了弹簧设计参数与其刚度间的依赖关系。本研究有助于明晰格架弹簧尺寸参数与预紧力间联动规律,为弹簧的设计和优化提供了一定的理论支持。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204012326" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204012326" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article></div><div class="empty" id="empty">没有找到匹配的文献。</div><aside class="method"><strong>阅读说明</strong><br>本页依据公开题录和摘要判断研究内容，提炼核心观点、创新点、不足与未来方向；“参数提醒”标出适合进一步下载全文并提取结构参数的文献。研究判断属于摘要证据上的分析推导，引用或开展工程分析前，请回到 DOI 或来源页面核对原文。<p>本轮检索X-MOL 544条候选，成功读取55篇详情，Crossref核对55篇DOI和题名，正式选入47篇。维普15组检索，读取60个详情，选入52篇。按DOI、规范题名和来源URL跨历史归档去重。研究判断以可见完整摘要及所列证据为依据。</p></aside></main>
+  <script>
+    const buttons=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('.paper-card')],search=document.querySelector('#search'),empty=document.querySelector('#empty');let filter='all';
+    function update(){const q=search.value.trim().toLowerCase();let shown=0;cards.forEach(c=>{const ok=(filter==='all'||c.dataset.source===filter)&&(!q||c.dataset.search.includes(q));c.hidden=!ok;if(ok)shown++});empty.style.display=shown?'none':'block'}
+    buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;update()}));search.addEventListener('input',update);
+    document.querySelector('#share').addEventListener('click',async()=>{const data={title:document.title,text:'先进反应堆每日文献阅读',url:location.href};if(navigator.share){await navigator.share(data)}else{await navigator.clipboard.writeText(location.href);const b=document.querySelector('#share');b.textContent='链接已复制';setTimeout(()=>b.textContent='分享本页',1800)}});
+  </script>
+</body></html>

@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="2026-11-21 先进反应堆每日文献阅读：X-MOL 英文文献与维普中文文献双语摘要、核心观点、创新点、不足和未来方向。">
+  <meta name="theme-color" content="#071827">
+  <title>2026-11-21 先进反应堆文献阅读</title>
+  <style>
+    :root{--ink:#e8f4f5;--muted:#93aeb5;--bg:#04111c;--panel:#0a2030;--line:#173c4d;--cyan:#59d9df;--blue:#3b82f6;--gold:#f6c85f;--paper:#f4fbfa;--dark:#08202c}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 82% -5%,#123c50 0,transparent 36%),var(--bg);color:var(--ink);font:15px/1.75 Inter,"PingFang SC","Microsoft YaHei",sans-serif}
+    a{color:inherit} .shell{width:min(1180px,calc(100% - 32px));margin:auto}
+    .hero{padding:72px 0 48px;border-bottom:1px solid var(--line)} .eyebrow{color:var(--cyan);font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    h1{font-size:clamp(36px,6vw,70px);line-height:1.05;max-width:900px;margin:14px 0 20px;letter-spacing:-.04em} .lede{max-width:760px;color:#bcd0d4;font-size:18px}
+    .stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px} .stat strong{font-size:30px;display:block;color:white} .stat span{color:var(--muted)}
+    .toolbar{position:sticky;top:0;z-index:9;background:rgba(4,17,28,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .toolbar .shell{display:flex;gap:10px;align-items:center;padding:12px 0;flex-wrap:wrap} button,.search{border:1px solid var(--line);background:#0b2434;color:var(--ink);border-radius:999px;padding:10px 15px;font:inherit}
+    button{cursor:pointer;font-weight:700} button.active{background:var(--cyan);color:#032029;border-color:var(--cyan)} .share{margin-left:auto;background:transparent}
+    .search{min-width:240px;flex:1;outline:none} .search:focus{border-color:var(--cyan)}
+    main{padding:36px 0 80px} .paper-card{background:var(--paper);color:var(--dark);border-radius:18px;padding:26px;margin:0 0 20px;box-shadow:0 10px 35px rgba(0,0,0,.18)}
+    .paper-head{display:grid;grid-template-columns:58px 1fr;gap:16px} .number{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--dark);color:var(--cyan);font-weight:900}
+    h2{font-size:24px;line-height:1.35;margin:8px 0 4px} .title-en{color:#4b6269;font-family:Georgia,serif;font-size:16px;margin:0 0 5px} .meta{color:#5f747b;margin:5px 0;font-size:13px}
+    .chips{display:flex;gap:7px;flex-wrap:wrap} .chips span{background:#dceff0;color:#155362;border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700}
+    .analysis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0} .analysis-grid section{background:white;border:1px solid #d9e8e8;border-radius:12px;padding:15px 18px}
+    h3{margin:0 0 7px;font-size:15px;color:#0c6170} ul{margin:0;padding-left:20px} li+li{margin-top:5px} .muted{color:#657a80}
+    .parameter-alert{border-left:4px solid var(--gold);background:#fff5d9;padding:10px 13px;margin:12px 0;border-radius:0 8px 8px 0}
+    .glossary{margin:22px 0;padding:18px;border:1px solid #c9dfdd;border-radius:14px;background:#edf8f6} .glossary>h3{font-size:17px;margin-bottom:12px} .term-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px} .term{background:white;border:1px solid #d7e7e5;border-radius:10px;padding:13px 14px} .term h4{margin:0 0 7px;color:#0a6470;font-size:15px} .term h4 small{display:block;color:#668087;font-weight:500;font-size:12px;margin-top:2px} .term p{margin:5px 0;font-size:14px} .term .context{color:#536c73} .term .context b{color:#0a6470;margin-right:4px}
+    .research{margin:54px 0 0;padding-top:42px;border-top:1px solid var(--line)} .research>h2{font-size:clamp(30px,5vw,48px);color:white;margin:8px 0} .research-lede{max-width:900px;color:#bed1d5;font-size:17px} .opportunity{margin:18px 0;padding:24px;background:#0b2434;border:1px solid #1c4c5f;border-radius:18px} .opportunity-head{display:flex;gap:14px;align-items:center} .opportunity-head span{flex:none;background:var(--gold);color:#352a08;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:900} .opportunity-head h3{margin:0;color:white;font-size:22px} .opportunity-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px} .opportunity-grid section{background:#102d3e;border-radius:12px;padding:15px 18px} .opportunity h4{color:var(--cyan);margin:0 0 7px} .opportunity p,.opportunity li{color:#c3d6da} .opportunity details{border-top-color:#1d4a5c} .evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px} .research-note{color:#91abb1;font-size:13px;margin-top:18px} .web-research{border-top-color:var(--cyan)} .web-opportunity{border-color:#287489} .priority-change{margin:12px 0 0;color:#9fd4d9!important} .priority-change b{color:var(--gold);margin-right:6px} .source-list{padding-left:21px} .source-list li{margin-bottom:12px} .source-list a{color:var(--cyan);font-weight:800;text-decoration:none} .source-list p{margin:3px 0 0}
+    details{border-top:1px solid #cfdfdf;margin-top:18px;padding-top:14px} summary{cursor:pointer;color:#116978;font-weight:800} .abstracts{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding-top:15px} .abstracts p{margin:0;text-align:justify}
+    footer{display:flex;gap:14px;align-items:center;border-top:1px solid #cfdfdf;margin-top:18px;padding-top:13px;color:#64777c;font-size:13px} footer a{font-weight:800;color:#0b697a;text-decoration:none} footer span{margin-left:auto}
+    .method{margin-top:42px;border:1px solid var(--line);border-radius:14px;padding:22px;color:#b8cdd1} .empty{display:none;text-align:center;padding:70px 0;color:var(--muted)}
+    @media(max-width:720px){.hero{padding-top:46px}.shell{width:min(100% - 22px,1180px)}.share{margin-left:0}.search{order:3;flex-basis:100%}.paper-card{padding:18px}.paper-head{grid-template-columns:1fr}.number{width:38px;height:38px}.analysis-grid,.abstracts,.opportunity-grid,.evidence-grid{grid-template-columns:1fr}footer{flex-wrap:wrap}footer span{margin-left:0;width:100%}}
+    @media print{.toolbar{display:none}body{background:white;color:#111}.hero{color:#111}.paper-card{box-shadow:none;border:1px solid #bbb;break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <header class="hero"><div class="shell"><div class="eyebrow">Daily Reactor Literature Brief</div><h1>先进反应堆<br>每日文献阅读</h1><p class="lede">聚焦地面动力堆、热管堆、气冷堆、燃料碎片/碎片床与核—热—力多物理场耦合，面向反应堆热工安全及 ANSYS 热工结构仿真的中英文摘要研读。</p><div class="stats"><div class="stat"><strong>2026-11-21</strong><span>本期日期</span></div><div class="stat"><strong>2</strong><span>X-MOL 英文文献</span></div><div class="stat"><strong>3</strong><span>维普中文文献</span></div></div></div></header>
+  <nav class="toolbar"><div class="shell"><button class="active" data-filter="all">全部 5</button><button data-filter="xmol">X-MOL 2</button><button data-filter="cqvip">维普 3</button><input class="search" id="search" placeholder="搜索题目、方向、期刊或作者" aria-label="搜索文献"><button class="share" id="share">分享本页</button></div></nav>
+  <main class="shell"><aside class="method">2026-11-21日期归档。本批于2026-12-02实际采集并审读。X-MOL英文近30天未读回溯2篇。维普中文3篇，其中2026年刊0篇，较早方法基线3篇。距最低目标尚差英文8篇、中文5篇。较早中文基线单独标明刊年和用途，不计当期新增目标。</aside><div id="papers">
+    <article class="paper-card" data-source="xmol" data-search="e-smr整体热工试验装置的功率容积缩比 conceptual design of an integral scaled facility for the e-smr concept based on the power-to-volume methodology 实验与相似性 progress in nuclear energy · 2026-11-17 · ignacio guirado, andrea missaglia, stefano lorenzi, marco enrico ricotti, marco caramello 实验与相似性 功率—容积相似法  按代表性功率和体积比例设置缩比装置。 实验与相似性">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>实验与相似性</span><span>实验与相似性</span></div>
+          <h2>E-SMR整体热工试验装置的功率容积缩比</h2>
+          <p class="title-en">Conceptual design of an integral scaled facility for the E-SMR concept based on the Power-to-Volume methodology</p>
+          <p class="meta">Progress in Nuclear Energy · 2026-11-17 · Ignacio Guirado, Andrea Missaglia, Stefano Lorenzi, Marco Enrico Ricotti, Marco Caramello</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>商用管径约束下选择分离管道布局；RELAP5预测SBO及SB-LOCA偏差与冷却剂、结构体积畸变相关，第二布局改善但仍有结构畸变。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>商用管径约束下选择分离管道布局。</li></ul></section>
+        <section><h3>不足</h3><ul><li>概念缩比计算尚不等于建成并验证；结构热容偏差仍需追踪。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>ANSYS热容与导热子模型计算结构储热对冷却剂温度时序的影响。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>功率—容积相似法</h4><p>按代表性功率和体积比例设置缩比装置。</p><p class="context"><b>本文语境</b> 实验与相似性</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>鉴于人们对小型模块化反应堆（SMR）整体设施的兴趣日益浓厚，以便更好地了解其相关现象并验证热工水力系统代码，本文针对ELSMOR项目的理论E-SMR模型提出了一种缩比整体设施。该缩比基于功率体积比方法，并受限于使用市售不锈钢管道。由于未使用定制管道，缩比体积的保持受到限制，而所选方法也无法完全保持原型的水力直径。在分析了不同的方案后，最终选择了一种采用分离管路的非整体设施，以更好地保持水力直径和体积。最后，开发了概念缩比设施的RELAP5模型，并将其与原型进行了比较。对小缸体故障（SBO）和小缸体冷却剂丧失事故（SB-LOCA）的模拟表明，由于使用商用管道而导致的缩比冷却剂体积以及结构部件体积的变形，会造成瞬态响应的偏差。为了解决这些局限性，随后提出了建造第二个IET试验设施的方案，显著提高了该设施的代表性。然而，结构部件的比例尺仍然存在相当大的偏差，并且这些偏差对试验设施响应的影响不容忽视。</p></div>
+          <div><h3>English abstract</h3><p lang="en">Given the growing interest in integral facilities for SMRs to better understand their associated phenomenology and to validate thermal–hydraulic system codes, this work proposes a scaled integral facility for the theoretical E-SMR model from the ELSMOR project. The scaling is based on the Power-to-Volume methodology and constrained by the use of commercially available stainless steel pipes. The exclusion of ad-hoc piping imposes limitations on preserving the scaled volumes, while the chosen methodology does not allow perfect conservation of the prototype’s hydraulic diameters. After analyzing different alternatives, a non-integral facility with separated tubes was selected to better preserve both hydraulic diameters and volumes. Finally, a RELAP5 model of the conceptual scaled facility was developed and compared with the prototype. Simulations of SBO and SB-LOCA events showed that distortions in the scaled coolant volumes, caused by the use of commercial pipes, and in the volumes of structural components lead to deviations in the transient response. A second IET facility was subsequently proposed to address these limitations, resulting in notable improvements in the representativeness of the facility. Nevertheless, considerable distortions in the scaling of the structural components remained, and their impact on the facility response was found to be non-negligible.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>找到候选地址，但下载验证失败：开放候选普通HTTPS下载失败：HTTPError</p>
+      <footer><a href="https://www.x-mol.com/paper/2123723225746911232" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.pnucene.2026.106682" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2123723225746911232" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="铀锆氢化物堆rmc与comsol氢迁移耦合 study on hydrogen redistribution in uranium zirconium hydride reactors based on multi-physics coupling rmc与多物理 annals of nuclear energy · 2026-11-21 · lipeng wang, jingjie zou, meng zhao, lu cao, tianliang hu, duoyu jiang, lixin chen rmc与多物理 热中子散射律  描述材料束缚态影响低能中子散射的核数据。 rmc与多物理">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>RMC与多物理</span><span>RMC与多物理</span></div>
+          <h2>铀锆氢化物堆RMC与COMSOL氢迁移耦合</h2>
+          <p class="title-en">Study on hydrogen redistribution in uranium zirconium hydride reactors based on multi-physics coupling</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-11-21 · Lipeng Wang, Jingjie Zou, Meng Zhao, Lu Cao, Tianliang Hu, Duoyu Jiang, Lixin Chen</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>以RMC和COMSOL耦合中子学、温度和扩散，计算高温区氢减少的趋势；所报燃料温度与测量最大差1.2%。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>以RMC和COMSOL耦合中子学、温度和扩散，计算高温区氢减少的趋势。</li></ul></section>
+        <section><h3>不足</h3><ul><li>温度验证不等于直接测得氢浓度再分布，热散射数据和扩散参数敏感性需核验。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>Mechanical或独立扩散模块先做材料实验对照，再做温度、浓度和热反馈误差分解。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>热中子散射律</h4><p>描述材料束缚态影响低能中子散射的核数据。</p><p class="context"><b>本文语境</b> RMC与多物理</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>核反应堆的设计和安全分析高度依赖于高保真度模拟，这涉及到多种物理过程的耦合，例如中子输运、流体流动和热传递。铀锆氢化物反应堆采用集成燃料-慢化剂（UZrH₂）。x氢在高温下的行为会显著影响反应堆的中子学和热力学性能；然而，关于氢迁移与堆芯物理耦合效应的研究仍然有限。本研究利用反应堆蒙特卡罗代码（RMC）和COMSOL Multiphysics软件，建立了中子学-热力学-氢输运耦合模型，以研究温度和浓度梯度共同作用下氢的重新分布。此外，还建立了δ相ZrH的多温度热中子散射数据库。1.6首先利用第一性原理声子态密度计算和NJOY程序生成了精确的截面数据，用于中子输运模拟。对MARVEL单棒模型和西安脉冲反应堆（XAPR）全堆芯模型进行了耦合分析。结果表明，氢在氢化锆中的扩散受温度场和浓度场的共同控制。氢的重新分布引入了除温度反馈效应之外的额外负反应性：在2 MW稳态运行下，MARVEL单棒模型为-40.5 pcm，XAPR为-17.7 pcm。稳态H/Zr比从MARVEL单棒的初始均匀值1.60重新分布到1.55-1.67的范围，XAPR则从1.60重新分布到1.46-1.96的范围。预测的燃料温度与实验测量值吻合良好，最大偏差为1.2%。时间演化表明，氢的重新分布在达到最终稳态“高温-低氢浓度”模式之前，呈现出过渡特征。本研究为理解氢的重新分布机制以及UZrH的安全性评估提供了经过验证的理论框架和定量数据支持。x长期运行的反应堆。</p></div>
+          <div><h3>English abstract</h3><p lang="en">The design and safety analysis of nuclear reactors relies heavily on high-fidelity simulation, which involves the coupling of multiple physical processes—neutron transport, fluid flow, and heat transfer. Uranium zirconium hydride reactors employ an integrated fuel–moderator (UZrHx), and hydrogen behavior at elevated temperatures can significantly affect both neutronics and thermal performance; however, studies on the coupled effects of hydrogen migration and core physics remain limited. In this work, a neutronics–thermal–hydrogen-transport coupled model is developed using the Reactor Monte Carlo code (RMC) and COMSOL Multiphysics to investigate hydrogen redistribution under the combined effects of temperature and concentration gradients. A multi-temperature thermal neutron scattering database for δ-phase ZrH1.6 was first generated using first-principles phonon density of states calculations and the NJOY code to provide accurate cross-section data for neutron transport simulations. The coupled analysis is performed for both the MARVEL single-rod model and the full-core Xi’an Pulse Reactor (XAPR). The results show that hydrogen diffusion in zirconium hydride is jointly governed by the temperature field and the concentration field. Hydrogen redistribution introduces additional negative reactivity beyond the temperature feedback effect: −40.5 pcm for the MARVEL single–rod model and −17.7 pcm for XAPR under 2 MW steady–state operation. The steady–state H/Zr ratio redistributes from an initial uniform value of 1.60 to a range of 1.55–1.67 in the MARVEL rod, and from 1.60 to 1.46–1.96 in XAPR. The predicted fuel temperatures show good agreement with experimental measurements, with a maximum deviation of 1.2%. The time–dependent evolution reveals that hydrogen redistribution exhibits transitional characteristics before reaching the final steady–state “high temperature–low hydrogen concentration” pattern. This study provides a validated theoretical framework and quantitative data support for understanding hydrogen redistribution mechanisms and for the safety evaluation of UZrHx reactors under long–term operation.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2125687467282804736" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.113016" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2125687467282804736" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="格架松弛对燃料棒湍流激励及微振磨损的影响研究  格架预紧退化 原子能科学技术 · 2018 · 齐欢欢 冯志鹏 姜乃斌 黄茜 黄旋
+qi huanhuan;feng zhipeng;jiang naibin;huang qian;huang xuan(science and technology on reactor system design technology laboratory, nuclear power institute of china,chengdu 610041,china) 格架预紧退化 支承松弛  夹持力或接触约束随制造、载荷和老化而减弱。 格架预紧退化">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>格架预紧退化</span><span>格架预紧退化</span></div>
+          <h2>格架松弛对燃料棒湍流激励及微振磨损的影响研究</h2>
+          
+          <p class="meta">原子能科学技术 · 2018 · 齐欢欢 冯志鹏 姜乃斌 黄茜 黄旋
+QI Huanhuan;FENG Zhipeng;JIANG Naibin;HUANG Qian;HUANG Xuan(Science and Technology on Reactor System Design Technology Laboratory, Nuclear Power Institute of China,Chengdu 610041,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>PSD与Archard计算中，刚凸松弛影响与轴向位置有关，顶部格架刚凸松弛的磨损影响最大。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>PSD与Archard计算中，刚凸松弛影响与轴向位置有关，顶部格架刚凸松弛的磨损影响最大。</li></ul></section>
+        <section><h3>不足</h3><ul><li>部分参数来自试验，不等同完整磨损模型受独立验证。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>Mechanical先留出一处失效支承比较振型与接触应变。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>支承松弛</h4><p>夹持力或接触约束随制造、载荷和老化而减弱。</p><p class="context"><b>本文语境</b> 格架预紧退化</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>假设所有支承有效,基于燃料棒模态分析的结果,根据压水堆燃料棒的流场分布特征,采用功率谱密度表征湍流激励,结合相关功率谱密度试验参数,求解了各阶模态的振动位移均方值,基于ARCHARD磨损公式计算了燃料棒刚凸位置的磨损深度。由于制造工艺、运输、辐照的影响,格架对燃料棒的夹持作用可能松弛。依次假设格架单个刚凸及弹簧松弛,研究了松弛对燃料棒模态、流致振动以及磨损的影响。结果表明:格架弹簧的松弛对固有频率的影响可忽略;原振幅较大的位置附近刚凸松弛对固有频率影响明显;堆芯入口及出口的横向流速较大,燃料棒底部和顶部的湍流激励振幅较大,这些位置的刚凸支承松弛使湍流激励振幅明显增大,中间位置的刚凸支承松弛对振幅影响较小;刚凸支承松弛对磨损深度的影响与对湍流激励最大振幅的影响趋势基本一致。磨损除了与湍流激励振幅相关,还与固有频率相关,顶部振型和频率乘积的影响大于底部格架位置,顶部格架刚凸松弛对磨损影响最大。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7000859795" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7000859795" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="5 mwt微型热管反应堆堆芯初步概念设计方案及热分析  热管堆模型简化 现代应用物理 · 2022 · 康小亚 李华琪 陈森 李达 田晓艳 朱磊
+kang xiaoya;li huaqi;chen sen;li da;tian xiaoyan;zhu lei(northwest institute of nuclear technology,xi’an 710024,china) 热管堆模型简化 氦气隙  由氦气占据的燃料与周围结构间隙。 热管堆模型简化">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>热管堆模型简化</span><span>热管堆模型简化</span></div>
+          <h2>5 MWt微型热管反应堆堆芯初步概念设计方案及热分析</h2>
+          
+          <p class="meta">现代应用物理 · 2022 · 康小亚 李华琪 陈森 李达 田晓艳 朱磊
+KANG Xiaoya;LI Huaqi;CHEN Sen;LI Da;TIAN Xiaoyan;ZHU Lei(Northwest Institute of Nuclear Technology,Xi’an 710024,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>三种概念方案热分析中，包壳和氦气隙厚度显著影响温度，外包壳倒角半径影响小；比较多管失效的温度、应力。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>三种概念方案热分析中，包壳和氦气隙厚度显著影响温度，外包壳倒角半径影响小。</li></ul></section>
+        <section><h3>不足</h3><ul><li>结论限于设计和考察范围；摘要缺温度相关材料及接触校准。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>Mechanical分开改变间隙和几何，检查热点与最大应力位置。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>氦气隙</h4><p>由氦气占据的燃料与周围结构间隙。</p><p class="context"><b>本文语境</b> 热管堆模型简化</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>提出了3种5 MWt微型热管反应堆堆芯概念设计方案,并采用CFD计算软件对3种堆芯概念设计方案进行了热分析计算,研究了方案1中的包壳厚度、氦气气隙厚度和外包壳倒角半径对燃料元件温度分布的影响,计算给出了方案2和3在正常运行、1根热管失效、3根热管失效和7根热管失效情况下的温度及应力分布。结果表明:包壳厚度和氦气气隙对燃料元件温度有明显影响,而外包壳倒角半径对燃料元件温度影响可忽略;7根热管失效情况下,方案2燃料峰值温度及峰值应力比方案3略低,方案2优于方案3,即控制棒孔采用与燃料基底形状一致的孔型更为合适。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7107709953" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7107709953" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="钠冷快堆堆芯高效cfd计算分析技术研究  钠冷快堆热工简化 核技术 · 2025 · 孙雨琛 陈广亮 赵强 田逸之 李梦来
+sun yuchen;chen guangliang;zhao qiang;tian yizhi;li menglai(school of nuclear science and technology,harbin engineering university,harbin 150001,china) 钠冷快堆热工简化 盒间流  快堆组件盒之间狭缝中的冷却剂流。 钠冷快堆热工简化">
+      <header class="paper-head">
+        <span class="number">03</span>
+        <div>
+          <div class="chips"><span>钠冷快堆热工简化</span><span>钠冷快堆热工简化</span></div>
+          <h2>钠冷快堆堆芯高效CFD计算分析技术研究</h2>
+          
+          <p class="meta">核技术 · 2025 · 孙雨琛 陈广亮 赵强 田逸之 李梦来
+SUN Yuchen;CHEN Guangliang;ZHAO Qiang;TIAN Yizhi;LI Menglai(School of Nuclear Science and Technology,Harbin Engineering University,Harbin 150001,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>CEFR 81组件多孔介质与间隙共轭传热，所报压降误差0.7%，正常稳态盒间流对总体流量影响小。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>CEFR 81组件多孔介质与间隙共轭传热，所报压降误差0.7%，正常稳态盒间流对总体流量影响小。</li></ul></section>
+        <section><h3>不足</h3><ul><li>总体流量及正常工况结论不足以覆盖局部组件和事故自然循环。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>Fluent留出组件功率/流量，核对局部壁温和跨盒换热。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>盒间流</h4><p>快堆组件盒之间狭缝中的冷却剂流。</p><p class="context"><b>本文语境</b> 钠冷快堆热工简化</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>钠冷快堆作为第四代核反应堆的代表性堆型,其堆芯热工水力特性直接影响反应堆的安全运行。针对钠冷快堆燃料组件结构复杂、传统计算流体动力学(Computational Fluid Dynamics,CFD)模拟计算量大的问题,本研究采用多孔介质模型开展堆芯热工水力分析。研究以中国实验快堆(China Experimental Fast Reactor,CEFR)为对象,建立了包含81个六边形燃料组件的计算模型,并将组件内复杂结构转化为多孔介质模型的阻力系数。为提高计算精度,采用分区建模方法将堆芯划分为4个特征区域,同时运用共轭传热方法对组件间隙流动(盒间流)及其周边结构进行精细化建模。结果表明,多孔介质模型能够准确预测堆芯热工水力特性,压力降计算误差仅为0.7%,且计算效率较传统CFD方法显著提升。此外,盒间流对冷却剂整体流动分布的影响较小,在正常稳态工况下可忽略不计。本研究为钠冷快堆堆芯设计优化提供了重要参考。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7201599586" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7201599586" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article></div><div class="empty" id="empty">没有找到匹配的文献。</div><aside class="method"><strong>阅读说明</strong><br>本页依据公开题录和摘要判断研究内容，提炼核心观点、创新点、不足与未来方向；“参数提醒”标出适合进一步下载全文并提取结构参数的文献。研究判断属于摘要证据上的分析推导，引用或开展工程分析前，请回到 DOI 或来源页面核对原文。<p>本轮检索X-MOL 544条候选，成功读取55篇详情，Crossref核对55篇DOI和题名，正式选入47篇。维普15组检索，读取60个详情，选入52篇。按DOI、规范题名和来源URL跨历史归档去重。研究判断以可见完整摘要及所列证据为依据。</p></aside></main>
+  <script>
+    const buttons=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('.paper-card')],search=document.querySelector('#search'),empty=document.querySelector('#empty');let filter='all';
+    function update(){const q=search.value.trim().toLowerCase();let shown=0;cards.forEach(c=>{const ok=(filter==='all'||c.dataset.source===filter)&&(!q||c.dataset.search.includes(q));c.hidden=!ok;if(ok)shown++});empty.style.display=shown?'none':'block'}
+    buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;update()}));search.addEventListener('input',update);
+    document.querySelector('#share').addEventListener('click',async()=>{const data={title:document.title,text:'先进反应堆每日文献阅读',url:location.href};if(navigator.share){await navigator.share(data)}else{await navigator.clipboard.writeText(location.href);const b=document.querySelector('#share');b.textContent='链接已复制';setTimeout(()=>b.textContent='分享本页',1800)}});
+  </script>
+</body></html>

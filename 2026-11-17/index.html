@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="2026-11-17 先进反应堆每日文献阅读：X-MOL 英文文献与维普中文文献双语摘要、核心观点、创新点、不足和未来方向。">
+  <meta name="theme-color" content="#071827">
+  <title>2026-11-17 先进反应堆文献阅读</title>
+  <style>
+    :root{--ink:#e8f4f5;--muted:#93aeb5;--bg:#04111c;--panel:#0a2030;--line:#173c4d;--cyan:#59d9df;--blue:#3b82f6;--gold:#f6c85f;--paper:#f4fbfa;--dark:#08202c}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 82% -5%,#123c50 0,transparent 36%),var(--bg);color:var(--ink);font:15px/1.75 Inter,"PingFang SC","Microsoft YaHei",sans-serif}
+    a{color:inherit} .shell{width:min(1180px,calc(100% - 32px));margin:auto}
+    .hero{padding:72px 0 48px;border-bottom:1px solid var(--line)} .eyebrow{color:var(--cyan);font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    h1{font-size:clamp(36px,6vw,70px);line-height:1.05;max-width:900px;margin:14px 0 20px;letter-spacing:-.04em} .lede{max-width:760px;color:#bcd0d4;font-size:18px}
+    .stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px} .stat strong{font-size:30px;display:block;color:white} .stat span{color:var(--muted)}
+    .toolbar{position:sticky;top:0;z-index:9;background:rgba(4,17,28,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .toolbar .shell{display:flex;gap:10px;align-items:center;padding:12px 0;flex-wrap:wrap} button,.search{border:1px solid var(--line);background:#0b2434;color:var(--ink);border-radius:999px;padding:10px 15px;font:inherit}
+    button{cursor:pointer;font-weight:700} button.active{background:var(--cyan);color:#032029;border-color:var(--cyan)} .share{margin-left:auto;background:transparent}
+    .search{min-width:240px;flex:1;outline:none} .search:focus{border-color:var(--cyan)}
+    main{padding:36px 0 80px} .paper-card{background:var(--paper);color:var(--dark);border-radius:18px;padding:26px;margin:0 0 20px;box-shadow:0 10px 35px rgba(0,0,0,.18)}
+    .paper-head{display:grid;grid-template-columns:58px 1fr;gap:16px} .number{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--dark);color:var(--cyan);font-weight:900}
+    h2{font-size:24px;line-height:1.35;margin:8px 0 4px} .title-en{color:#4b6269;font-family:Georgia,serif;font-size:16px;margin:0 0 5px} .meta{color:#5f747b;margin:5px 0;font-size:13px}
+    .chips{display:flex;gap:7px;flex-wrap:wrap} .chips span{background:#dceff0;color:#155362;border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700}
+    .analysis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0} .analysis-grid section{background:white;border:1px solid #d9e8e8;border-radius:12px;padding:15px 18px}
+    h3{margin:0 0 7px;font-size:15px;color:#0c6170} ul{margin:0;padding-left:20px} li+li{margin-top:5px} .muted{color:#657a80}
+    .parameter-alert{border-left:4px solid var(--gold);background:#fff5d9;padding:10px 13px;margin:12px 0;border-radius:0 8px 8px 0}
+    .glossary{margin:22px 0;padding:18px;border:1px solid #c9dfdd;border-radius:14px;background:#edf8f6} .glossary>h3{font-size:17px;margin-bottom:12px} .term-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px} .term{background:white;border:1px solid #d7e7e5;border-radius:10px;padding:13px 14px} .term h4{margin:0 0 7px;color:#0a6470;font-size:15px} .term h4 small{display:block;color:#668087;font-weight:500;font-size:12px;margin-top:2px} .term p{margin:5px 0;font-size:14px} .term .context{color:#536c73} .term .context b{color:#0a6470;margin-right:4px}
+    .research{margin:54px 0 0;padding-top:42px;border-top:1px solid var(--line)} .research>h2{font-size:clamp(30px,5vw,48px);color:white;margin:8px 0} .research-lede{max-width:900px;color:#bed1d5;font-size:17px} .opportunity{margin:18px 0;padding:24px;background:#0b2434;border:1px solid #1c4c5f;border-radius:18px} .opportunity-head{display:flex;gap:14px;align-items:center} .opportunity-head span{flex:none;background:var(--gold);color:#352a08;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:900} .opportunity-head h3{margin:0;color:white;font-size:22px} .opportunity-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px} .opportunity-grid section{background:#102d3e;border-radius:12px;padding:15px 18px} .opportunity h4{color:var(--cyan);margin:0 0 7px} .opportunity p,.opportunity li{color:#c3d6da} .opportunity details{border-top-color:#1d4a5c} .evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px} .research-note{color:#91abb1;font-size:13px;margin-top:18px} .web-research{border-top-color:var(--cyan)} .web-opportunity{border-color:#287489} .priority-change{margin:12px 0 0;color:#9fd4d9!important} .priority-change b{color:var(--gold);margin-right:6px} .source-list{padding-left:21px} .source-list li{margin-bottom:12px} .source-list a{color:var(--cyan);font-weight:800;text-decoration:none} .source-list p{margin:3px 0 0}
+    details{border-top:1px solid #cfdfdf;margin-top:18px;padding-top:14px} summary{cursor:pointer;color:#116978;font-weight:800} .abstracts{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding-top:15px} .abstracts p{margin:0;text-align:justify}
+    footer{display:flex;gap:14px;align-items:center;border-top:1px solid #cfdfdf;margin-top:18px;padding-top:13px;color:#64777c;font-size:13px} footer a{font-weight:800;color:#0b697a;text-decoration:none} footer span{margin-left:auto}
+    .method{margin-top:42px;border:1px solid var(--line);border-radius:14px;padding:22px;color:#b8cdd1} .empty{display:none;text-align:center;padding:70px 0;color:var(--muted)}
+    @media(max-width:720px){.hero{padding-top:46px}.shell{width:min(100% - 22px,1180px)}.share{margin-left:0}.search{order:3;flex-basis:100%}.paper-card{padding:18px}.paper-head{grid-template-columns:1fr}.number{width:38px;height:38px}.analysis-grid,.abstracts,.opportunity-grid,.evidence-grid{grid-template-columns:1fr}footer{flex-wrap:wrap}footer span{margin-left:0;width:100%}}
+    @media print{.toolbar{display:none}body{background:white;color:#111}.hero{color:#111}.paper-card{box-shadow:none;border:1px solid #bbb;break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <header class="hero"><div class="shell"><div class="eyebrow">Daily Reactor Literature Brief</div><h1>先进反应堆<br>每日文献阅读</h1><p class="lede">聚焦地面动力堆、热管堆、气冷堆、燃料碎片/碎片床与核—热—力多物理场耦合，面向反应堆热工安全及 ANSYS 热工结构仿真的中英文摘要研读。</p><div class="stats"><div class="stat"><strong>2026-11-17</strong><span>本期日期</span></div><div class="stat"><strong>1</strong><span>X-MOL 英文文献</span></div><div class="stat"><strong>4</strong><span>维普中文文献</span></div></div></div></header>
+  <nav class="toolbar"><div class="shell"><button class="active" data-filter="all">全部 5</button><button data-filter="xmol">X-MOL 1</button><button data-filter="cqvip">维普 4</button><input class="search" id="search" placeholder="搜索题目、方向、期刊或作者" aria-label="搜索文献"><button class="share" id="share">分享本页</button></div></nav>
+  <main class="shell"><aside class="method">2026-11-17日期归档。本批于2026-12-02实际采集并审读。X-MOL英文近30天未读回溯1篇。维普中文4篇，其中2026年刊1篇，较早方法基线3篇。距最低目标尚差英文9篇、中文4篇。较早中文基线单独标明刊年和用途，不计当期新增目标。</aside><div id="papers">
+    <article class="paper-card" data-source="xmol" data-search="核燃料棒寿期非线性流致振动及不确定性 life-cycle flow-induced vibration characteristics of nuclear fuel rods subject to multi-source uncertainties 接触与磨损 nuclear engineering and technology · 2026-11-14 · junwei kang, zhengyang li, shuyong duan, haodong duan, hang fan, jian deng, kun zhang 接触与磨损 单向接触  接触能传递压缩，开离区不传递对应法向力。 接触与磨损">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>接触与磨损</span><span>接触与磨损</span></div>
+          <h2>核燃料棒寿期非线性流致振动及不确定性</h2>
+          <p class="title-en">Life-cycle flow-induced vibration characteristics of nuclear fuel rods subject to multi-source uncertainties</p>
+          <p class="meta">Nuclear Engineering and Technology · 2026-11-14 · Junwei Kang, Zhengyang Li, Shuyong Duan, Haodong Duan, Hang Fan, Jian Deng, Kun Zhang</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>多跨梁含双方向激励、预紧松弛及单向接触；3 m/s工况加入横流使RMS位移增19%，寿期峰值响应非单调。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>把预紧松弛、双向随机激励和开闭接触纳入同一寿期不确定度分析。</li></ul></section>
+        <section><h3>不足</h3><ul><li>寿期转折受松弛演化和输入相关性假定限制；需区分振幅与实测磨损。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>Mechanical对照多跨梁和格架局部实体，以接触力、相对滑移和温态老化分组校核。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 获取完整研究参数与对照工况后再判断是否复现。Mechanical对照多跨梁和格架局部实体，以接触力、相对滑移和温态老化分组校核。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>单向接触</h4><p>接触能传递压缩，开离区不传递对应法向力。</p><p class="context"><b>本文语境</b> 接触与磨损</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>流致振动（FIV）会影响栅格与燃料棒之间的微动磨损以及核燃料棒的使用寿命。在运行过程中，辐照和腐蚀会改变材料性能和间隔栅格支撑结构，而轴向冷却剂湍流和局部横向扰动会产生随机激励。它们对全寿命周期非线性振动及其相关不确定性的综合影响尚未得到充分量化。本研究建立了一个多跨梁模型，该模型考虑了轴向和横向流动激励、与燃耗相关的预紧力松弛、栅格与燃料棒之间的间隙以及单侧接触。采用随机时域积分法预测振动响应，并使用非概率椭球模型量化响应范围和参数相关性。考虑横向流动激励后，在3 m/s流速下，预测的均方根（RMS）位移增加了19%，实验预测误差降低了20.1%。最大均方根位移从初始阶段的 4.92 μm 增加到接近 34.3 GW d/t 时的 14.00 μm，之后在 50 GW d/t 时下降到 9.11 μm。响应范围的变化并非单调，而横向流动参数之间的正相关性扩大了不确定性区间。</p></div>
+          <div><h3>English abstract</h3><p lang="en">Flow-induced vibration (FIV) affects grid-to-rod fretting wear and the service life of nuclear fuel rods. During operation, irradiation and corrosion alter material properties and spacer-grid supports, while axial coolant turbulence and local transverse disturbances generate stochastic excitation. Their combined effects on life-cycle nonlinear vibration and correlated uncertainties remain insufficiently quantified. This study develops a multi-span beam model incorporating axial and transverse flow excitation, burnup-dependent preload relaxation, grid-to-rod clearance, and unilateral contact. Stochastic time-domain integration is employed to predict the vibration response, while a non-probabilistic ellipsoidal model quantifies response bounds and parameter correlations. Including transverse-flow excitation increases the predicted root-mean-square (RMS) displacement by 19% at 3 m/s and reduces the experimental prediction error by 20.1%. The maximum RMS displacement increases from 4.92 μm at the beginning of life to 14.00 μm near 34.3 GW d/t, before decreasing to 9.11 μm at 50 GW d/t. The response bounds evolve non-monotonically, while positive correlation between transverse-flow parameters widens the uncertainty interval.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>找到候选地址，但下载验证失败：开放候选普通HTTPS下载失败：HTTPError</p>
+      <footer><a href="https://www.x-mol.com/paper/2123738775696977920" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.net.2026.104852" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2123738775696977920" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="新型热管反应堆堆芯热工安全分析  热管堆热工 原子能科学技术 · 2017 · 张文文 王成龙 田文喜 秋穗正 苏光辉 赵小林 刘汉刚 热管堆热工 udf  用于在求解器中实现自定义源项或边界的用户函数。 热管堆热工">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>热管堆热工</span><span>热管堆热工</span></div>
+          <h2>新型热管反应堆堆芯热工安全分析</h2>
+          
+          <p class="meta">原子能科学技术 · 2017 · 张文文 王成龙 田文喜 秋穗正 苏光辉 赵小林 刘汉刚</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>MCNP的相邻高功率元件热源通过UDF送入Fluent，二维热管蒸汽温度作三维边界，比较正常与单管失效稳态。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>MCNP的相邻高功率元件热源通过UDF送入Fluent，二维热管蒸汽温度作三维边界，比较正常与单管失效稳态。</li></ul></section>
+        <section><h3>不足</h3><ul><li>局部稳态模型不能给出完整事故瞬态或其他位置失效的结果。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>用代表性电加热试件验证三维导热，并核对热源映射后的总功率。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>UDF</h4><p>用于在求解器中实现自定义源项或边界的用户函数。</p><p class="context"><b>本文语境</b> 热管堆热工</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>针对新型空间热管反应堆,采用商用CFD软件FLUENT对其堆芯进行了稳态热工安全分析。根据MCNP物理计算的堆芯功率分布,选取功率份额最高的相邻3个燃料元件作为分析对象,对控制转鼓7种不同转动角度下的正常工况以及单根热管失效的事故工况进行计算分析,得到最热通道各层材料的温度分布。采用二维热管分析程序计算得到蒸汽区的温度分布,并作为三维计算模型的温度边界。堆芯功率分布采用用户自定义程序UDF进行添加。计算结果表明,在额定功率4.0 MW水平下,在正常工况以及单根热管失效事故工况下,热管具有足够的传热能力将堆芯裂变热导出,同时,堆芯最热通道各层材料温度均低于安全限值,且具有较大的安全裕度,满足设计要求。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=672166534" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=672166534" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="铅铋反应堆环形燃料结构热工水力分析方法研究  铅铋环形燃料热工 核技术 · 2021 · 王婷 赵鹏程 刘紫静 朱恩平 于涛
+wang ting;zhao pengcheng;liu zijing;zhu enping;yu tao(school of nuclear science and technology,university of south china,hengyang 421001,china) 铅铋环形燃料热工 并联通道  多支路在共同进出口条件下分配流量。 铅铋环形燃料热工">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>铅铋环形燃料热工</span><span>铅铋环形燃料热工</span></div>
+          <h2>铅铋反应堆环形燃料结构热工水力分析方法研究</h2>
+          
+          <p class="meta">核技术 · 2021 · 王婷 赵鹏程 刘紫静 朱恩平 于涛
+WANG Ting;ZHAO Pengcheng;LIU Zijing;ZHU Enping;YU Tao(School of Nuclear Science and Technology,University of South China,Hengyang 421001,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>闭式并联多通道解耦流量与热量分配，与同类程序差在3%内，再对多种排列多目标评价。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>闭式并联多通道解耦流量与热量分配，与同类程序差在3%内，再对多种排列多目标评价。</li></ul></section>
+        <section><h3>不足</h3><ul><li>3%是程序互比，最优排列受评价权重与几何约束影响。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>以同边界Fluent独立对照内外流量、壁温与压降。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>并联通道</h4><p>多支路在共同进出口条件下分配流量。</p><p class="context"><b>本文语境</b> 铅铋环形燃料热工</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>采用环形燃料可显著提高铅铋反应堆的堆芯功率密度,对实现反应堆小型化设计和经济性提高具有重要意义。本文基于闭式并联多通道模型和量子遗传算法,通过流量分配和热量分配的解耦计算,开发了铅铋快堆环形燃料热工水力分析程序;然后以燃料芯块最高温度、燃料包壳最高温度、内外出口温差、压降、堆芯功率为评价指标,采用多目标综合评价法开展了环形燃料组件最佳排列方式研究。结果表明:开发的铅铋快堆环形燃料热工水力分析程序与新加坡南洋理工大学开发的同类程序计算对比,结果误差在3%以内,流量分配和热量分配的解耦计算可在确保计算精度的基础上,显著提高程序计算效率;对于环形燃料组件最佳排列方式,从安全的角度考虑,18×18排列是较好的选择;从经济性的角度考虑,16×16排列是最佳的选择;综合安全和经济性统筹考虑,19×19排列具有较佳的安全性能和经济性。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7105773716" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7105773716" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="参数不确定性下压水堆燃料棒非线性流致振动磨损研究  燃料棒磨损不确定性 核技术 · 2025 · 李磊 李鹏
+li lei;li peng(school of mechanics and aerospace engineering,southwest jiaotong university,chengdu 610031,china) 燃料棒磨损不确定性 archard模型  以载荷和滑动距离等估计磨损量。 燃料棒磨损不确定性">
+      <header class="paper-head">
+        <span class="number">03</span>
+        <div>
+          <div class="chips"><span>燃料棒磨损不确定性</span><span>燃料棒磨损不确定性</span></div>
+          <h2>参数不确定性下压水堆燃料棒非线性流致振动磨损研究</h2>
+          
+          <p class="meta">核技术 · 2025 · 李磊 李鹏
+LI Lei;LI Peng(School of Mechanics and Aerospace Engineering,Southwest Jiaotong University,Chengdu 610031,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>间隙支承非线性振动结合Archard磨损与切比雪夫区间，显示不同输入显著改变磨损速率区间。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>间隙支承非线性振动结合Archard磨损与切比雪夫区间，显示不同输入显著改变磨损速率区间。</li></ul></section>
+        <section><h3>不足</h3><ul><li>区间不是概率分布，磨损系数仍需材料试验。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>Mechanical同一激励下比较间隙和格架松弛的最坏磨损位置。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>Archard模型</h4><p>以载荷和滑动距离等估计磨损量。</p><p class="context"><b>本文语境</b> 燃料棒磨损不确定性</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>燃料棒与支撑格架间的微动磨损(Grid-To-Rod Fretting,GTRF)是导致压水堆燃料棒失效的主要原因,准确预测GTRF是压水堆燃料设计的重要问题。由于影响GTRF的主要因素中普遍存在不确定性,因此本文考虑系统参数的不确定性,研究了含参数不确定性的压水堆燃料棒非线性流致振动及其所致的磨损问题。首先考虑燃料棒与间隙支撑格架之间的相互作用,建立了其在冷却剂中的非线性振动模型。然后分析了系统非线性振动响应特征,并结合Archard磨损模型研究了振动磨损速率的动力学特性。最后考虑燃料棒由于高温、辐照、格架松弛以及初始结构制造公差等因素而导致的模型参数不确定性,基于切比雪夫区间算法开展了磨损速率的不确定性分析。结果表明:燃料棒磨损速率与结构非线性运动状态密切相关;不同的不确定性参数对磨损速率的影响程度不同,更会导致磨损速率的不确定性区间出现显著差异。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7202440103" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7202440103" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="钠冷快堆蒸汽发生器管侧流场数值计算  钠冷蒸汽发生器管侧流动 中国核电 · 2026 · 许哲涵 胡杨 李文姝 姚尧 李长海 王成龙 王海卫 颜军明
+xu zhehan;hu yang;li wenshu;yao yao;li changhai;wang chenglong;wang haiwei;yan junming(cnnc xiapu nuclear power co.,ltd.,ningde,fujian prov.355100,china;xi’an thermal power research institude company,xi’an,shaanxi prov.710054,china;school of nuclear science and technology,xi’an jiaotong university,xi’an,shaanxi prov.710049,china) 钠冷蒸汽发生器管侧流动 节流装置  通过局部流动阻力调节管侧流量分配的部件。 钠冷蒸汽发生器管侧流动">
+      <header class="paper-head">
+        <span class="number">04</span>
+        <div>
+          <div class="chips"><span>钠冷蒸汽发生器管侧流动</span><span>钠冷蒸汽发生器管侧流动</span></div>
+          <h2>钠冷快堆蒸汽发生器管侧流场数值计算</h2>
+          
+          <p class="meta">中国核电 · 2026 · 许哲涵 胡杨 李文姝 姚尧 李长海 王成龙 王海卫 颜军明
+XU Zhehan;HU Yang;LI Wenshu;YAO Yao;LI Changhai;WANG Chenglong;WANG Haiwei;YAN Junming(CNNC Xiapu Nuclear Power Co.,Ltd.,Ningde,Fujian Prov.355100,China;Xi’an Thermal Power Research Institude Company,Xi’an,Shaanxi Prov.710054,China;School of Nuclear Science and Technology,Xi’an Jiaotong University,Xi’an,Shaanxi Prov.710049,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>精细几何CFD中节流装置贡献最大的压力损失，所算各换热管流量分配较均匀。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>精细几何CFD中节流装置贡献最大的压力损失，所算各换热管流量分配较均匀。</li></ul></section>
+        <section><h3>不足</h3><ul><li>清洁与实际堵塞状态的沉积和清洗动力学不明确，摘要未报告实测压差。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>先用单元压差校准等效阻力，再逐组阻塞对照最小管流量。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>节流装置</h4><p>通过局部流动阻力调节管侧流量分配的部件。</p><p class="context"><b>本文语境</b> 钠冷蒸汽发生器管侧流动</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>钠冷快堆蒸汽发生器设计结构复杂,管侧流体进入蒸汽发生器后流经节流装置进入换热管系,随着蒸汽发生器长时间投入运行,节流装置内部易被管侧杂质堵塞。为了制定切实可行的蒸汽发生器管侧杂质化学清洗方案,需掌握钠冷快堆蒸汽发生器管侧流体流动情况,故有必要开展核电厂快堆蒸汽发生器管侧流场CFD模拟。通过建立快堆蒸汽发生器精细化几何模型,模拟不同状态下的流体流经蒸汽发生器的流动情况,计算得到节流装置内流场分布情况,并对不同工况下蒸汽发生器进出口压差、换热管系内最大最小速度差进行分析计算。研究发现,流体流经节流装置的压力损失占比最大,蒸汽发生器每根换热管内的流量分配较为均匀,蒸汽发生器进出口压差大小主要受进入蒸汽发生器流量的影响。本文的研究对核电厂快堆蒸汽发生器的化学清洗方案设计具有一定参考价值。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7203510583" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7203510583" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article></div><div class="empty" id="empty">没有找到匹配的文献。</div><aside class="method"><strong>阅读说明</strong><br>本页依据公开题录和摘要判断研究内容，提炼核心观点、创新点、不足与未来方向；“参数提醒”标出适合进一步下载全文并提取结构参数的文献。研究判断属于摘要证据上的分析推导，引用或开展工程分析前，请回到 DOI 或来源页面核对原文。<p>本轮检索X-MOL 544条候选，成功读取55篇详情，Crossref核对55篇DOI和题名，正式选入47篇。维普15组检索，读取60个详情，选入52篇。按DOI、规范题名和来源URL跨历史归档去重。研究判断以可见完整摘要及所列证据为依据。</p></aside></main>
+  <script>
+    const buttons=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('.paper-card')],search=document.querySelector('#search'),empty=document.querySelector('#empty');let filter='all';
+    function update(){const q=search.value.trim().toLowerCase();let shown=0;cards.forEach(c=>{const ok=(filter==='all'||c.dataset.source===filter)&&(!q||c.dataset.search.includes(q));c.hidden=!ok;if(ok)shown++});empty.style.display=shown?'none':'block'}
+    buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;update()}));search.addEventListener('input',update);
+    document.querySelector('#share').addEventListener('click',async()=>{const data={title:document.title,text:'先进反应堆每日文献阅读',url:location.href};if(navigator.share){await navigator.share(data)}else{await navigator.clipboard.writeText(location.href);const b=document.querySelector('#share');b.textContent='链接已复制';setTimeout(()=>b.textContent='分享本页',1800)}});
+  </script>
+</body></html>

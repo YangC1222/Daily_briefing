@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="2026-11-19 先进反应堆每日文献阅读：X-MOL 英文文献与维普中文文献双语摘要、核心观点、创新点、不足和未来方向。">
+  <meta name="theme-color" content="#071827">
+  <title>2026-11-19 先进反应堆文献阅读</title>
+  <style>
+    :root{--ink:#e8f4f5;--muted:#93aeb5;--bg:#04111c;--panel:#0a2030;--line:#173c4d;--cyan:#59d9df;--blue:#3b82f6;--gold:#f6c85f;--paper:#f4fbfa;--dark:#08202c}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 82% -5%,#123c50 0,transparent 36%),var(--bg);color:var(--ink);font:15px/1.75 Inter,"PingFang SC","Microsoft YaHei",sans-serif}
+    a{color:inherit} .shell{width:min(1180px,calc(100% - 32px));margin:auto}
+    .hero{padding:72px 0 48px;border-bottom:1px solid var(--line)} .eyebrow{color:var(--cyan);font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    h1{font-size:clamp(36px,6vw,70px);line-height:1.05;max-width:900px;margin:14px 0 20px;letter-spacing:-.04em} .lede{max-width:760px;color:#bcd0d4;font-size:18px}
+    .stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px} .stat strong{font-size:30px;display:block;color:white} .stat span{color:var(--muted)}
+    .toolbar{position:sticky;top:0;z-index:9;background:rgba(4,17,28,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .toolbar .shell{display:flex;gap:10px;align-items:center;padding:12px 0;flex-wrap:wrap} button,.search{border:1px solid var(--line);background:#0b2434;color:var(--ink);border-radius:999px;padding:10px 15px;font:inherit}
+    button{cursor:pointer;font-weight:700} button.active{background:var(--cyan);color:#032029;border-color:var(--cyan)} .share{margin-left:auto;background:transparent}
+    .search{min-width:240px;flex:1;outline:none} .search:focus{border-color:var(--cyan)}
+    main{padding:36px 0 80px} .paper-card{background:var(--paper);color:var(--dark);border-radius:18px;padding:26px;margin:0 0 20px;box-shadow:0 10px 35px rgba(0,0,0,.18)}
+    .paper-head{display:grid;grid-template-columns:58px 1fr;gap:16px} .number{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--dark);color:var(--cyan);font-weight:900}
+    h2{font-size:24px;line-height:1.35;margin:8px 0 4px} .title-en{color:#4b6269;font-family:Georgia,serif;font-size:16px;margin:0 0 5px} .meta{color:#5f747b;margin:5px 0;font-size:13px}
+    .chips{display:flex;gap:7px;flex-wrap:wrap} .chips span{background:#dceff0;color:#155362;border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700}
+    .analysis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0} .analysis-grid section{background:white;border:1px solid #d9e8e8;border-radius:12px;padding:15px 18px}
+    h3{margin:0 0 7px;font-size:15px;color:#0c6170} ul{margin:0;padding-left:20px} li+li{margin-top:5px} .muted{color:#657a80}
+    .parameter-alert{border-left:4px solid var(--gold);background:#fff5d9;padding:10px 13px;margin:12px 0;border-radius:0 8px 8px 0}
+    .glossary{margin:22px 0;padding:18px;border:1px solid #c9dfdd;border-radius:14px;background:#edf8f6} .glossary>h3{font-size:17px;margin-bottom:12px} .term-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px} .term{background:white;border:1px solid #d7e7e5;border-radius:10px;padding:13px 14px} .term h4{margin:0 0 7px;color:#0a6470;font-size:15px} .term h4 small{display:block;color:#668087;font-weight:500;font-size:12px;margin-top:2px} .term p{margin:5px 0;font-size:14px} .term .context{color:#536c73} .term .context b{color:#0a6470;margin-right:4px}
+    .research{margin:54px 0 0;padding-top:42px;border-top:1px solid var(--line)} .research>h2{font-size:clamp(30px,5vw,48px);color:white;margin:8px 0} .research-lede{max-width:900px;color:#bed1d5;font-size:17px} .opportunity{margin:18px 0;padding:24px;background:#0b2434;border:1px solid #1c4c5f;border-radius:18px} .opportunity-head{display:flex;gap:14px;align-items:center} .opportunity-head span{flex:none;background:var(--gold);color:#352a08;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:900} .opportunity-head h3{margin:0;color:white;font-size:22px} .opportunity-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px} .opportunity-grid section{background:#102d3e;border-radius:12px;padding:15px 18px} .opportunity h4{color:var(--cyan);margin:0 0 7px} .opportunity p,.opportunity li{color:#c3d6da} .opportunity details{border-top-color:#1d4a5c} .evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px} .research-note{color:#91abb1;font-size:13px;margin-top:18px} .web-research{border-top-color:var(--cyan)} .web-opportunity{border-color:#287489} .priority-change{margin:12px 0 0;color:#9fd4d9!important} .priority-change b{color:var(--gold);margin-right:6px} .source-list{padding-left:21px} .source-list li{margin-bottom:12px} .source-list a{color:var(--cyan);font-weight:800;text-decoration:none} .source-list p{margin:3px 0 0}
+    details{border-top:1px solid #cfdfdf;margin-top:18px;padding-top:14px} summary{cursor:pointer;color:#116978;font-weight:800} .abstracts{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding-top:15px} .abstracts p{margin:0;text-align:justify}
+    footer{display:flex;gap:14px;align-items:center;border-top:1px solid #cfdfdf;margin-top:18px;padding-top:13px;color:#64777c;font-size:13px} footer a{font-weight:800;color:#0b697a;text-decoration:none} footer span{margin-left:auto}
+    .method{margin-top:42px;border:1px solid var(--line);border-radius:14px;padding:22px;color:#b8cdd1} .empty{display:none;text-align:center;padding:70px 0;color:var(--muted)}
+    @media(max-width:720px){.hero{padding-top:46px}.shell{width:min(100% - 22px,1180px)}.share{margin-left:0}.search{order:3;flex-basis:100%}.paper-card{padding:18px}.paper-head{grid-template-columns:1fr}.number{width:38px;height:38px}.analysis-grid,.abstracts,.opportunity-grid,.evidence-grid{grid-template-columns:1fr}footer{flex-wrap:wrap}footer span{margin-left:0;width:100%}}
+    @media print{.toolbar{display:none}body{background:white;color:#111}.hero{color:#111}.paper-card{box-shadow:none;border:1px solid #bbb;break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <header class="hero"><div class="shell"><div class="eyebrow">Daily Reactor Literature Brief</div><h1>先进反应堆<br>每日文献阅读</h1><p class="lede">聚焦地面动力堆、热管堆、气冷堆、燃料碎片/碎片床与核—热—力多物理场耦合，面向反应堆热工安全及 ANSYS 热工结构仿真的中英文摘要研读。</p><div class="stats"><div class="stat"><strong>2026-11-19</strong><span>本期日期</span></div><div class="stat"><strong>1</strong><span>X-MOL 英文文献</span></div><div class="stat"><strong>3</strong><span>维普中文文献</span></div></div></div></header>
+  <nav class="toolbar"><div class="shell"><button class="active" data-filter="all">全部 4</button><button data-filter="xmol">X-MOL 1</button><button data-filter="cqvip">维普 3</button><input class="search" id="search" placeholder="搜索题目、方向、期刊或作者" aria-label="搜索文献"><button class="share" id="share">分享本页</button></div></nav>
+  <main class="shell"><aside class="method">2026-11-19日期归档。本批于2026-12-02实际采集并审读。X-MOL英文近30天未读回溯1篇。维普中文3篇，其中2026年刊0篇，较早方法基线3篇。距最低目标尚差英文9篇、中文5篇。较早中文基线单独标明刊年和用途，不计当期新增目标。</aside><div id="papers">
+    <article class="paper-card" data-source="xmol" data-search="氦氙混合物在pche中的热工性能 thermo-hydraulic performance analysis of various helium-xenon gas mixtures in printed circuit heat exchanger 气体换热与关联式 progress in nuclear energy · 2026-11-16 · tianshi wang, jinyu wang, zhongchun li, dongchuan su, chaoran guan, xiang chai, hui he, tengfei zhang, jinbiao xiong, xiaojing liu 气体换热与关联式 火用  相对给定环境状态可转化为有用功的能量份额。 气体换热与关联式">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>气体换热与关联式</span><span>气体换热与关联式</span></div>
+          <h2>氦氙混合物在PCHE中的热工性能</h2>
+          <p class="title-en">Thermo-hydraulic performance analysis of various helium-xenon gas mixtures in printed circuit heat exchanger</p>
+          <p class="meta">Progress in Nuclear Energy · 2026-11-16 · Tianshi Wang, Jinyu Wang, Zhongchun Li, Dongchuan Su, Chaoran Guan, Xiang Chai, Hui He, Tengfei Zhang, Jinbiao Xiong, Xiaojing Liu</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>CFD比较Pr=0.21–0.69，所评估40–60 g/mol平均摩尔质量的气体热量与火用传递表现较优，生成Nu和Fanning摩擦关联。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>CFD比较Pr=0.21–0.69，所评估40–60 g/mol平均摩尔质量的气体热量与火用传递表现较优，生成Nu和Fanning摩擦关联。</li></ul></section>
+        <section><h3>不足</h3><ul><li>新增两个混合比仍以模拟验证，摘要未给实际换热器试验或全系统最优。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>Fluent使用独立物性与试验数据，区分摩擦系数定义与计算边界。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>火用</h4><p>相对给定环境状态可转化为有用功的能量份额。</p><p class="context"><b>本文语境</b> 气体换热与关联式</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>氦氙混合物作为布雷顿循环的工作流体展现出巨大的潜力，而印刷电路换热器（PCHE）通常被用作布雷顿循环的换热器。鉴于氦氙混合物比例对热性能的显著影响，阐明不同摩尔质量的氦氙混合物在PCHE中的流动和传热动力学特性至关重要。本研究采用计算流体动力学（CFD）方法，分析了平均摩尔质量的氦氙混合物对直通道逆流式PCHE的努塞尔数、范宁摩擦系数、JF系数以及传热和火用效率的影响，研究范围涵盖了普朗特数0.21至0.69。研究结果表明，平均摩尔质量在40至60 g/mol范围内的氦氙混合物在PCHE中表现出最佳的传热和火用效率，且其局部JF系数随着雷诺数的增加而显著下降。范宁摩擦系数在不同混合比例下变化极小，偏差小于4.2%。按照解析方法，利用遗传算法，基于所研究的11种气体的模拟数据，建立了PCHE中氦氙混合物流动和传热的关联式。范宁摩擦系数和努塞尔数的关联式已通过两种新型气体混合物的模拟结果进行了验证，这两种新型气体混合物与之前研究的11种气体不同，平均偏差分别小于3%和5%。</p></div>
+          <div><h3>English abstract</h3><p lang="en">Helium-xenon mixtures emerge as promising candidates for working fluids in Brayton cycles, where printed circuit heat exchangers (PCHEs) are typically employed as recuperators. Given the significant influence of the helium-xenon mixture ratio on thermal properties, it is critical to elucidate the flow and heat transfer dynamics of these mixtures with different molar masses within PCHEs. CFD has been used to analyze the impact of the average molar mass of He-Xe mixtures on the Nusselt number, Fanning friction factor, JF factor, and the effectiveness of heat and exergy transfer in a straight-channel counter-flow PCHE, encompassing a range of Prandtl numbers from 0.21 to 0.69. The findings indicate that PCHEs utilizing helium-xenon mixtures with an average molar mass ranging from 40 to 60 g/mol demonstrate maximized effectiveness in both heat and exergy transfer, with their localized JF factors exhibiting a significant decline as the Reynolds number increases. The Fanning friction factor exhibits negligible variation across various mixture proportions, with discrepancies of less than 4.2%. Following the analytical procedures, correlations for flow and heat transfer in helium-xenon mixtures within PCHEs are developed based on simulation data for the 11 gases examined, using a genetic algorithm. The correlations for the Fanning friction factor and Nusselt number have been validated against simulation results for two novel gas mixtures, which differ from the 11 previously studied gases, yield average deviations of less than 3% and 5%, respectively.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2123723231853817856" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.pnucene.2026.106710" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2123723231853817856" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="压水堆燃料棒包壳微振磨损计算方法  包壳磨损简化 核动力工程 · 2017 · 齐欢欢 冯志鹏 吴万军 姜乃斌 黄旋
+qi huanhuan feng zhipeng wu wanjun jiang naibin huang xuan(science and technology on reactor system design technology laboratory, nuclear power institute of china, chengdu, 610213, china) 包壳磨损简化 滑移阈值  相对运动由粘着转入滑移的判据。 包壳磨损简化">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>包壳磨损简化</span><span>包壳磨损简化</span></div>
+          <h2>压水堆燃料棒包壳微振磨损计算方法</h2>
+          
+          <p class="meta">核动力工程 · 2017 · 齐欢欢 冯志鹏 吴万军 姜乃斌 黄旋
+Qi Huanhuan Feng Zhipeng Wu Wanjun Jiang Naibin Huang Xuan(Science and Technology on Reactor System Design Technology Laboratory, Nuclear Power Institute of China, Chengdu, 610213, China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>取时变夹持力、滑移阈值和Archard积分，由磨损体积推深度以评估机械完整性。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>取时变夹持力、滑移阈值和Archard积分，由磨损体积推深度以评估机械完整性。</li></ul></section>
+        <section><h3>不足</h3><ul><li>阈值决定是否滑移，材料磨损系数和时变接触力是主要待校核输入。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>用往复加载数据测定阈值并留出循环段校核。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>滑移阈值</h4><p>相对运动由粘着转入滑移的判据。</p><p class="context"><b>本文语境</b> 包壳磨损简化</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>采用Archard磨损公式作为压水堆燃料棒包壳的磨损理论模型,预测燃料棒包壳与格架之间的微振磨损,其中关键的物理量是磨损系数、燃料棒与格架之间的接触力以及滑动距离。磨损系数一般通过试验确定。随着燃耗加深,燃料棒与格架之间的接触力是时变函数,燃料棒夹持力随燃耗的变化曲线可采用试验或经验公式确定。由格架刚凸的刚度、包壳与格架的接触力以及它们之间的摩擦系数确定滑动阈值,将最大湍流激励的振动响应与滑动阈值进行比较,确定燃料棒包壳相对于格架是否存在滑动,计算燃料棒包壳在微小时间间隔内的滑移距离。几个物理量确定后,对磨损公式时间积分得到燃料棒包壳的微振磨损量。根据圆柱和表面的磨损几何关系,理论推导磨损量与磨损深度的关系,确定磨损深度,将磨损深度与相关准则进行比较,评估燃料棒包壳是否满足机械完整性的要求。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=673576509" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=673576509" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="棱柱式高温气冷堆堆芯间隙旁流模拟研究  气冷堆旁流结构 核技术 · 2021 · 董建华 汪俊 郭娟娟 张朔婷
+dong jianhua;wang jun;guo juanjuan;zhang shuoting(china nuclear power engineering co.,ltd,beijing 100840,china;tsinghua university,beijing 100840,china;china institute of nuclear industry strategy,beijing 100080,china) 气冷堆旁流结构 间隙旁流  不经预定冷却孔道而进入装配间隙的流量。 气冷堆旁流结构">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>气冷堆旁流结构</span><span>气冷堆旁流结构</span></div>
+          <h2>棱柱式高温气冷堆堆芯间隙旁流模拟研究</h2>
+          
+          <p class="meta">核技术 · 2021 · 董建华 汪俊 郭娟娟 张朔婷
+DONG Jianhua;WANG Jun;GUO Juanjuan;ZHANG Shuoting(China Nuclear Power Engineering Co.,LTD,Beijing 100840,China;Tsinghua University,Beijing 100840,China;China Institute of Nuclear Industry Strategy,Beijing 100080,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>ANSYS CFX详细模拟棱柱组件砖块、冷却孔道及间隙，所算间隙增大引起旁流上升和局部燃料温度升高。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>ANSYS CFX详细模拟棱柱组件砖块、冷却孔道及间隙，所算间隙增大引起旁流上升和局部燃料温度升高。</li></ul></section>
+        <section><h3>不足</h3><ul><li>布局和尺寸为特定堆型，寿期形变与热反馈需独立数据。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>先用间隙压降标定，再以温度热点比较等效流阻。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>间隙旁流</h4><p>不经预定冷却孔道而进入装配间隙的流量。</p><p class="context"><b>本文语境</b> 气冷堆旁流结构</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>棱柱式高温气冷堆的堆芯由燃料组件砖块分层、分区垒砌组成,考虑到加工误差以及结构装配,组件之间需要保证一定尺寸的间隙,形成的间隙流道将分流一部分堆芯冷却剂流量,简称间隙旁流。间隙旁流是堆芯结构以及堆内构件设计需要分析的重要因素,为了研究其对于反应堆热工流体性能的影响,采用商用计算流体力学(Computational Fluid Dynamics,CFD)程序ANSYS CFX针对MHTGR-350(Modular High-Temperature Gas Reactor 350 MWt)堆型堆芯活性区内流动、传热的复杂现象开展三维数值模拟,通过建立组件砖块、燃料孔道、冷却剂通道以及间隙流道的详细模型,计算得到区域内的流量分配以及温度分布情况。选取关键参数开展敏感性分析,结果显示:进入狭长间隙流道的冷却剂流量主要由堆芯的结构布置以及间隙的尺寸大小决定,间隙越大、旁流占比越大,冷却效率越差,燃料的局部温度越高。同时,在反应堆运行寿期内,间隙尺寸将随着组件形变而发生变化,引起堆内温度分布以及出口温度发生波动,间隙越大引起的波动幅度也越大,不利于堆芯运行的安全性和稳定性。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7106224826" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7106224826" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="反应堆棒束结构流致振动机理及数值研究综述  棒束振动方法 核科学与工程 · 2025 · 赵雨桐 赵亚楠
+zhao yutong;zhao yanan(school of nuclear science and technology,university of south china,hengyang of hunan prov.421001,china;key laboratory of advanced nuclear energy design and safety,ministry of education,hengyang of hunan prov.421001,china) 棒束振动方法 涡激振动  交替脱涡形成周期力驱动的振动。 棒束振动方法">
+      <header class="paper-head">
+        <span class="number">03</span>
+        <div>
+          <div class="chips"><span>棒束振动方法</span><span>棒束振动方法</span></div>
+          <h2>反应堆棒束结构流致振动机理及数值研究综述</h2>
+          
+          <p class="meta">核科学与工程 · 2025 · 赵雨桐 赵亚楠
+ZHAO Yutong;ZHAO Yanan(School of Nuclear Science and Technology,University of South China,Hengyang of Hunan Prov.421001,China;Key Laboratory of Advanced Nuclear Energy Design and Safety,Ministry of Education,Hengyang of Hunan Prov.421001,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>综述涡激、湍流、流弹和声共振激励，以及湍流与流固耦合建模进展。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>综述涡激、湍流、流弹和声共振激励，以及湍流与流固耦合建模进展。</li></ul></section>
+        <section><h3>不足</h3><ul><li>高Re、三维阵列和非稳态仍需查各原始基准。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>按主导激励选择验证指标，用高Re独立台架留出。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>涡激振动</h4><p>交替脱涡形成周期力驱动的振动。</p><p class="context"><b>本文语境</b> 棒束振动方法</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>棒束类结构广泛应用于核反应堆的燃料组件与传热系统中,在流体作用下易发生流致振动,影响设备运行的结构安全与热工稳定性。围绕反应堆中棒束结构典型的流致振动激励机制,包括涡激振动、湍流激振、流体弹性不稳定性及声共振等,系统梳理其形成机理与响应特性。在此基础上,重点综述了数值模拟方法在棒束振动研究中的应用进展,涵盖不同湍流模型、流固耦合策略及激励力建模方法。研究表明,尽管数值模拟在涡激与湍流激振建模方面取得较好成果,但在高雷诺数、三维结构阵列和非稳态响应预测等方面仍面临挑战。相关整理与归纳可为反应堆结构的抗振设计与安全评估提供理论支撑和技术参考。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7201815084" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7201815084" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article></div><div class="empty" id="empty">没有找到匹配的文献。</div><aside class="method"><strong>阅读说明</strong><br>本页依据公开题录和摘要判断研究内容，提炼核心观点、创新点、不足与未来方向；“参数提醒”标出适合进一步下载全文并提取结构参数的文献。研究判断属于摘要证据上的分析推导，引用或开展工程分析前，请回到 DOI 或来源页面核对原文。<p>本轮检索X-MOL 544条候选，成功读取55篇详情，Crossref核对55篇DOI和题名，正式选入47篇。维普15组检索，读取60个详情，选入52篇。按DOI、规范题名和来源URL跨历史归档去重。研究判断以可见完整摘要及所列证据为依据。</p></aside></main>
+  <script>
+    const buttons=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('.paper-card')],search=document.querySelector('#search'),empty=document.querySelector('#empty');let filter='all';
+    function update(){const q=search.value.trim().toLowerCase();let shown=0;cards.forEach(c=>{const ok=(filter==='all'||c.dataset.source===filter)&&(!q||c.dataset.search.includes(q));c.hidden=!ok;if(ok)shown++});empty.style.display=shown?'none':'block'}
+    buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;update()}));search.addEventListener('input',update);
+    document.querySelector('#share').addEventListener('click',async()=>{const data={title:document.title,text:'先进反应堆每日文献阅读',url:location.href};if(navigator.share){await navigator.share(data)}else{await navigator.clipboard.writeText(location.href);const b=document.querySelector('#share');b.textContent='链接已复制';setTimeout(()=>b.textContent='分享本页',1800)}});
+  </script>
+</body></html>

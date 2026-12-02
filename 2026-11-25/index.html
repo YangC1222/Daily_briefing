@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="2026-11-25 先进反应堆每日文献阅读：X-MOL 英文文献与维普中文文献双语摘要、核心观点、创新点、不足和未来方向。">
+  <meta name="theme-color" content="#071827">
+  <title>2026-11-25 先进反应堆文献阅读</title>
+  <style>
+    :root{--ink:#e8f4f5;--muted:#93aeb5;--bg:#04111c;--panel:#0a2030;--line:#173c4d;--cyan:#59d9df;--blue:#3b82f6;--gold:#f6c85f;--paper:#f4fbfa;--dark:#08202c}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 82% -5%,#123c50 0,transparent 36%),var(--bg);color:var(--ink);font:15px/1.75 Inter,"PingFang SC","Microsoft YaHei",sans-serif}
+    a{color:inherit} .shell{width:min(1180px,calc(100% - 32px));margin:auto}
+    .hero{padding:72px 0 48px;border-bottom:1px solid var(--line)} .eyebrow{color:var(--cyan);font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    h1{font-size:clamp(36px,6vw,70px);line-height:1.05;max-width:900px;margin:14px 0 20px;letter-spacing:-.04em} .lede{max-width:760px;color:#bcd0d4;font-size:18px}
+    .stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px} .stat strong{font-size:30px;display:block;color:white} .stat span{color:var(--muted)}
+    .toolbar{position:sticky;top:0;z-index:9;background:rgba(4,17,28,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .toolbar .shell{display:flex;gap:10px;align-items:center;padding:12px 0;flex-wrap:wrap} button,.search{border:1px solid var(--line);background:#0b2434;color:var(--ink);border-radius:999px;padding:10px 15px;font:inherit}
+    button{cursor:pointer;font-weight:700} button.active{background:var(--cyan);color:#032029;border-color:var(--cyan)} .share{margin-left:auto;background:transparent}
+    .search{min-width:240px;flex:1;outline:none} .search:focus{border-color:var(--cyan)}
+    main{padding:36px 0 80px} .paper-card{background:var(--paper);color:var(--dark);border-radius:18px;padding:26px;margin:0 0 20px;box-shadow:0 10px 35px rgba(0,0,0,.18)}
+    .paper-head{display:grid;grid-template-columns:58px 1fr;gap:16px} .number{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--dark);color:var(--cyan);font-weight:900}
+    h2{font-size:24px;line-height:1.35;margin:8px 0 4px} .title-en{color:#4b6269;font-family:Georgia,serif;font-size:16px;margin:0 0 5px} .meta{color:#5f747b;margin:5px 0;font-size:13px}
+    .chips{display:flex;gap:7px;flex-wrap:wrap} .chips span{background:#dceff0;color:#155362;border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700}
+    .analysis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0} .analysis-grid section{background:white;border:1px solid #d9e8e8;border-radius:12px;padding:15px 18px}
+    h3{margin:0 0 7px;font-size:15px;color:#0c6170} ul{margin:0;padding-left:20px} li+li{margin-top:5px} .muted{color:#657a80}
+    .parameter-alert{border-left:4px solid var(--gold);background:#fff5d9;padding:10px 13px;margin:12px 0;border-radius:0 8px 8px 0}
+    .glossary{margin:22px 0;padding:18px;border:1px solid #c9dfdd;border-radius:14px;background:#edf8f6} .glossary>h3{font-size:17px;margin-bottom:12px} .term-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px} .term{background:white;border:1px solid #d7e7e5;border-radius:10px;padding:13px 14px} .term h4{margin:0 0 7px;color:#0a6470;font-size:15px} .term h4 small{display:block;color:#668087;font-weight:500;font-size:12px;margin-top:2px} .term p{margin:5px 0;font-size:14px} .term .context{color:#536c73} .term .context b{color:#0a6470;margin-right:4px}
+    .research{margin:54px 0 0;padding-top:42px;border-top:1px solid var(--line)} .research>h2{font-size:clamp(30px,5vw,48px);color:white;margin:8px 0} .research-lede{max-width:900px;color:#bed1d5;font-size:17px} .opportunity{margin:18px 0;padding:24px;background:#0b2434;border:1px solid #1c4c5f;border-radius:18px} .opportunity-head{display:flex;gap:14px;align-items:center} .opportunity-head span{flex:none;background:var(--gold);color:#352a08;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:900} .opportunity-head h3{margin:0;color:white;font-size:22px} .opportunity-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px} .opportunity-grid section{background:#102d3e;border-radius:12px;padding:15px 18px} .opportunity h4{color:var(--cyan);margin:0 0 7px} .opportunity p,.opportunity li{color:#c3d6da} .opportunity details{border-top-color:#1d4a5c} .evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px} .research-note{color:#91abb1;font-size:13px;margin-top:18px} .web-research{border-top-color:var(--cyan)} .web-opportunity{border-color:#287489} .priority-change{margin:12px 0 0;color:#9fd4d9!important} .priority-change b{color:var(--gold);margin-right:6px} .source-list{padding-left:21px} .source-list li{margin-bottom:12px} .source-list a{color:var(--cyan);font-weight:800;text-decoration:none} .source-list p{margin:3px 0 0}
+    details{border-top:1px solid #cfdfdf;margin-top:18px;padding-top:14px} summary{cursor:pointer;color:#116978;font-weight:800} .abstracts{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding-top:15px} .abstracts p{margin:0;text-align:justify}
+    footer{display:flex;gap:14px;align-items:center;border-top:1px solid #cfdfdf;margin-top:18px;padding-top:13px;color:#64777c;font-size:13px} footer a{font-weight:800;color:#0b697a;text-decoration:none} footer span{margin-left:auto}
+    .method{margin-top:42px;border:1px solid var(--line);border-radius:14px;padding:22px;color:#b8cdd1} .empty{display:none;text-align:center;padding:70px 0;color:var(--muted)}
+    @media(max-width:720px){.hero{padding-top:46px}.shell{width:min(100% - 22px,1180px)}.share{margin-left:0}.search{order:3;flex-basis:100%}.paper-card{padding:18px}.paper-head{grid-template-columns:1fr}.number{width:38px;height:38px}.analysis-grid,.abstracts,.opportunity-grid,.evidence-grid{grid-template-columns:1fr}footer{flex-wrap:wrap}footer span{margin-left:0;width:100%}}
+    @media print{.toolbar{display:none}body{background:white;color:#111}.hero{color:#111}.paper-card{box-shadow:none;border:1px solid #bbb;break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <header class="hero"><div class="shell"><div class="eyebrow">Daily Reactor Literature Brief</div><h1>先进反应堆<br>每日文献阅读</h1><p class="lede">聚焦地面动力堆、热管堆、气冷堆、燃料碎片/碎片床与核—热—力多物理场耦合，面向反应堆热工安全及 ANSYS 热工结构仿真的中英文摘要研读。</p><div class="stats"><div class="stat"><strong>2026-11-25</strong><span>本期日期</span></div><div class="stat"><strong>3</strong><span>X-MOL 英文文献</span></div><div class="stat"><strong>3</strong><span>维普中文文献</span></div></div></div></header>
+  <nav class="toolbar"><div class="shell"><button class="active" data-filter="all">全部 6</button><button data-filter="xmol">X-MOL 3</button><button data-filter="cqvip">维普 3</button><input class="search" id="search" placeholder="搜索题目、方向、期刊或作者" aria-label="搜索文献"><button class="share" id="share">分享本页</button></div></nav>
+  <main class="shell"><aside class="method">2026-11-25日期归档。本批于2026-12-02实际采集并审读。X-MOL英文近30天未读回溯3篇。维普中文3篇，其中2026年刊1篇，较早方法基线2篇。距最低目标尚差英文7篇、中文4篇。较早中文基线单独标明刊年和用途，不计当期新增目标。</aside><div id="papers">
+    <article class="paper-card" data-source="xmol" data-search="异构cpu–gpu堆芯子通道程序eagle development of a cpu–gpu heterogeneous core thermal–hydraulics solver for high-fidelity multiphysics simulations 热工求解与性能 annals of nuclear energy · 2026-11-18 · chao chen, guohua chen, tao wang 热工求解与性能 子通道  以棒束相邻流体区域作为离散控制体进行热工水力计算。 热工求解与性能">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>热工求解与性能</span><span>热工求解与性能</span></div>
+          <h2>异构CPU–GPU堆芯子通道程序EAGLE</h2>
+          <p class="title-en">Development of a CPU–GPU heterogeneous core thermal–hydraulics solver for high-fidelity multiphysics simulations</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-11-18 · Chao Chen, Guohua Chen, Tao Wang</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>双流体三场并考虑芯块及包壳变形；以单双相数据校核，十GPU耦合算例达到分钟级。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>双流体三场并考虑芯块及包壳变形。</li></ul></section>
+        <section><h3>不足</h3><ul><li>不同程序、硬件和收敛准则仅支持工程吞吐量比较，正式数值验证及真实瞬态尚待开展。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>开展更系统的数值验证与确认，并拓展插件式框架。</li></ul><b>分析推导</b><ul><li>在同网格与误差容限比较CPU/GPU端到端耗时，再核对温度与空泡分布。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>子通道</h4><p>以棒束相邻流体区域作为离散控制体进行热工水力计算。</p><p class="context"><b>本文语境</b> 热工求解与性能</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>反应堆技术的最新进展，特别是第四代反应堆和模块化反应堆的发展，显著提高了对高保真、高效多物理场分析的需求。为了应对这些挑战，本研究开发了EAGLE，这是一款基于CPU-GPU异构计算架构的高性能子通道分析代码，能够高效地进行逐棒热工水力模拟。该代码采用双流体三场求解方法，并包含一个燃料性能模块，用于考虑燃料芯块和包壳的变形以及燃耗相关效应。通过优化GPU并行矩阵求解和内存管理，EAGLE实现了有效的负载均衡以及CPU和GPU之间的高吞吐量通信。在单个RTX 3090Ti GPU上，EAGLE的实际运行时间与已发表的基于CPU集群的CTF比赛结果相当。约10³（来源摘要指数排版需核对）线程。鉴于代码、硬件和收敛标准方面的差异，这反映的是工程层面的吞吐量，而非受控硬件基准测试的结果。正式的数值验证仍是未来的工作。EAGLE 的可靠性通过与单相和两相流条件下的实验数据进行比较得到验证。此外，EAGLE 已与基于相同异构架构开发的中子学求解器耦合，利用十 GPU 平台在几分钟内实现了全堆芯、晶格分辨率的中子-热-水力耦合计算。这一能力显著提高了高分辨率堆芯分析的效率，并为反应堆设计和安全评估提供了强大的工具。未来的工作将集中于在真实的瞬态条件下验证代码现有的瞬态框架，并开发基于插件的模块化框架。</p></div>
+          <div><h3>English abstract</h3><p lang="en">Recent advancements in reactor technology, particularly the development of Generation IV and modular reactors, have significantly increased the demand for high-fidelity and efficient multiphysics analysis. To address these challenges, this study presents the development of EAGLE, a high-performance subchannel analysis code built on a CPU–GPU heterogeneous computing architecture, enabling efficient pin-wised thermal–hydraulic simulations. The code employs a two-fluid, three-field solution approach and includes a fuel performance module that accounts for pellet and cladding deformation as well as burnup-dependent effects. By optimizing GPU-parallel matrix solving and memory management, EAGLE achieves effective load balancing and high-throughput communication between CPUs and GPUs. On a single RTX 3090Ti GPU, EAGLE achieves wall-clock times comparable to published CTF results on CPU clusters with ∼103 threads. Given disparities in codes, hardware, and convergence criteria, this reflects engineering-level throughput rather than a controlled hardware benchmark. Formal numerical verification remains future work. The reliability of EAGLE is validated through comparisons with experimental data from both single-phase and two-phase flow conditions. Furthermore, EAGLE has been coupled with a neutronics solver developed on the same heterogeneous architecture, achieving full-core, lattice-resolution neutronic–thermal–hydraulic coupled calculations within a timescale of minutes using a ten-GPU platform. This capability significantly enhances the efficiency of high-resolution core analyses and provides a powerful tool for reactor design and safety assessment. Future work will focus on validating the code’s existing transient framework under genuine transient conditions and developing a plugin-based modular framework.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2125677968786468864" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.112956" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2125677968786468864" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="非能动冷却水系统缩比畸变 cfd assessment of scaling distortions in passive cooling water systems smr实验相似性 annals of nuclear energy · 2026-11-23 · jong chull jo, yong kab lee smr实验相似性 π定理  用独立无量纲组合描述相似关系。 smr实验相似性">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>SMR实验相似性</span><span>SMR实验相似性</span></div>
+          <h2>非能动冷却水系统缩比畸变</h2>
+          <p class="title-en">CFD assessment of scaling distortions in passive cooling water systems</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-11-23 · Jong Chull Jo, Yong Kab Lee</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>CFD比较原型与13个比例模型，Π定理方法优于线性缩放，长度/直径缩比不一致时流量偏差可变号。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>CFD比较原型与13个比例模型，Π定理方法优于线性缩放，长度/直径缩比不一致时流量偏差可变号。</li></ul></section>
+        <section><h3>不足</h3><ul><li>计算中的保守性只针对流量且依几何比例；仍需实验。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>Fluent同一边界下比较缩比回路的压降、流量和峰值温度。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>Π定理</h4><p>用独立无量纲组合描述相似关系。</p><p class="context"><b>本文语境</b> SMR实验相似性</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>本研究通过计算流体动力学 (CFD) 模拟，评估了先进水冷反应堆（特别是小型模块化反应堆 (SMR)）中使用的被动冷却水系统 (PCWS) 的尺度畸变。由于在设计阶段进行全尺寸原型测试不切实际，缩比测试设施必须忠实地复现原型的热工水力行为。本研究通过将基准原型与 13 个几何缩比模型进行比较，并考察不同长度和直径缩比下的质量流量畸变，来评估基于 π 定理的尺度定律的物理有效性。结果表明，基于 π 定理的方法（与三级尺度和分层两级尺度 (H2TS) 方法一致）优于线性尺度，尤其是在较大尺度下。当几何长宽比保持不变时，畸变最小；但当直径缩比偏离长度缩比，或直径或长度缩比偏离 1 时，畸变会显著增加。研究发现，质量流量畸变的方向取决于直径与长度的比例关系：对于较大的直径比例，该方法会低估流量（保守）；而当直径比相对于长度比较小时，则会高估流量（非保守）。在系统代码验证中，必须考虑这两种情况。这些发现为小型模块化反应堆（SMR）热工水力试验设施的监管验证和许可提供了定量依据。</p></div>
+          <div><h3>English abstract</h3><p lang="en">This study evaluates scaling distortions in passive cooling water systems (PCWSs) used in advanced water-cooled reactors, particularly small modular reactors (SMRs), through computational fluid dynamics (CFD) simulations. Because full-scale prototype testing is impractical during the design stage, scaled test facilities must faithfully replicate prototype thermal–hydraulic behavior. The physical validity of Pi theorem–based scaling laws is assessed by comparing a benchmark prototype against 13 geometrically scaled models and examining mass flowrate distortions across varied length and diameter scaling ratios. Results demonstrate that the Pi theorem–based method — consistent with the three-level scaling and hierarchical two-tier scaling (H2TS) approaches — outperforms linear scaling, particularly at larger scales. Distortions are minimized when geometric aspect ratios are preserved but increase substantially when the diameter scaling ratio diverges from the length scaling ratio and when either diameter or length scaling ratio deviates from unity. The direction of the mass flowrate distortion is found to depend on the relationship between the diameter and length scaling ratios: the method underestimates the flowrate (conservative) for large diameter scale-up ratios but can overestimate it (non-conservative) when the diameter ratio is small relative to the length ratio. Both behaviors must be accounted for in system code validation. These findings provide a quantitative basis for regulatory validation and licensing of SMR thermal–hydraulic test facilities.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2125687482671706112" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.113063" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2125687482671706112" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="液态金属窄矩形通道的不规则粗糙度 thermal-hydraulic effects of irregular roughness in liquid metal cooled narrow rectangular channels 液态金属传热 progress in nuclear energy · 2026-11-25 · xue zhang, baiping wang, wenpei feng, xiaoqiang he, jian deng, hongxing yu 液态金属传热 rq  粗糙高度的均方根。 液态金属传热">
+      <header class="paper-head">
+        <span class="number">03</span>
+        <div>
+          <div class="chips"><span>液态金属传热</span><span>液态金属传热</span></div>
+          <h2>液态金属窄矩形通道的不规则粗糙度</h2>
+          <p class="title-en">Thermal-hydraulic effects of irregular roughness in liquid metal cooled narrow rectangular channels</p>
+          <p class="meta">Progress in Nuclear Energy · 2026-11-25 · Xue Zhang, Baiping Wang, Wenpei Feng, Xiaoqiang He, Jian Deng, Hongxing Yu</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>用高斯随机表面和恒热流模型分析，较高Pe下平均Nu最高提高60%，同时摩阻和压降显著上升。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>用高斯随机表面和恒热流模型分析，较高Pe下平均Nu最高提高60%，同时摩阻和压降显著上升。</li></ul></section>
+        <section><h3>不足</h3><ul><li>以Rq单值归纳不能覆盖形貌相关长度、低Pr湍流模型和老化条件。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>Fluent对比解析粗糙面与等效壁面模型，保留压降和局部壁温双指标。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>Rq</h4><p>粗糙高度的均方根。</p><p class="context"><b>本文语境</b> 液态金属传热</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>长期冲蚀腐蚀产生的不规则壁面粗糙度会显著影响液态金属冷却窄矩形通道的热工水力性能。本研究构建了一个由高斯分布高度波动构成的三维随机粗糙表面，并用均方根粗糙度Rq对其进行表征。将生成的粗糙度施加到矩形通道的加热壁面上，并建立了一个三维数值模型，用于研究恒定壁面热流密度条件下的耦合流动和传热过程。特别关注了低普朗特数液态金属的湍流传热建模。数值结果与已发表的经验关联式和实验测量结果进行了对比。研究发现，Rq的增大加剧了近壁流动分离和横向混合，从而削弱了热边界层，提高了对流传热。在高佩克莱数下，平均努塞尔数比光滑壁面情况高出60%。同时，传热性能的提升伴随着显著的水力性能损失，摩擦系数和压降均随粗糙度的增加而显著增大，并逐渐趋近于雷诺数不敏感的完全粗糙状态。这些结果为评估液态金属冷却反应堆通道中粗糙度引起的热工水力性能变化提供了定量依据。</p></div>
+          <div><h3>English abstract</h3><p lang="en">Irregular wall roughness produced by long-term erosion-corrosion may significantly affect the thermal-hydraulic performance of liquid-metal-cooled narrow rectangular channels. In this study, a three-dimensional random rough surface was constructed from Gaussian-distributed height fluctuations and characterized by the root-mean-square roughness, Rq. The generated roughness was imposed on the heated walls of a rectangular channel, and a three-dimensional numerical model was developed to investigate the coupled flow and heat transfer processes under constant wall heat flux conditions. Special consideration was given to turbulent heat transfer modeling for low-Prandtl-number liquid metals. The numerical results were assessed against published empirical correlations and experimental measurements. It was found that increasing Rq intensifies near-wall flow separation and cross-stream mixing, thereby weakening the thermal boundary layer and improving convective heat transfer. At high Peclet numbers, the average Nusselt number was up to 60% higher than that in the smooth-wall case. Meanwhile, the enhancement in heat transfer was accompanied by a substantial hydraulic penalty, as both the friction factor and pressure drop increased significantly with roughness and gradually approached a Reynolds-number-insensitive fully rough state. These results provide a quantitative basis for evaluating roughness-induced thermal-hydraulic performance changes in liquid-metal-cooled reactor channels.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2126906374417035264" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.pnucene.2026.106715" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2126906374417035264" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="熔盐冷却球床实验堆堆内热源分布计算与分析  熔盐热源映射 原子能科学技术 · 2020 · 杨璞 严睿 邹杨 于世和 朱贵凤 周波 马玉雯
+yang pu;yan rui;zou yang;yu shihe;zhu guifeng;zhou bo;ma yuwen(shanghai institute of applied physics,chinese academy of sciences,shanghai 201800,china;university of chinese academy of sciences,beijing 100049,china) 熔盐热源映射 体积释热率  单位体积的能量沉积功率。 熔盐热源映射">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>熔盐热源映射</span><span>熔盐热源映射</span></div>
+          <h2>熔盐冷却球床实验堆堆内热源分布计算与分析</h2>
+          
+          <p class="meta">原子能科学技术 · 2020 · 杨璞 严睿 邹杨 于世和 朱贵凤 周波 马玉雯
+YANG Pu;YAN Rui;ZOU Yang;YU Shihe;ZHU Guifeng;ZHOU Bo;MA Yuwen(Shanghai Institute of Applied Physics,Chinese Academy of Sciences,Shanghai 201800,China;University of Chinese Academy of Sciences,Beijing 100049,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>MCNP计算TMSR-SF1各区域释热率，球燃料占94%以上，冷却盐和其他部件亦有能量沉积。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>MCNP计算TMSR-SF1各区域释热率，球燃料占94%以上，冷却盐和其他部件亦有能量沉积。</li></ul></section>
+        <section><h3>不足</h3><ul><li>摘要为输运计算结果，非局部热流实测；需核对计数误差。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>将燃料发热和非燃料沉积分开守恒映射到Fluent。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>体积释热率</h4><p>单位体积的能量沉积功率。</p><p class="context"><b>本文语境</b> 熔盐热源映射</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>熔盐冷却球床堆采用球形燃料元件,冷却剂采用高温熔盐,其堆内热源分布与压水堆有着明显的区别,而与同样使用球形燃料元件的高温气冷堆相比,燃料球产生的中子和γ会在冷却剂中沉积更多的能量,因此准确计算堆内释热率分布对于这种新型反应堆的热工水力设计、瞬态分析、结构力学设计等都有重要意义。本文使用蒙特卡罗计算程序MCNP对中国科学院设计的10 MW固态燃料钍基熔盐实验堆(TMSR-SF1)堆内的释热率分布进行了详细计算研究,通过使用光子产生偏倚卡(pikmt),经过3次MCNP输运计算得到了TMSR-SF1寿期初(BOL)及寿期末(EOL)堆内各部件的总释热率、体积释热率分布和最大体积释热率。计算结果显示,燃料球释热率占堆内总释热率的94%以上,熔盐和反射层释热率占总释热率的1%以上,其他堆内部件释热率的比例都小于1%。寿期末燃料球、控制棒与石墨球的释热率均有所减少,而反射层等其他构件的释热率有所增加。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7101107955" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7101107955" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="热管反应堆用钼铼合金的研究进展  热管堆材料 材料导报 · 2023 · 邱玺 高士鑫 李权 李垣明 李文杰 辛勇
+qiu xi;gao shixin;li quan;li yuanming;li wenjie;xin yong(nuclear power institute of china,chengdu 610213,china;science and technology on reactor system design technology laboratory,chengdu 610213,china) 热管堆材料 固溶体  溶质进入基体晶格形成的均匀合金相。 热管堆材料">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>热管堆材料</span><span>热管堆材料</span></div>
+          <h2>热管反应堆用钼铼合金的研究进展</h2>
+          
+          <p class="meta">材料导报 · 2023 · 邱玺 高士鑫 李权 李垣明 李文杰 辛勇
+QIU Xi;GAO Shixin;LI Quan;LI Yuanming;LI Wenjie;XIN Yong(Nuclear Power Institute of China,Chengdu 610213,China;Science and Technology on Reactor System Design Technology Laboratory,Chengdu 610213,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>综述钼铼合金的制备、堆外物性、辐照及与燃料和工质相容性，归纳铼改善低温加工性的作用。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>综述钼铼合金的制备、堆外物性、辐照及与燃料和工质相容性，归纳铼改善低温加工性的作用。</li></ul></section>
+        <section><h3>不足</h3><ul><li>综述的相容性结论取决于材料、环境、温度及时间。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>用不同温度和加工态的公开曲线校核接触热结构模型。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>固溶体</h4><p>溶质进入基体晶格形成的均匀合金相。</p><p class="context"><b>本文语境</b> 热管堆材料</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>热管反应堆是一种采用热管将堆芯产生的热量传导至反应堆二回路或热电转换装置的新型固态反应堆,具有设计结构紧凑、固有安全性高、运行特性简单等特点,在星表能源、深海探测和陆基电源等新兴领域具有广阔应用前景,因而成为目前国内外重点研发的新型反应堆之一。钼铼合金是在金属钼中添加元素铼形成的一种二元固溶体合金,铼元素独特的“铼效应”使钼铼合金在兼具钼合金优异高温力学性能的同时,还具备其他钼合金不具有的良好低温加工性能。同时,钼铼合金在高温下与UO2、UN、UC等核燃料以及热管传热工质碱金属Li、Na、K等都具有良好的相容性,并且铼元素还是一种较好的谱移吸收体材料,可有效降低反应堆发生事故时的临界风险,因而成为国内外众多热管反应堆尤其是高温空间热管反应堆堆芯的设计材料。本文对热管反应堆用钼铼合金的研究现状及进展进行了归纳总结与梳理,包括钼铼合金的成分及相结构、钼铼合金的制造加工工艺、钼铼合金的热物理性能和力学性能等堆外性能,并对钼铼合金中子学特性、辐照性能、与燃料及热管传热工质的相容性等堆内应用性能研究现状进行了介绍。最后对钼铼合金未来的研究方向进行了展望,以期为钼铼合金的研发和工程应用提供参考。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7108844285" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7108844285" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="核用锆合金加工过程织构调控研究现状  锆合金与各向异性 中国材料进展 · 2026 · 宋国栋 张聪惠 周廉
+song guodong;zhang conghui;zhou lian(school of metallurgical engineering,xi&#x27;an university of architecture and technology,xi&#x27;an 710055,china;northwest institute of non-ferrous metals research,xi&#x27;an 710016,china) 锆合金与各向异性 织构  材料晶粒取向的统计偏好。 锆合金与各向异性">
+      <header class="paper-head">
+        <span class="number">03</span>
+        <div>
+          <div class="chips"><span>锆合金与各向异性</span><span>锆合金与各向异性</span></div>
+          <h2>核用锆合金加工过程织构调控研究现状</h2>
+          
+          <p class="meta">中国材料进展 · 2026 · 宋国栋 张聪惠 周廉
+SONG Guodong;ZHANG Conghui;ZHOU Lian(School of Metallurgical Engineering,Xi&#x27;an University of Architecture and Technology,Xi&#x27;an 710055,China;Northwest Institute of Non-ferrous Metals Research,Xi&#x27;an 710016,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>综述格架板材、压力管、包壳管三类产品的加工织构，指出皮尔格冷轧减壁与减径比影响管材织构。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>综述格架板材、压力管、包壳管三类产品的加工织构，指出皮尔格冷轧减壁与减径比影响管材织构。</li></ul></section>
+        <section><h3>不足</h3><ul><li>工艺范围与组织、服役本构的联系仍需定量验证。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>使用实测方向性力学参数，比对各向同性近似的接触压差。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>织构</h4><p>材料晶粒取向的统计偏好。</p><p class="context"><b>本文语境</b> 锆合金与各向异性</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>锆合金因其中子吸收截面系数低、耐蚀性优异及高温力学性能良好,广泛应用于制造核反应堆燃料组件的包壳管、定位格架和压力管等关键结构部件。围绕核用锆合金在热机械加工全流程中的织构调控问题,系统梳理了合金体系演变与典型工艺路线,并从相变晶体学特征、位错滑移与孪生行为、动态再结晶机制3个层面,深入分析了塑性变形对微观组织及织构演化规律的内在影响。分别针对定位格架用板材、压力管和包壳管3类主要产品,重点论述了织构调控的工艺策略与演化特征。板材可通过调节热轧温度与变形量实现基面双峰织构向横向织构的转变,并经冷轧进一步降低横向织构组分以获取目标织构;压力管的高切向织构组分主要取决于热挤压工艺参数,优化条件约为800℃配合10∶1挤压比;包壳管的织构则主要由皮尔格冷轧的Q值(减壁量与减径量之比)决定,首道次应以减径为主(Q&lt;1),最终道次需减壁优先(Q&gt;1),从而形成理想的径向织构。最后,针对当前研究中多场耦合机制不清、全流程定量预测不足等问题,指出了未来的研究方向,包括构建多尺度物理模型、开发新型合金成分体系以及引入机器学习驱动的智能化工艺设计等。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204834695" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204834695" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article></div><div class="empty" id="empty">没有找到匹配的文献。</div><aside class="method"><strong>阅读说明</strong><br>本页依据公开题录和摘要判断研究内容，提炼核心观点、创新点、不足与未来方向；“参数提醒”标出适合进一步下载全文并提取结构参数的文献。研究判断属于摘要证据上的分析推导，引用或开展工程分析前，请回到 DOI 或来源页面核对原文。<p>本轮检索X-MOL 544条候选，成功读取55篇详情，Crossref核对55篇DOI和题名，正式选入47篇。维普15组检索，读取60个详情，选入52篇。按DOI、规范题名和来源URL跨历史归档去重。研究判断以可见完整摘要及所列证据为依据。</p></aside></main>
+  <script>
+    const buttons=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('.paper-card')],search=document.querySelector('#search'),empty=document.querySelector('#empty');let filter='all';
+    function update(){const q=search.value.trim().toLowerCase();let shown=0;cards.forEach(c=>{const ok=(filter==='all'||c.dataset.source===filter)&&(!q||c.dataset.search.includes(q));c.hidden=!ok;if(ok)shown++});empty.style.display=shown?'none':'block'}
+    buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;update()}));search.addEventListener('input',update);
+    document.querySelector('#share').addEventListener('click',async()=>{const data={title:document.title,text:'先进反应堆每日文献阅读',url:location.href};if(navigator.share){await navigator.share(data)}else{await navigator.clipboard.writeText(location.href);const b=document.querySelector('#share');b.textContent='链接已复制';setTimeout(()=>b.textContent='分享本页',1800)}});
+  </script>
+</body></html>

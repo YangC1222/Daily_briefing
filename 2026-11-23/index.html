@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="2026-11-23 先进反应堆每日文献阅读：X-MOL 英文文献与维普中文文献双语摘要、核心观点、创新点、不足和未来方向。">
+  <meta name="theme-color" content="#071827">
+  <title>2026-11-23 先进反应堆文献阅读</title>
+  <style>
+    :root{--ink:#e8f4f5;--muted:#93aeb5;--bg:#04111c;--panel:#0a2030;--line:#173c4d;--cyan:#59d9df;--blue:#3b82f6;--gold:#f6c85f;--paper:#f4fbfa;--dark:#08202c}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 82% -5%,#123c50 0,transparent 36%),var(--bg);color:var(--ink);font:15px/1.75 Inter,"PingFang SC","Microsoft YaHei",sans-serif}
+    a{color:inherit} .shell{width:min(1180px,calc(100% - 32px));margin:auto}
+    .hero{padding:72px 0 48px;border-bottom:1px solid var(--line)} .eyebrow{color:var(--cyan);font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    h1{font-size:clamp(36px,6vw,70px);line-height:1.05;max-width:900px;margin:14px 0 20px;letter-spacing:-.04em} .lede{max-width:760px;color:#bcd0d4;font-size:18px}
+    .stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px} .stat strong{font-size:30px;display:block;color:white} .stat span{color:var(--muted)}
+    .toolbar{position:sticky;top:0;z-index:9;background:rgba(4,17,28,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .toolbar .shell{display:flex;gap:10px;align-items:center;padding:12px 0;flex-wrap:wrap} button,.search{border:1px solid var(--line);background:#0b2434;color:var(--ink);border-radius:999px;padding:10px 15px;font:inherit}
+    button{cursor:pointer;font-weight:700} button.active{background:var(--cyan);color:#032029;border-color:var(--cyan)} .share{margin-left:auto;background:transparent}
+    .search{min-width:240px;flex:1;outline:none} .search:focus{border-color:var(--cyan)}
+    main{padding:36px 0 80px} .paper-card{background:var(--paper);color:var(--dark);border-radius:18px;padding:26px;margin:0 0 20px;box-shadow:0 10px 35px rgba(0,0,0,.18)}
+    .paper-head{display:grid;grid-template-columns:58px 1fr;gap:16px} .number{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--dark);color:var(--cyan);font-weight:900}
+    h2{font-size:24px;line-height:1.35;margin:8px 0 4px} .title-en{color:#4b6269;font-family:Georgia,serif;font-size:16px;margin:0 0 5px} .meta{color:#5f747b;margin:5px 0;font-size:13px}
+    .chips{display:flex;gap:7px;flex-wrap:wrap} .chips span{background:#dceff0;color:#155362;border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700}
+    .analysis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0} .analysis-grid section{background:white;border:1px solid #d9e8e8;border-radius:12px;padding:15px 18px}
+    h3{margin:0 0 7px;font-size:15px;color:#0c6170} ul{margin:0;padding-left:20px} li+li{margin-top:5px} .muted{color:#657a80}
+    .parameter-alert{border-left:4px solid var(--gold);background:#fff5d9;padding:10px 13px;margin:12px 0;border-radius:0 8px 8px 0}
+    .glossary{margin:22px 0;padding:18px;border:1px solid #c9dfdd;border-radius:14px;background:#edf8f6} .glossary>h3{font-size:17px;margin-bottom:12px} .term-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px} .term{background:white;border:1px solid #d7e7e5;border-radius:10px;padding:13px 14px} .term h4{margin:0 0 7px;color:#0a6470;font-size:15px} .term h4 small{display:block;color:#668087;font-weight:500;font-size:12px;margin-top:2px} .term p{margin:5px 0;font-size:14px} .term .context{color:#536c73} .term .context b{color:#0a6470;margin-right:4px}
+    .research{margin:54px 0 0;padding-top:42px;border-top:1px solid var(--line)} .research>h2{font-size:clamp(30px,5vw,48px);color:white;margin:8px 0} .research-lede{max-width:900px;color:#bed1d5;font-size:17px} .opportunity{margin:18px 0;padding:24px;background:#0b2434;border:1px solid #1c4c5f;border-radius:18px} .opportunity-head{display:flex;gap:14px;align-items:center} .opportunity-head span{flex:none;background:var(--gold);color:#352a08;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:900} .opportunity-head h3{margin:0;color:white;font-size:22px} .opportunity-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px} .opportunity-grid section{background:#102d3e;border-radius:12px;padding:15px 18px} .opportunity h4{color:var(--cyan);margin:0 0 7px} .opportunity p,.opportunity li{color:#c3d6da} .opportunity details{border-top-color:#1d4a5c} .evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px} .research-note{color:#91abb1;font-size:13px;margin-top:18px} .web-research{border-top-color:var(--cyan)} .web-opportunity{border-color:#287489} .priority-change{margin:12px 0 0;color:#9fd4d9!important} .priority-change b{color:var(--gold);margin-right:6px} .source-list{padding-left:21px} .source-list li{margin-bottom:12px} .source-list a{color:var(--cyan);font-weight:800;text-decoration:none} .source-list p{margin:3px 0 0}
+    details{border-top:1px solid #cfdfdf;margin-top:18px;padding-top:14px} summary{cursor:pointer;color:#116978;font-weight:800} .abstracts{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding-top:15px} .abstracts p{margin:0;text-align:justify}
+    footer{display:flex;gap:14px;align-items:center;border-top:1px solid #cfdfdf;margin-top:18px;padding-top:13px;color:#64777c;font-size:13px} footer a{font-weight:800;color:#0b697a;text-decoration:none} footer span{margin-left:auto}
+    .method{margin-top:42px;border:1px solid var(--line);border-radius:14px;padding:22px;color:#b8cdd1} .empty{display:none;text-align:center;padding:70px 0;color:var(--muted)}
+    @media(max-width:720px){.hero{padding-top:46px}.shell{width:min(100% - 22px,1180px)}.share{margin-left:0}.search{order:3;flex-basis:100%}.paper-card{padding:18px}.paper-head{grid-template-columns:1fr}.number{width:38px;height:38px}.analysis-grid,.abstracts,.opportunity-grid,.evidence-grid{grid-template-columns:1fr}footer{flex-wrap:wrap}footer span{margin-left:0;width:100%}}
+    @media print{.toolbar{display:none}body{background:white;color:#111}.hero{color:#111}.paper-card{box-shadow:none;border:1px solid #bbb;break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <header class="hero"><div class="shell"><div class="eyebrow">Daily Reactor Literature Brief</div><h1>先进反应堆<br>每日文献阅读</h1><p class="lede">聚焦地面动力堆、热管堆、气冷堆、燃料碎片/碎片床与核—热—力多物理场耦合，面向反应堆热工安全及 ANSYS 热工结构仿真的中英文摘要研读。</p><div class="stats"><div class="stat"><strong>2026-11-23</strong><span>本期日期</span></div><div class="stat"><strong>2</strong><span>X-MOL 英文文献</span></div><div class="stat"><strong>3</strong><span>维普中文文献</span></div></div></div></header>
+  <nav class="toolbar"><div class="shell"><button class="active" data-filter="all">全部 5</button><button data-filter="xmol">X-MOL 2</button><button data-filter="cqvip">维普 3</button><input class="search" id="search" placeholder="搜索题目、方向、期刊或作者" aria-label="搜索文献"><button class="share" id="share">分享本页</button></div></nav>
+  <main class="shell"><aside class="method">2026-11-23日期归档。本批于2026-12-02实际采集并审读。X-MOL英文近30天未读回溯2篇。维普中文3篇，其中2026年刊0篇，较早方法基线3篇。距最低目标尚差英文8篇、中文5篇。较早中文基线单独标明刊年和用途，不计当期新增目标。</aside><div id="papers">
+    <article class="paper-card" data-source="xmol" data-search="带螺旋肋棒束与pche的铅铋自然循环 thermal-hydraulic characteristics of an lbe natural circulation loop with a ribbed rod bundle and pche 铅铋多尺度热工 annals of nuclear energy · 2026-11-17 · haonan jiang, jinyi cao, jianchuang sun, xiangfei meng, jincheng wang, qian li, wenchao zhang, weihua cai 铅铋多尺度热工 横向混合  跨子通道交换动量及热量。 铅铋多尺度热工">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>铅铋多尺度热工</span><span>铅铋多尺度热工</span></div>
+          <h2>带螺旋肋棒束与PCHE的铅铋自然循环</h2>
+          <p class="title-en">Thermal-hydraulic characteristics of an LBE natural circulation loop with a ribbed rod bundle and PCHE</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-11-17 · Haonan Jiang, Jinyi Cao, Jianchuang Sun, Xiangfei Meng, Jincheng Wang, Qian Li, Wenchao Zhang, Weihua Cai</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>局部棒束三维CFD与一维回路耦合；较小肋节距增强混合和换热，同时增加阻力。二次侧影响回路温度大于其流量影响。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>局部棒束三维CFD与一维回路耦合。</li></ul></section>
+        <section><h3>不足</h3><ul><li>只涉及稳态；缺少独立实测定量误差。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>用Fluent生成局部阻力与传热关系，留出功率和温差数据验证整体循环。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 获取完整研究参数与对照工况后再判断是否复现。用Fluent生成局部阻力与传热关系，留出功率和温差数据验证整体循环。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>横向混合</h4><p>跨子通道交换动量及热量。</p><p class="context"><b>本文语境</b> 铅铋多尺度热工</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>本文建立了一个多尺度耦合模型，用于研究集成螺旋肋棒束和印刷电路换热器（PCHE）的铅铋共晶（LBE）自然循环系统的稳态热工水力特性。螺旋肋棒束采用三维（3D）计算流体动力学（CFD）方法进行求解，而其余回路部件则采用一维（1D）系统程序进行建模。分析了肋轴向间距、加热功率、高度差和二次侧边界条件的影响。结果表明，减小肋轴向间距可以增强肋诱导的二次流和横向混合，从而提高棒束的平均传热性能。然而，由此产生的局部阻塞和流体偏转也会增加流动阻力。增加加热功率和高度差可以增强自然循环能力。二次侧入口条件对一次侧质量流量的影响有限，但对LBE回路的温度水平有显著影响。局部分析进一步表明，相邻螺旋肋的轴向推进会导致近壁温度分布不对称。本研究为采用螺旋肋燃料组件和PCHE的紧凑型LBE自然循环系统的集成热工水力设计提供了多尺度视角。</p></div>
+          <div><h3>English abstract</h3><p lang="en">A multi-scale coupled model is developed to investigate the steady-state thermal–hydraulic characteristics of a lead–bismuth eutectic (LBE) natural circulation system integrating a helically ribbed rod bundle and a printed circuit heat exchanger (PCHE). The helically ribbed rod bundle is resolved by three-dimensional (3D) computational fluid dynamics (CFD), while the remaining loop components are modeled by a one-dimensional (1D) system program. The effects of rib axial pitch, heating power, elevation difference, and secondary-side boundary conditions are analyzed. The results show that decreasing the rib axial pitch strengthens the rib-induced secondary flow and transverse mixing, thereby improving the average heat transfer performance of the rod bundle. However, the associated local blockage and flow deflection also increase the flow resistance. Increasing heating power and elevation difference enhances the natural circulation capability. The secondary-side inlet conditions have a limited influence on the primary-side mass flow rate but significantly affect the temperature level of the LBE loop. Local analyses further indicate that the axial progression of neighboring helical ribs produces asymmetric near-wall temperature distributions. The present study provides a multi-scale perspective for the integrated thermal–hydraulic design of compact LBE natural circulation systems with helically ribbed fuel bundles and PCHEs.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2123698177988374528" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.113018" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2123698177988374528" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="石墨慢化熔盐堆的循环扰动与缓发先驱核 thermal-hydraulic and delayed neutron precursor transport responses to circulation perturbations in a graphite-moderated channel-type molten salt reactor 熔盐多物理 nuclear engineering and design · 2026-11-22 · jinglong zhou, jie cheng, di wu, jianjun wang, yi-tung chen 熔盐多物理 dnp  随燃料盐流动并在衰变时发射缓发中子的先驱核。 熔盐多物理">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>熔盐多物理</span><span>熔盐多物理</span></div>
+          <h2>石墨慢化熔盐堆的循环扰动与缓发先驱核</h2>
+          <p class="title-en">Thermal-hydraulic and delayed neutron precursor transport responses to circulation perturbations in a graphite-moderated channel-type molten salt reactor</p>
+          <p class="meta">Nuclear Engineering and Design · 2026-11-22 · Jinglong Zhou, Jie Cheng, Di Wu, Jianjun Wang, Yi-tung Chen</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>85通道模型保留共同功率场，流量降至名义60%产生直算案例最高混合出口与石墨温度；局部峰温与混合温度可能脱钩。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>85通道模型保留共同功率场，流量降至名义60%产生直算案例最高混合出口与石墨温度。</li></ul></section>
+        <section><h3>不足</h3><ul><li>选定功率场隔离水力效应，完整反馈和更长周期还需核验。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>先验证流量分配和混合温度，再比较分区降阶的最坏通道壁温。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>DNP</h4><p>随燃料盐流动并在衰变时发射缓发中子的先驱核。</p><p class="context"><b>本文语境</b> 熔盐多物理</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>在液态燃料熔盐反应堆中，循环作用将散热与缓发中子前驱体（DNP）输运耦合在一起，使得控制扰动的响应与反应堆的响应密切相关。本文采用一个2兆瓦热功率（MWth）石墨慢化通道型反应堆的85通道多物理场模型，研究了全局流量减少、选定通道位置的局部阻力、功率排序的流量重新分配、综合水力退化以及周期性强迫等因素的影响。为了分离循环作用的影响，模型保持了相同的标称功率场。结果表明，在直接控制工况下，将通道堆芯流量降低至标称值的60%可获得最高的混合出口温度和石墨温度。DNP对比分析也显示，总循环作用下的变化幅度大于局部重新分配的影响幅度。在最高功率通道中，阻力倍增系数为20时，燃料盐和混合出口的峰值温度相差10.51 K；而在中等功率通道中，相同的阻力倍增系数则在三个限制位置中获得了最高的石墨温度。高功率通道限制和组合水力工况的最小流量相似，但通道流量分布和混合出口温度不同。在相同的20%目标强迫振幅下，60秒工况的燃料温度和DNP响应振幅均大于30秒工况，在有限持续时间计算中分别达到3.38 K和18.3 pcm。Morris和Sobol对拟合响应模型的分析表明，输入效应与响应相关，而选定的功率场更新仅导致温度最大值和最小流量的微小变化。这些结果支持基于通道分辨框架，根据感兴趣的响应选择环流扰动。</p></div>
+          <div><h3>English abstract</h3><p lang="en">Circulation in liquid-fueled molten salt reactors couples heat removal with delayed neutron precursor (DNP) transport, making the controlling disturbance response-dependent. An 85-channel multiphysics model of a 2 MWth graphite-moderated channel-type reactor was used to examine global flow reduction, local resistance at selected channel locations, power-ranked flow redistribution, combined hydraulic degradation, and periodic forcing. A common nominal power field was retained to isolate circulation effects. Reducing channelized-core flow to 60% of nominal produced the highest mixed-outlet and graphite temperatures among the direct cases. The DNP comparisons likewise showed larger changes with total circulation than with local redistribution. A resistance multiplier of 20 in the highest-power channel produced a 10.51 K difference between the peak fuel-salt and mixed outlet temperatures, whereas the same multiplier at an intermediate-power location gave the highest graphite temperature among the three restriction locations. The high-power-channel restriction and combined hydraulic case had similar minimum flows but different channel-flow distributions and mixed outlet temperatures. At a common 20% target forcing amplitude, the 60 s case gave larger fuel-temperature and DNP-response amplitudes than the 30 s case, reaching 3.38 K and 18.3 pcm in the finite-duration calculations. Morris and Sobol analyses of the fitted response models showed response-specific input effects, while selected power-field updates produced small changes in temperature maxima and minimum flows. These results support a channel-resolved framework for selecting circulation disturbances according to the response of interest.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2126892745747607552" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.nucengdes.2026.115348" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2126892745747607552" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="落棒过程中燃料组件导向管内的流场分析迭代方法  控制棒水力简化 核动力工程 · 2019 · 刘胜 杨翊仁 李鹏
+liu sheng;yang yiren;li peng(school of mechanics and engineering,southwest jiaotong university,chengdu,610031,china) 控制棒水力简化 流动反向  给定孔或通道两侧压差改变后流向转变。 控制棒水力简化">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>控制棒水力简化</span><span>控制棒水力简化</span></div>
+          <h2>落棒过程中燃料组件导向管内的流场分析迭代方法</h2>
+          
+          <p class="meta">核动力工程 · 2019 · 刘胜 杨翊仁 李鹏
+Liu Sheng;Yang Yiren;Li Peng(School of Mechanics and Engineering,Southwest Jiaotong University,Chengdu,610031,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>能量损失与流量守恒迭代允许侧孔反向流动，预测2.133 s，相比固定出流的2.036 s明显变化。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>能量损失与流量守恒迭代允许侧孔反向流动，预测2.133 s，相比固定出流的2.036 s明显变化。</li></ul></section>
+        <section><h3>不足</h3><ul><li>结果依赖局部损失系数和导向管几何，摘要无实验误差。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>Fluent检查侧孔压差与反向时段，并与独立位移时序比较。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>流动反向</h4><p>给定孔或通道两侧压差改变后流向转变。</p><p class="context"><b>本文语境</b> 控制棒水力简化</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>已有落棒计算认为控制棒下落过程中燃料组件导向管各流水孔始终为流出状态,而实际会出现流动反向。为解决此问题,认为每一时刻各流水孔均有流进和流出2种可能状态。对所有流动断面发生突变的位置进行流动能量损失分析,通过引入表征流动状态的流向指标,将所有可能出现的流动状态串联为一套Bernoulli方程和流量守恒方程,进行流向及流量的迭代求解。利用求解获得的流态、压强及速度分布计算控制棒组件上的流体阻力,代入下落运动方程,进行落棒时间计算。结果表明:考虑流动反向的落棒时间为2.133s,而认为所有流水孔始终流出的落棒时间为2.036s;流动反向对落棒时程及落棒时间影响明显,理论分析可采用考虑流动反向的迭代方法。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7002287115" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7002287115" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="涂层锆合金冲击-滑动磨蚀损伤行为  锆包壳涂层微动 中国表面工程 · 2022 · 张强 李思功 周腾 朱丽婷
+zhang qiang;li sigong;zhou teng;zhu liting(china nuclear power technology research institute,shenzhen 518000,china;tribology research institute,southwest jiaotong university,chengdu 610031,china) 锆包壳涂层微动 冲击—滑动  间歇法向接触叠加切向相对位移。 锆包壳涂层微动">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>锆包壳涂层微动</span><span>锆包壳涂层微动</span></div>
+          <h2>涂层锆合金冲击-滑动磨蚀损伤行为</h2>
+          
+          <p class="meta">中国表面工程 · 2022 · 张强 李思功 周腾 朱丽婷
+ZHANG Qiang;LI Sigong;ZHOU Teng;ZHU Liting(China Nuclear Power Technology Research Institute,Shenzhen 518000,China;Tribology Research Institute,Southwest Jiaotong University,Chengdu 610031,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>可控冲击—滑动试验中，Cr涂层提高接触刚度和正压力、缩短接触时间，试验磨损随循环增加。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>可控冲击—滑动试验中，Cr涂层提高接触刚度和正压力、缩短接触时间，试验磨损随循环增加。</li></ul></section>
+        <section><h3>不足</h3><ul><li>冲击能量的趋势不能外推全频率及高温水条件。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>根据输入波形验证接触力时程，再拟合循环磨耗。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>冲击—滑动</h4><p>间歇法向接触叠加切向相对位移。</p><p class="context"><b>本文语境</b> 锆包壳涂层微动</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>磨损是核电厂燃料元件失效的主要形式之一。燃料棒与定位格架磨损可能导致包壳破损和裂变产物泄露,引起一回路剂量超标,影响核电厂安全运行。在实际工况中,流体湍流引起格架和燃料棒之间的相对运动,其界面发生的位移可能是往复滑动,间歇冲击或数个运动的组合,即冲击-滑动摩擦磨损。涂层锆合金是事故容错燃料最有应用潜质的候选包壳,其磨损研究尚不够系统和全面。采用新型可控能量冲击-滑动磨损试验机,研究冲击能量和循环次数对锆合金Cr涂层磨蚀损伤行为的影响,并且对试验后试样进行白光干涉仪、扫描电镜(SEM)及电子探针(EPMA)等的表征,阐述锆合金Cr涂层磨蚀损伤的行为规律。结果表明:试样磨损随着循环次数的增加而增大,但随着冲击能量的增大而减小;Cr涂层提高了界面的接触刚度和接触正压力值,并且减少了冲击过程中的接触时间,从而减小了包壳管材料的磨损。关注锆合金Cr涂层在低速高频模式下的耐磨损性能,可以为材料的工程应用提供试验数据。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=00002HGJ5B907JP0MLDO5JP1MHR" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=00002HGJ5B907JP0MLDO5JP1MHR" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="粗糙管内液态铅铋合金传热特性研究  铅铋粗糙度传热 原子能科学技术 · 2025 · 张衍 王博 王成龙 张大林 杨洋 郭正荣 田文喜 秋穗正 苏光辉
+zhang yan;wang bo;wang chenglong;zhang dalin;yang yang;guo zhengrong;tian wenxi;qiu suizheng;su guanghui(dongfang electric corporation,chengdu 611731,china;xi’an jiaotong university,xi’an 710049,china) 铅铋粗糙度传热 等效砂粒粗糙度  以参考砂粒壁面对流动阻力的等效特征高度。 铅铋粗糙度传热">
+      <header class="paper-head">
+        <span class="number">03</span>
+        <div>
+          <div class="chips"><span>铅铋粗糙度传热</span><span>铅铋粗糙度传热</span></div>
+          <h2>粗糙管内液态铅铋合金传热特性研究</h2>
+          
+          <p class="meta">原子能科学技术 · 2025 · 张衍 王博 王成龙 张大林 杨洋 郭正荣 田文喜 秋穗正 苏光辉
+ZHANG Yan;WANG Bo;WANG Chenglong;ZHANG Dalin;YANG Yang;GUO Zhengrong;TIAN Wenxi;QIU Suizheng;SU Guanghui(Dongfang Electric Corporation,Chengdu 611731,China;Xi’an Jiaotong University,Xi’an 710049,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>将实验管共聚焦测得的91.5 μm粗糙度输入修正模型，并结合试验和模拟拟合铅铋传热关系式。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>将实验管共聚焦测得的91.5 μm粗糙度输入修正模型，并结合试验和模拟拟合铅铋传热关系式。</li></ul></section>
+        <section><h3>不足</h3><ul><li>共聚焦几何粗糙度与等效砂粒粗糙度映射及异形通道迁移需要核对。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>保留独立粗糙度与流量，分别比对压降、平均Nu和局部壁温。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 获取完整研究参数与对照工况后再判断是否复现。保留独立粗糙度与流量，分别比对压降、平均Nu和局部壁温。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>等效砂粒粗糙度</h4><p>以参考砂粒壁面对流动阻力的等效特征高度。</p><p class="context"><b>本文语境</b> 铅铋粗糙度传热</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>铅铋快堆中氧化腐蚀或防腐蚀措施可能导致冷却剂通道壁面粗糙度条件发生变化,影响流动换热特性。本研究基于铅铋合金流动换热实验,以实验段壁面粗糙度为输入参数,利用粗糙壁面修正模型开展数值模拟。通过共聚焦电子显微镜测量得到的实验段粗糙度为91.5μm,相对粗糙度为0.004575,通过数值模拟复现了所有实验工况的管径和流量条件。模拟结果与实验数据的对比验证了模型的准确性,并揭示了壁面粗糙度对换热系数的显著影响。最终,研究基于模拟和实验数据,建立了考虑粗糙度修正的铅铋合金传热关系式,为长期腐蚀后铅铋快堆的热工水力分析提供了重要工具。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7202112883" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7202112883" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article></div><div class="empty" id="empty">没有找到匹配的文献。</div><aside class="method"><strong>阅读说明</strong><br>本页依据公开题录和摘要判断研究内容，提炼核心观点、创新点、不足与未来方向；“参数提醒”标出适合进一步下载全文并提取结构参数的文献。研究判断属于摘要证据上的分析推导，引用或开展工程分析前，请回到 DOI 或来源页面核对原文。<p>本轮检索X-MOL 544条候选，成功读取55篇详情，Crossref核对55篇DOI和题名，正式选入47篇。维普15组检索，读取60个详情，选入52篇。按DOI、规范题名和来源URL跨历史归档去重。研究判断以可见完整摘要及所列证据为依据。</p></aside></main>
+  <script>
+    const buttons=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('.paper-card')],search=document.querySelector('#search'),empty=document.querySelector('#empty');let filter='all';
+    function update(){const q=search.value.trim().toLowerCase();let shown=0;cards.forEach(c=>{const ok=(filter==='all'||c.dataset.source===filter)&&(!q||c.dataset.search.includes(q));c.hidden=!ok;if(ok)shown++});empty.style.display=shown?'none':'block'}
+    buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;update()}));search.addEventListener('input',update);
+    document.querySelector('#share').addEventListener('click',async()=>{const data={title:document.title,text:'先进反应堆每日文献阅读',url:location.href};if(navigator.share){await navigator.share(data)}else{await navigator.clipboard.writeText(location.href);const b=document.querySelector('#share');b.textContent='链接已复制';setTimeout(()=>b.textContent='分享本页',1800)}});
+  </script>
+</body></html>

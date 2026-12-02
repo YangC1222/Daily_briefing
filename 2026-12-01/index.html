@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="2026-12-01 先进反应堆每日文献阅读：X-MOL 英文文献与维普中文文献双语摘要、核心观点、创新点、不足和未来方向。">
+  <meta name="theme-color" content="#071827">
+  <title>2026-12-01 先进反应堆文献阅读</title>
+  <style>
+    :root{--ink:#e8f4f5;--muted:#93aeb5;--bg:#04111c;--panel:#0a2030;--line:#173c4d;--cyan:#59d9df;--blue:#3b82f6;--gold:#f6c85f;--paper:#f4fbfa;--dark:#08202c}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 82% -5%,#123c50 0,transparent 36%),var(--bg);color:var(--ink);font:15px/1.75 Inter,"PingFang SC","Microsoft YaHei",sans-serif}
+    a{color:inherit} .shell{width:min(1180px,calc(100% - 32px));margin:auto}
+    .hero{padding:72px 0 48px;border-bottom:1px solid var(--line)} .eyebrow{color:var(--cyan);font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    h1{font-size:clamp(36px,6vw,70px);line-height:1.05;max-width:900px;margin:14px 0 20px;letter-spacing:-.04em} .lede{max-width:760px;color:#bcd0d4;font-size:18px}
+    .stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px} .stat strong{font-size:30px;display:block;color:white} .stat span{color:var(--muted)}
+    .toolbar{position:sticky;top:0;z-index:9;background:rgba(4,17,28,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .toolbar .shell{display:flex;gap:10px;align-items:center;padding:12px 0;flex-wrap:wrap} button,.search{border:1px solid var(--line);background:#0b2434;color:var(--ink);border-radius:999px;padding:10px 15px;font:inherit}
+    button{cursor:pointer;font-weight:700} button.active{background:var(--cyan);color:#032029;border-color:var(--cyan)} .share{margin-left:auto;background:transparent}
+    .search{min-width:240px;flex:1;outline:none} .search:focus{border-color:var(--cyan)}
+    main{padding:36px 0 80px} .paper-card{background:var(--paper);color:var(--dark);border-radius:18px;padding:26px;margin:0 0 20px;box-shadow:0 10px 35px rgba(0,0,0,.18)}
+    .paper-head{display:grid;grid-template-columns:58px 1fr;gap:16px} .number{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--dark);color:var(--cyan);font-weight:900}
+    h2{font-size:24px;line-height:1.35;margin:8px 0 4px} .title-en{color:#4b6269;font-family:Georgia,serif;font-size:16px;margin:0 0 5px} .meta{color:#5f747b;margin:5px 0;font-size:13px}
+    .chips{display:flex;gap:7px;flex-wrap:wrap} .chips span{background:#dceff0;color:#155362;border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700}
+    .analysis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0} .analysis-grid section{background:white;border:1px solid #d9e8e8;border-radius:12px;padding:15px 18px}
+    h3{margin:0 0 7px;font-size:15px;color:#0c6170} ul{margin:0;padding-left:20px} li+li{margin-top:5px} .muted{color:#657a80}
+    .parameter-alert{border-left:4px solid var(--gold);background:#fff5d9;padding:10px 13px;margin:12px 0;border-radius:0 8px 8px 0}
+    .glossary{margin:22px 0;padding:18px;border:1px solid #c9dfdd;border-radius:14px;background:#edf8f6} .glossary>h3{font-size:17px;margin-bottom:12px} .term-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px} .term{background:white;border:1px solid #d7e7e5;border-radius:10px;padding:13px 14px} .term h4{margin:0 0 7px;color:#0a6470;font-size:15px} .term h4 small{display:block;color:#668087;font-weight:500;font-size:12px;margin-top:2px} .term p{margin:5px 0;font-size:14px} .term .context{color:#536c73} .term .context b{color:#0a6470;margin-right:4px}
+    .research{margin:54px 0 0;padding-top:42px;border-top:1px solid var(--line)} .research>h2{font-size:clamp(30px,5vw,48px);color:white;margin:8px 0} .research-lede{max-width:900px;color:#bed1d5;font-size:17px} .opportunity{margin:18px 0;padding:24px;background:#0b2434;border:1px solid #1c4c5f;border-radius:18px} .opportunity-head{display:flex;gap:14px;align-items:center} .opportunity-head span{flex:none;background:var(--gold);color:#352a08;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:900} .opportunity-head h3{margin:0;color:white;font-size:22px} .opportunity-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px} .opportunity-grid section{background:#102d3e;border-radius:12px;padding:15px 18px} .opportunity h4{color:var(--cyan);margin:0 0 7px} .opportunity p,.opportunity li{color:#c3d6da} .opportunity details{border-top-color:#1d4a5c} .evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px} .research-note{color:#91abb1;font-size:13px;margin-top:18px} .web-research{border-top-color:var(--cyan)} .web-opportunity{border-color:#287489} .priority-change{margin:12px 0 0;color:#9fd4d9!important} .priority-change b{color:var(--gold);margin-right:6px} .source-list{padding-left:21px} .source-list li{margin-bottom:12px} .source-list a{color:var(--cyan);font-weight:800;text-decoration:none} .source-list p{margin:3px 0 0}
+    details{border-top:1px solid #cfdfdf;margin-top:18px;padding-top:14px} summary{cursor:pointer;color:#116978;font-weight:800} .abstracts{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding-top:15px} .abstracts p{margin:0;text-align:justify}
+    footer{display:flex;gap:14px;align-items:center;border-top:1px solid #cfdfdf;margin-top:18px;padding-top:13px;color:#64777c;font-size:13px} footer a{font-weight:800;color:#0b697a;text-decoration:none} footer span{margin-left:auto}
+    .method{margin-top:42px;border:1px solid var(--line);border-radius:14px;padding:22px;color:#b8cdd1} .empty{display:none;text-align:center;padding:70px 0;color:var(--muted)}
+    @media(max-width:720px){.hero{padding-top:46px}.shell{width:min(100% - 22px,1180px)}.share{margin-left:0}.search{order:3;flex-basis:100%}.paper-card{padding:18px}.paper-head{grid-template-columns:1fr}.number{width:38px;height:38px}.analysis-grid,.abstracts,.opportunity-grid,.evidence-grid{grid-template-columns:1fr}footer{flex-wrap:wrap}footer span{margin-left:0;width:100%}}
+    @media print{.toolbar{display:none}body{background:white;color:#111}.hero{color:#111}.paper-card{box-shadow:none;border:1px solid #bbb;break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <header class="hero"><div class="shell"><div class="eyebrow">Daily Reactor Literature Brief</div><h1>先进反应堆<br>每日文献阅读</h1><p class="lede">聚焦地面动力堆、热管堆、气冷堆、燃料碎片/碎片床与核—热—力多物理场耦合，面向反应堆热工安全及 ANSYS 热工结构仿真的中英文摘要研读。</p><div class="stats"><div class="stat"><strong>2026-12-01</strong><span>本期日期</span></div><div class="stat"><strong>3</strong><span>X-MOL 英文文献</span></div><div class="stat"><strong>3</strong><span>维普中文文献</span></div></div></div></header>
+  <nav class="toolbar"><div class="shell"><button class="active" data-filter="all">全部 6</button><button data-filter="xmol">X-MOL 3</button><button data-filter="cqvip">维普 3</button><input class="search" id="search" placeholder="搜索题目、方向、期刊或作者" aria-label="搜索文献"><button class="share" id="share">分享本页</button></div></nav>
+  <main class="shell"><aside class="method">2026-12-01日期归档。本批于2026-12-02实际采集并审读。X-MOL英文近30天未读回溯3篇。维普中文3篇，其中2026年刊1篇，较早方法基线2篇。距最低目标尚差英文7篇、中文4篇。较早中文基线单独标明刊年和用途，不计当期新增目标。</aside><div id="papers">
+    <article class="paper-card" data-source="xmol" data-search="i-smr非能动应急冷却阀瓣动态响应 analysis of dynamic response of passive eccs valves using mars-ks code-based scheme, semicom 阀门动力学 nuclear engineering and design · 2026-11-21 · young seok bang, youngjae park, you cho choi, seong-su jeon, soon-joon hong 阀门动力学 回座时间  阀瓣返回密封位置的时刻或历时。 阀门动力学">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>阀门动力学</span><span>阀门动力学</span></div>
+          <h2>i-SMR非能动应急冷却阀瓣动态响应</h2>
+          <p class="title-en">Analysis of dynamic response of passive ECCS valves using MARS-KS code-based scheme, SEMICOM</p>
+          <p class="meta">Nuclear Engineering and Design · 2026-11-21 · Young Seok Bang, Youngjae Park, You Cho Choi, Seong-Su Jeon, Soon-Joon Hong</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>MARS-KS与阀瓣运动方程以控制变量耦合，减压阀台架回座时间预测误差在7%以内，进而分析虚拟PECCS阀。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>MARS-KS与阀瓣运动方程以控制变量耦合，减压阀台架回座时间预测误差在7%以内，进而分析虚拟PECCS阀。</li></ul></section>
+        <section><h3>不足</h3><ul><li>回座时间不能独立验证阀瓣撞击载荷，虚拟阀结果也需试验。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>Mechanical或流固模型应用压力时程验证位移、冲击与阻尼敏感性。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>回座时间</h4><p>阀瓣返回密封位置的时刻或历时。</p><p class="context"><b>本文语境</b> 阀门动力学</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>韩国在创新型小型模块化反应堆（i-SMR）设计中采用了一种不同于传统应急堆芯冷却系统（ECCS）的被动式应急堆芯冷却系统（PECCS）。该系统以压力差驱动的应急泄压阀（EDV）和应急再循环阀（ERV）为关键部件。此外，还考虑了诸如执行器跳闸阀和意外开启截止阀等附加装置。EDV和ERV的动态特性，尤其是其与其他部件的相互作用，对系统设计至关重要。在本文提出的分析方法中，利用系统热工水力代码MARS-KS计算阀门各部分的压力和流量。基于这些计算结果，求解阀瓣的运动方程，从而预测阀瓣位移和端口开口面积。通过MARS-KS输入中的控制变量实现的算法被称为SEMICOM（基于MARS代码控制变量的运动方程求解）。验证过程包括自由振动工况和泄压阀实验，预测的阀座复位时间精度在7%以内。应用该方法，分析了虚拟PECCS阀的动态响应，为确定各种设计参数（例如弹簧常数和阻尼系数）提供了依据。</p></div>
+          <div><h3>English abstract</h3><p lang="en">A Passive Emergency Core Cooling System (PECCS), distinct from conventional ECCS, has been adopted in Innovative-Small Modular Reactors (i-SMR) design in Korea. The system incorporates Emergency Depressurization Valves (EDVs) and Emergency Recirculation Valves (ERVs) which are operated by the pressure difference, as key components. Additional devices such as actuator trip valves and inadvertent opening block valves are also considered. The dynamic behavior of EDVs and ERVs, shaped by interactions with those components, is critical for design. In the proposed analysis method, pressure and flow rate at each part of the valve are calculated using the system thermal-hydraulic code, MARS-KS. Based on these results, the equation of motion of the valve disk is solved to predict the disk displacement and the port opening area. The algorithm implemented through control variables in MARS-KS input is referred to as SEMICOM (Solution of Equation of Motion Implemented by Control Variables of MARS code). Validation included a free vibration case and a relief valve experiment, with reseating time predicted within 7% accuracy. Applying the method, the dynamic response of a virtual PECCS valve is analyzed, providing a basis for determining various design parameters such as spring constants and damping coefficients.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2126892738449518592" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.nucengdes.2026.115322" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2126892738449518592" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="铅铋能量平衡流量计的文丘里混合段 design and multi-objective optimization of a venturi-based thermal mixing structure for energy-balance flow meters in liquid metal reactors under low-velocity conditions 铅铋热工 progress in nuclear energy · 2026-11-25 · jiahao zhao, aiguo liu, bin han, xiaoliang zhu, bao-wen yang, junlin huang 铅铋热工 混合杯温度  按流量与焓衡量的流体代表温度。 铅铋热工">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>铅铋热工</span><span>铅铋热工</span></div>
+          <h2>铅铋能量平衡流量计的文丘里混合段</h2>
+          <p class="title-en">Design and multi-objective optimization of a Venturi-based thermal mixing structure for energy-balance flow meters in liquid metal reactors under low-velocity conditions</p>
+          <p class="meta">Progress in Nuclear Energy · 2026-11-25 · Jiahao Zhao, Aiguo Liu, Bin Han, Xiaoliang Zhu, Bao-Wen Yang, Junlin Huang</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>壁加热加文丘里增强径向混合，0.03 m/s时两个Pareto方案温差不均指标0.4316/0.6706 K，压降31.93/21.31 Pa；单点偏差随速度变化。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>壁加热加文丘里增强径向混合，0.03 m/s时两个Pareto方案温差不均指标0.4316/0.6706 K，压降31.93/21.31 Pa。</li></ul></section>
+        <section><h3>不足</h3><ul><li>常设单点传感器的安装和传热损失需实验验证。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>Fluent同时比较焓平均、传感器值和实测压降，留出速度及位置。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>混合杯温度</h4><p>按流量与焓衡量的流体代表温度。</p><p class="context"><b>本文语境</b> 铅铋热工</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>液态金属冷却反应堆是第四代核能系统的基石。精确监测燃料组件内的冷却剂流量对于确保反应堆安全和优化热性能至关重要。然而，在高温低速运行条件下，对重液态金属进行可靠的流量测量仍然面临挑战。本研究利用计算流体动力学模拟，针对低速铅铋共晶流体，研究了一种包含壁面加热和文丘里混合段的能量平衡流量计。流量由加热功率和流体焓变估算；然而，当使用单点温度来代表出口整体温度时，径向温度不均匀性会引入偏差。引入文丘里段是为了增强径向热混合并改善下游温度均匀性。采用基于帕累托的多目标优化方法，以最小化压降（Δ）。P）和热不均匀性因子（Et其中，模型 1 和模型 2 分别采用 LINMAP 和香农熵方法选取。在入口速度为 0.03 m/s 时，模型 1 的性能较低。Et模型 1 的 Δ 值为 0.4316 K，而模型 2 的 Δ 值为 0.6706 K，但模型 2 的 Δ 值更低。P与模型 1 的 31.93 Pa 相比，模型 2 的压强为 21.31 Pa。基于焓值的分析表明，模型 1 在 0.02 m/s 流速下的单点流量估算偏差为 +0.26%，在 0.06 m/s 流速下则增加至 +11.16%。这些结果量化了热均匀性、水力阻力和单点流量估算偏差之间的权衡关系，为进一步开发用于液态金属应用的能量平衡流量计奠定了基础。</p></div>
+          <div><h3>English abstract</h3><p lang="en">Liquid metal-cooled reactors are a cornerstone of Generation IV nuclear energy systems. Accurate monitoring of coolant flow within fuel bundles is crucial for ensuring reactor safety and optimizing thermal performance. However, reliable flow measurement in heavy liquid metals remains challenging under high-temperature and low-velocity operating conditions. In this study, an energy-balance flow meter incorporating wall heating and a Venturi-based mixing section was investigated using computational fluid dynamics simulations for low-velocity lead-bismuth eutectic flows. The flow rate is estimated from the heating power and fluid enthalpy rise; however, radial temperature non-uniformity can introduce bias when a single-point temperature is used to represent the outlet bulk temperature. The Venturi section was introduced to enhance radial thermal mixing and improve downstream temperature uniformity. Pareto-based multi-objective optimization was performed to minimize the pressure drop (ΔP) and thermal non-uniformity factor (Et), with Model 1 and Model 2 selected using LINMAP and Shannon entropy methods, respectively. At an inlet velocity of 0.03 m/s, Model 1 exhibited a lower Et of 0.4316 K compared with 0.6706 K for Model 2, whereas Model 2 achieved a lower ΔP of 21.31 Pa compared with 31.93 Pa for Model 1. The enthalpy-based analysis yielded a single-point flow-rate estimation bias of +0.26% for Model 1 at 0.02 m/s, increasing to +11.16% at 0.06 m/s. These findings quantify the trade-offs among thermal uniformity, hydraulic resistance, and single-point flow-rate estimation bias, providing a basis for further development of energy-balance flow meters for liquid metal applications.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2126906375062958080" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.pnucene.2026.106717" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2126906375062958080" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="压水堆轴向氙振荡双峰代理的可靠性诊断 asymptotic-collapse predictor and multi-fidelity validation for bimodal-response surrogate reliability on a simulated pwr axial xenon-oscillation testbed 降阶与代理 progress in nuclear energy · 2026-11-26 · chengyuan li, zhangrui yan, shanfang huang, jian deng, zhifang qiu 降阶与代理 双峰分布  稳定与持续振荡形成两组不同响应。 降阶与代理">
+      <header class="paper-head">
+        <span class="number">03</span>
+        <div>
+          <div class="chips"><span>降阶与代理</span><span>降阶与代理</span></div>
+          <h2>压水堆轴向氙振荡双峰代理的可靠性诊断</h2>
+          <p class="title-en">Asymptotic-collapse predictor and multi-fidelity validation for bimodal-response surrogate reliability on a simulated PWR axial xenon-oscillation testbed</p>
+          <p class="meta">Progress in Nuclear Energy · 2026-11-26 · Chengyuan Li, Zhangrui Yan, Shanfang Huang, Jian Deng, Zhifang Qiu</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>用混合分布与单高斯的差异诊断超限概率偏差，闭式量级0.383与模型偏差0.21–0.44相当；样本内校正将平均误差0.33降至0.08。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>用混合分布与单高斯的差异诊断超限概率偏差，闭式量级0.383与模型偏差0.21–0.44相当。</li></ul></section>
+        <section><h3>不足</h3><ul><li>12次划分校正均低估各自参考频率，诊断量无普遍误差上界。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>以整段工况留出验证两模态概率，分别报告超限误判和拟合误差。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>双峰分布</h4><p>稳定与持续振荡形成两组不同响应。</p><p class="context"><b>本文语境</b> 降阶与代理</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>代理模型可以降低评估压水反应堆中负荷跟踪运行是否会导致轴向氙振荡超过轴向偏移极限的成本。我们证明，即使拟合良好的代理模型，一旦响应分裂成稳定模式和振荡模式，仍然可能返回偏差较大的超越概率，为此我们提供了两种工具。第一种是闭式误差尺度，B用于将两个模态替换为一个高斯分布。在模拟的一维/二维反应堆测试平台上，其值为 0.383，与四个替代模型的概率误差（0.21 至 0.44）相当。它只需要对高保真响应样本进行混合拟合，无需额外的替代模型训练。该尺度用于诊断这种坍缩近似；它并非适用于所有替代模型的界限。第二个工具是偏移校正，它将四个替代模型的平均样本内概率误差从 0.33 降低到 0.08。对固定的 5000 个输入配对参考设计进行 12 次不同种子值的重复分裂，结果表明增益取决于采样设计。表 S5 中报告的三种校正配置在所有 12 次分裂中均产生了低于其特定分裂参考频率的估计值；这种观察到的模式支持仅将该校正用作筛选诊断。配对调节反馈研究降低了振荡模式的权重，并将中心案例移出规则的频带。这些诊断结果可用于氙振荡筛选和相关的基于分岔的可靠性分析，每个应用都根据其自身的抽样设计和稳定性转变进行评估。</p></div>
+          <div><h3>English abstract</h3><p lang="en">Surrogate models reduce the cost of estimating whether load-follow operation drives axial xenon oscillations past an axial-offset limit in a pressurized water reactor. We show that a well-fitting surrogate can still return a badly biased exceedance probability once the response splits into a stable and an oscillating mode, and we provide two tools for that case. The first is a closed-form error scale, B, for replacing the two modes with one Gaussian. On a simulated 1D/2D reactor testbed its value, 0.383, is comparable to the four surrogates’ probability errors of 0.21 to 0.44. It needs only a mixture fit to a sample of high-fidelity responses, with no extra surrogate training. The scale diagnoses this collapse approximation; it is not a bound for every surrogate. The second tool is an offset correction that lowers the four surrogates’ mean in-sample probability error from 0.33 to 0.08. Twelve differently seeded repeat splits of a fixed 5000-input paired reference design show that the gain depends on the sampling design. The three correction configurations reported in Table S5 yielded estimates below their split-specific reference frequencies in all twelve splits; this observed pattern supports using the correction only as a screened diagnostic. A paired moderator-feedback study lowers the oscillating-mode weight and moves the central case outside the rule’s band. These diagnostics can inform xenon-oscillation screening and related bifurcation-driven reliability analyses, with each application evaluated against its own sampling design and stability transition.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2126906373729169408" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.pnucene.2026.106712" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2126906373729169408" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="压水堆燃料组件流致振动关键技术研发及应用  棒束振动与磨损 成都大学学报（自然科学版） · 2021 · 冯志鹏 齐欢欢 黄茜 黄旋 陈果 张毅雄
+feng zhipeng;qi huanhuan;huang qian;huang xuan;chen guo;zhang yixiong(science and technology on reactor system design technology laboratory,nuclear power institute of china,chengdu 610213,china) 棒束振动与磨损 流弹失稳  运动与流体力反馈引起的振动增幅。 棒束振动与磨损">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>棒束振动与磨损</span><span>棒束振动与磨损</span></div>
+          <h2>压水堆燃料组件流致振动关键技术研发及应用</h2>
+          
+          <p class="meta">成都大学学报（自然科学版） · 2021 · 冯志鹏 齐欢欢 黄茜 黄旋 陈果 张毅雄
+FENG Zhipeng;QI Huanhuan;HUANG Qian;HUANG Xuan;CHEN Guo;ZHANG Yixiong(Science and Technology on Reactor System Design Technology Laboratory,Nuclear Power Institute of China,Chengdu 610213,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>从格架接触有限元到随机振动并用Archard估计微动磨损，区分湍流、流弹失稳和旋涡脱落。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>从格架接触有限元到随机振动并用Archard估计微动磨损，区分湍流、流弹失稳和旋涡脱落。</li></ul></section>
+        <section><h3>不足</h3><ul><li>摘要未给工程应用的公开验证误差和边界。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>用同一台架依次验证模态、PSD、触点滑移和磨痕。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>流弹失稳</h4><p>运动与流体力反馈引起的振动增幅。</p><p class="context"><b>本文语境</b> 棒束振动与磨损</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>燃料棒包壳磨损是燃料组件设计中最关注的现象,流致振动引起的燃料棒与格架间的微动磨损是造成燃料棒失效的一个重要原因.采用理论分析、数值模拟与程序开发相结合的方式,完成了压水堆燃料组件流致振动及其诱发的微动磨损的分析评价方法与关键技术研发.首先,基于有限元方法建立燃料棒—格架支撑相互作用的振动分析模型,获得了燃料棒的动态特性,并为专用分析程序提供关键输入参数;其次,利用随机振动理论,从经受湍流作用的薄圆柱体振动响应的理论分析出发,针对湍流激励、流弹失稳和漩涡脱落3种流致振动机理,建立了燃料棒振动响应的理论模型,基于振动分析得到的响应和ARCHARD公式,建立了燃料棒的微动磨损分析模型,并开发了专用程序;最后,完成了燃料棒流致振动及微动磨损的工程应用,形成了一套评价压水堆燃料棒流致振动与微动磨损行为的分析方法与分析工具.</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7105724531" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7105724531" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="基于fluent的燃料控制棒冷态落棒行为特性预测  fluent落棒 核动力工程 · 2025 · 刘纪秋 何晓军 代季高 武琦 郝思佳
+liu jiqiu;he xiaojun;dai jigao;wu qi;hao sijia(department of reactor engineering technology,china institute of atomic energy,beijing,102413,china) fluent落棒 动网格  网格随移动边界更新的数值技术。 fluent落棒">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>Fluent落棒</span><span>Fluent落棒</span></div>
+          <h2>基于Fluent的燃料控制棒冷态落棒行为特性预测</h2>
+          
+          <p class="meta">核动力工程 · 2025 · 刘纪秋 何晓军 代季高 武琦 郝思佳
+Liu Jiqiu;He Xiaojun;Dai Jigao;Wu Qi;Hao Sijia(Department of Reactor Engineering Technology,China Institute of Atomic Energy,Beijing,102413,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>用Fluent动网格获得冷态压力、速度时程并对照文献试验，增大棒径延长模拟落棒时间。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>用Fluent动网格获得冷态压力、速度时程并对照文献试验，增大棒径延长模拟落棒时间。</li></ul></section>
+        <section><h3>不足</h3><ul><li>冷态单棒的结果不能直接代表温态多棒与弯曲接触。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>以同几何重复冷态试验标定阻力，再增加导向管变形变量。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>动网格</h4><p>网格随移动边界更新的数值技术。</p><p class="context"><b>本文语境</b> Fluent落棒</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>以新型燃料控制棒组件为对象,研究其在反应堆紧急停堆时的落棒行为。采用Fluent软件进行模拟仿真,建立单根控制棒三维模型,应用动网格技术,设置合理的计算参数,得到了落棒过程中导向管内部压力和控制棒速度随时间的变化曲线,通过与文献试验结果的对比分析,验证了本研究方法的合理性。最后采用该方法对新型燃料控制棒落棒行为进行计算,并分析了不同棒径带来的影响;结果表明新型燃料控制棒落棒时间满足目前主流压水堆的落棒时间验收准则,随着棒径的增大,控制棒下落运动时间变长。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7202023519" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7202023519" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="基于射流/羽流理论的池式钠冷快堆热钠池模型开发与验证  钠池热分层降阶 中国核电 · 2026 · 叶尚
+ye shang(china institute of atomic energy,beijing 102413,china) 钠池热分层降阶 羽流  浮力驱动的流体流动及与周围介质的卷吸。 钠池热分层降阶">
+      <header class="paper-head">
+        <span class="number">03</span>
+        <div>
+          <div class="chips"><span>钠池热分层降阶</span><span>钠池热分层降阶</span></div>
+          <h2>基于射流/羽流理论的池式钠冷快堆热钠池模型开发与验证</h2>
+          
+          <p class="meta">中国核电 · 2026 · 叶尚
+YE Shang(China Institute of Atomic Energy,Beijing 102413,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>以射流及羽流理论构造热钠池低阶模型，和紧急停堆三维模拟及文殊上腔室瞬态基准对照，出口温度趋势吻合。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>以射流及羽流理论构造热钠池低阶模型，和紧急停堆三维模拟及文殊上腔室瞬态基准对照，出口温度趋势吻合。</li></ul></section>
+        <section><h3>不足</h3><ul><li>属于初步验证，摘要没有界面高度误差和多工况外推范围。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>以出口温度与界面高度建立双指标，检验单区或多区近似能否迁移。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 获取完整研究参数与对照工况后再判断是否复现。以出口温度与界面高度建立双指标，检验单区或多区近似能否迁移。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>羽流</h4><p>浮力驱动的流体流动及与周围介质的卷吸。</p><p class="context"><b>本文语境</b> 钠池热分层降阶</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>池式钠冷快堆主热传输一回路系统采用池式结构,堆芯及一回路系统主设备和堆内构件都安装在堆容器内。反应堆事故停堆后,热池存在明显的热分层现象。本文基于射流/羽流理论建立了池式钠冷快堆热钠池模型,并采用反应堆紧急停堆三维数值模拟结果和文殊原型快堆上腔室瞬态国际基准例题对模型进行了初步验证。结果表明计算值与算例数据趋势一致,吻合较好,该模型适用于系统分析程序中计算钠池热分层现象下热池出口温度变化。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204224826" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204224826" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article></div><div class="empty" id="empty">没有找到匹配的文献。</div><aside class="method"><strong>阅读说明</strong><br>本页依据公开题录和摘要判断研究内容，提炼核心观点、创新点、不足与未来方向；“参数提醒”标出适合进一步下载全文并提取结构参数的文献。研究判断属于摘要证据上的分析推导，引用或开展工程分析前，请回到 DOI 或来源页面核对原文。<p>本轮检索X-MOL 544条候选，成功读取55篇详情，Crossref核对55篇DOI和题名，正式选入47篇。维普15组检索，读取60个详情，选入52篇。按DOI、规范题名和来源URL跨历史归档去重。研究判断以可见完整摘要及所列证据为依据。</p></aside></main>
+  <script>
+    const buttons=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('.paper-card')],search=document.querySelector('#search'),empty=document.querySelector('#empty');let filter='all';
+    function update(){const q=search.value.trim().toLowerCase();let shown=0;cards.forEach(c=>{const ok=(filter==='all'||c.dataset.source===filter)&&(!q||c.dataset.search.includes(q));c.hidden=!ok;if(ok)shown++});empty.style.display=shown?'none':'block'}
+    buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;update()}));search.addEventListener('input',update);
+    document.querySelector('#share').addEventListener('click',async()=>{const data={title:document.title,text:'先进反应堆每日文献阅读',url:location.href};if(navigator.share){await navigator.share(data)}else{await navigator.clipboard.writeText(location.href);const b=document.querySelector('#share');b.textContent='链接已复制';setTimeout(()=>b.textContent='分享本页',1800)}});
+  </script>
+</body></html>

@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="2026-11-29 先进反应堆每日文献阅读：X-MOL 英文文献与维普中文文献双语摘要、核心观点、创新点、不足和未来方向。">
+  <meta name="theme-color" content="#071827">
+  <title>2026-11-29 先进反应堆文献阅读</title>
+  <style>
+    :root{--ink:#e8f4f5;--muted:#93aeb5;--bg:#04111c;--panel:#0a2030;--line:#173c4d;--cyan:#59d9df;--blue:#3b82f6;--gold:#f6c85f;--paper:#f4fbfa;--dark:#08202c}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 82% -5%,#123c50 0,transparent 36%),var(--bg);color:var(--ink);font:15px/1.75 Inter,"PingFang SC","Microsoft YaHei",sans-serif}
+    a{color:inherit} .shell{width:min(1180px,calc(100% - 32px));margin:auto}
+    .hero{padding:72px 0 48px;border-bottom:1px solid var(--line)} .eyebrow{color:var(--cyan);font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    h1{font-size:clamp(36px,6vw,70px);line-height:1.05;max-width:900px;margin:14px 0 20px;letter-spacing:-.04em} .lede{max-width:760px;color:#bcd0d4;font-size:18px}
+    .stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px} .stat strong{font-size:30px;display:block;color:white} .stat span{color:var(--muted)}
+    .toolbar{position:sticky;top:0;z-index:9;background:rgba(4,17,28,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .toolbar .shell{display:flex;gap:10px;align-items:center;padding:12px 0;flex-wrap:wrap} button,.search{border:1px solid var(--line);background:#0b2434;color:var(--ink);border-radius:999px;padding:10px 15px;font:inherit}
+    button{cursor:pointer;font-weight:700} button.active{background:var(--cyan);color:#032029;border-color:var(--cyan)} .share{margin-left:auto;background:transparent}
+    .search{min-width:240px;flex:1;outline:none} .search:focus{border-color:var(--cyan)}
+    main{padding:36px 0 80px} .paper-card{background:var(--paper);color:var(--dark);border-radius:18px;padding:26px;margin:0 0 20px;box-shadow:0 10px 35px rgba(0,0,0,.18)}
+    .paper-head{display:grid;grid-template-columns:58px 1fr;gap:16px} .number{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--dark);color:var(--cyan);font-weight:900}
+    h2{font-size:24px;line-height:1.35;margin:8px 0 4px} .title-en{color:#4b6269;font-family:Georgia,serif;font-size:16px;margin:0 0 5px} .meta{color:#5f747b;margin:5px 0;font-size:13px}
+    .chips{display:flex;gap:7px;flex-wrap:wrap} .chips span{background:#dceff0;color:#155362;border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700}
+    .analysis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0} .analysis-grid section{background:white;border:1px solid #d9e8e8;border-radius:12px;padding:15px 18px}
+    h3{margin:0 0 7px;font-size:15px;color:#0c6170} ul{margin:0;padding-left:20px} li+li{margin-top:5px} .muted{color:#657a80}
+    .parameter-alert{border-left:4px solid var(--gold);background:#fff5d9;padding:10px 13px;margin:12px 0;border-radius:0 8px 8px 0}
+    .glossary{margin:22px 0;padding:18px;border:1px solid #c9dfdd;border-radius:14px;background:#edf8f6} .glossary>h3{font-size:17px;margin-bottom:12px} .term-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px} .term{background:white;border:1px solid #d7e7e5;border-radius:10px;padding:13px 14px} .term h4{margin:0 0 7px;color:#0a6470;font-size:15px} .term h4 small{display:block;color:#668087;font-weight:500;font-size:12px;margin-top:2px} .term p{margin:5px 0;font-size:14px} .term .context{color:#536c73} .term .context b{color:#0a6470;margin-right:4px}
+    .research{margin:54px 0 0;padding-top:42px;border-top:1px solid var(--line)} .research>h2{font-size:clamp(30px,5vw,48px);color:white;margin:8px 0} .research-lede{max-width:900px;color:#bed1d5;font-size:17px} .opportunity{margin:18px 0;padding:24px;background:#0b2434;border:1px solid #1c4c5f;border-radius:18px} .opportunity-head{display:flex;gap:14px;align-items:center} .opportunity-head span{flex:none;background:var(--gold);color:#352a08;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:900} .opportunity-head h3{margin:0;color:white;font-size:22px} .opportunity-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px} .opportunity-grid section{background:#102d3e;border-radius:12px;padding:15px 18px} .opportunity h4{color:var(--cyan);margin:0 0 7px} .opportunity p,.opportunity li{color:#c3d6da} .opportunity details{border-top-color:#1d4a5c} .evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px} .research-note{color:#91abb1;font-size:13px;margin-top:18px} .web-research{border-top-color:var(--cyan)} .web-opportunity{border-color:#287489} .priority-change{margin:12px 0 0;color:#9fd4d9!important} .priority-change b{color:var(--gold);margin-right:6px} .source-list{padding-left:21px} .source-list li{margin-bottom:12px} .source-list a{color:var(--cyan);font-weight:800;text-decoration:none} .source-list p{margin:3px 0 0}
+    details{border-top:1px solid #cfdfdf;margin-top:18px;padding-top:14px} summary{cursor:pointer;color:#116978;font-weight:800} .abstracts{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding-top:15px} .abstracts p{margin:0;text-align:justify}
+    footer{display:flex;gap:14px;align-items:center;border-top:1px solid #cfdfdf;margin-top:18px;padding-top:13px;color:#64777c;font-size:13px} footer a{font-weight:800;color:#0b697a;text-decoration:none} footer span{margin-left:auto}
+    .method{margin-top:42px;border:1px solid var(--line);border-radius:14px;padding:22px;color:#b8cdd1} .empty{display:none;text-align:center;padding:70px 0;color:var(--muted)}
+    @media(max-width:720px){.hero{padding-top:46px}.shell{width:min(100% - 22px,1180px)}.share{margin-left:0}.search{order:3;flex-basis:100%}.paper-card{padding:18px}.paper-head{grid-template-columns:1fr}.number{width:38px;height:38px}.analysis-grid,.abstracts,.opportunity-grid,.evidence-grid{grid-template-columns:1fr}footer{flex-wrap:wrap}footer span{margin-left:0;width:100%}}
+    @media print{.toolbar{display:none}body{background:white;color:#111}.hero{color:#111}.paper-card{box-shadow:none;border:1px solid #bbb;break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <header class="hero"><div class="shell"><div class="eyebrow">Daily Reactor Literature Brief</div><h1>先进反应堆<br>每日文献阅读</h1><p class="lede">聚焦地面动力堆、热管堆、气冷堆、燃料碎片/碎片床与核—热—力多物理场耦合，面向反应堆热工安全及 ANSYS 热工结构仿真的中英文摘要研读。</p><div class="stats"><div class="stat"><strong>2026-11-29</strong><span>本期日期</span></div><div class="stat"><strong>4</strong><span>X-MOL 英文文献</span></div><div class="stat"><strong>3</strong><span>维普中文文献</span></div></div></div></header>
+  <nav class="toolbar"><div class="shell"><button class="active" data-filter="all">全部 7</button><button data-filter="xmol">X-MOL 4</button><button data-filter="cqvip">维普 3</button><input class="search" id="search" placeholder="搜索题目、方向、期刊或作者" aria-label="搜索文献"><button class="share" id="share">分享本页</button></div></nav>
+  <main class="shell"><aside class="method">2026-11-29日期归档。本批于2026-12-02实际采集并审读。X-MOL英文近30天未读回溯4篇。维普中文3篇，其中2026年刊1篇，较早方法基线2篇。距最低目标尚差英文6篇、中文4篇。较早中文基线单独标明刊年和用途，不计当期新增目标。</aside><div id="papers">
+    <article class="paper-card" data-source="xmol" data-search="弧形pche中的铅铋与超临界二氧化碳换热 experimental study on coupled heat transfer characteristics of liquid lead-bismuth eutectic and supercritical carbon dioxide in curved printed circuit heat exchangers 铅铋换热实验 nuclear engineering and design · 2026-11-20 · shengjie wei, xianliang lei, jiming lin, dawei cui, wencang guo, xuechuan duan 铅铋换热实验 pche  印刷电路板式换热器。 铅铋换热实验">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>铅铋换热实验</span><span>铅铋换热实验</span></div>
+          <h2>弧形PCHE中的铅铋与超临界二氧化碳换热</h2>
+          <p class="title-en">Experimental study on coupled heat transfer characteristics of liquid lead-bismuth eutectic and supercritical carbon dioxide in curved printed circuit heat exchangers</p>
+          <p class="meta">Nuclear Engineering and Design · 2026-11-20 · Shengjie Wei, Xianliang Lei, Jiming Lin, Dawei Cui, Wencang Guo, Xuechuan Duan</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>试验中S-CO₂在19–21 MPa对换热影响较小，铅铋入口温升降低总传热系数，增流量提高该系数。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>试验中S-CO₂在19–21 MPa对换热影响较小，铅铋入口温升降低总传热系数，增流量提高该系数。</li></ul></section>
+        <section><h3>不足</h3><ul><li>趋势限于试验范围；未给长期腐蚀、结构应力和所有不确定度。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>Fluent先验证两侧温压，再把壁温传递给Mechanical校核热应力。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>PCHE</h4><p>印刷电路板式换热器。</p><p class="context"><b>本文语境</b> 铅铋换热实验</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>本文针对铅冷快堆系统的空间限制，摒弃了传统的矩形印刷电路换热器（PCHE）结构，转而采用曲面PCHE，以实现与系统其他组件的协调布局，从而提高与可用空间的兼容性。本文采用实验方法，分析和评估了不同入口条件下曲面PCHE中液态铅铋共晶体（LBE）与超临界二氧化碳（S-CO₂）之间的耦合传热特性。结果表明，在耦合传热过程中，S-CO₂的压力（19~21 MPa）对传热性能的影响很小。提高LBE的入口温度会降低总传热系数，而提高LBE的质量流量则会提高传热系数。这些发现为未来铅冷快堆中曲面换热器的设计提供了有价值的参考。</p></div>
+          <div><h3>English abstract</h3><p lang="en">This paper addresses the spatial constraints of lead-cooled fast reactor systems by moving away from the conventional rectangular printed circuit heat exchanger (PCHE) configuration. Instead, a curved PCHE is adopted to achieve a coordinated layout with other components in the system, to improve compatibility with the available space. Experimental methods are employed to analyze and evaluate the coupled heat transfer characteristics between liquid lead‑bismuth eutectic (LBE) and supercritical carbon dioxide (S-CO₂) in the curved PCHE under varying inlet conditions. The results indicate that, during the coupled heat transfer process, the pressure of S-CO₂ (ranging from 19 to 21 MPa) has little effect on the heat transfer performance. Increasing the inlet temperature of LBE reduces the overall heat transfer coefficient, while raising the mass flow rate of LBE enhances the heat transfer coefficient. These findings provide valuable references for the design of curved heat exchangers in future lead-cooled fast reactors</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>找到候选地址，但下载验证失败：开放候选普通HTTPS下载失败：HTTPError</p>
+      <footer><a href="https://www.x-mol.com/paper/2126892737040232448" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.nucengdes.2026.115318" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2126892737040232448" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="ap1000核级结构腐蚀钢筋与黏结的等效模型 an equivalent reinforcement model for seismic analysis of ap1000 nuclear structures considering chloride-induced corrosion 结构简化 nuclear engineering and design · 2026-11-24 · shaodi wang, mengru liu, qiang liu, heng zhang, dayang wang, chongzhi tu 结构简化 黏结滑移  钢筋与混凝土在界面上的相对运动。 结构简化">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>结构简化</span><span>结构简化</span></div>
+          <h2>AP1000核级结构腐蚀钢筋与黏结的等效模型</h2>
+          <p class="title-en">An equivalent reinforcement model for seismic analysis of AP1000 nuclear structures considering chloride-induced corrosion</p>
+          <p class="meta">Nuclear Engineering and Design · 2026-11-24 · Shaodi Wang, Mengru Liu, Qiang Liu, Heng Zhang, Dayang Wang, Chongzhi Tu</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>用等效塑性铰长度将黏结滑移转化为等效应变，以十块钢筋混凝土板评估。六个腐蚀试件的曲线误差系数从0.11–0.21降至0.03–0.06。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>用等效塑性铰长度将黏结滑移转化为等效应变，以十块钢筋混凝土板评估。六个腐蚀试件的曲线误差系数从0.11–0.21降至0.03–0.06。</li></ul></section>
+        <section><h3>不足</h3><ul><li>整厂72例是数值应用；板的结论取决于腐蚀表征、边界和加载。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>Mechanical对照显式界面与分层壳，分别比对滞回、峰值位移和基底剪力。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 获取完整研究参数与对照工况后再判断是否复现。Mechanical对照显式界面与分层壳，分别比对滞回、峰值位移和基底剪力。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>黏结滑移</h4><p>钢筋与混凝土在界面上的相对运动。</p><p class="context"><b>本文语境</b> 结构简化</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>氯化物引起的腐蚀会同时降低钢筋的性能和钢筋与混凝土的粘结强度，但对于工厂规模的有限元分析而言，显式界面建模的计算成本过高。本研究开发了一种等效钢筋模型，该模型将这两种影响都纳入到与腐蚀相关的应力-应变关系中。非线性粘结应力-滑移关系通过等效塑性铰长度转化为等效应变，并结合了与腐蚀相关的钢筋强度和延性降低。该模型通过十个钢筋混凝土板试验进行了验证。对于六个腐蚀试件，曲线误差系数从传统双线性模型的0.11至0.21降低到所提出的模型的0.03至0.06。随后，该模型被应用于AP1000核电站的层壳模型中，腐蚀程度分别为0%、10%和20%。三个三分量地震动的尺度从0.3 g到2.4 g，共生成72个分析算例。在所研究的案例中，20%的腐蚀使峰值顶部位移增加了21.1%至41.9%，峰值底部剪力降低了11.2%至28.5%。在0.3g的加速度下，峰值加速度降低了13.8%至27.8%。所提出的公式提供了一种将腐蚀相关的钢筋和粘结劣化纳入工厂尺度地震分析的有效方法。</p></div>
+          <div><h3>English abstract</h3><p lang="en">Chloride-induced corrosion simultaneously degrades reinforcement properties and the steel-concrete bond, but explicit interface modeling is computationally expensive for plant-scale finite element analysis. This study develops an equivalent reinforcement model that incorporates both effects into a corrosion-dependent stress-strain relation. A nonlinear bond stress-slip relation is transformed into equivalent strain through an equivalent plastic-hinge length and combined with corrosion-dependent reductions in reinforcement strength and ductility. The model was evaluated against ten reinforced-concrete slab tests. For six corroded specimens, the curve-error coefficient decreased from 0.11 to 0.21 with the conventional bilinear model to 0.03–0.06 with the proposed model. The model was then implemented in a layered-shell model of an AP1000 nuclear power plant for corrosion levels of 0%, 10%, and 20%. Three three-component ground motions were scaled from 0.3 g to 2.4 g, producing 72 analysis cases. For the cases examined, 20% corrosion increased peak top displacement by 21.1–41.9% and reduced peak base shear by 11.2–28.5%. At 0.3 g, peak acceleration decreased by 13.8–27.8%. The proposed formulation provides an efficient means of incorporating corrosion-related reinforcement and bond degradation into plant-scale seismic analysis.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2126892746414501888" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.nucengdes.2026.115349" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2126892746414501888" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="辐照e110包壳在干贮温区退火后的性能恢复 property and structural parameter recovery in e110 alloy during annealing within the spent nuclear fuel dry storage temperature range. part 1: mechanical testing 包壳材料 nuclear engineering and design · 2026-11-25 · a.s. frolov, d.v. safonov, i.v. fedotov 包壳材料 恢复退火  热作用下辐照缺陷重排及性质恢复。 包壳材料">
+      <header class="paper-head">
+        <span class="number">03</span>
+        <div>
+          <div class="chips"><span>包壳材料</span><span>包壳材料</span></div>
+          <h2>辐照E110包壳在干贮温区退火后的性能恢复</h2>
+          <p class="title-en">Property and structural parameter recovery in E110 alloy during annealing within the spent nuclear fuel dry storage temperature range. Part 1: Mechanical testing</p>
+          <p class="meta">Nuclear Engineering and Design · 2026-11-25 · A.S. Frolov, D.V. Safonov, I.V. Fedotov</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>从文献构建恢复函数并对辐照管环试件退火、拉伸，23–550℃范围屈服强度计算与实验表现一致。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>从文献构建恢复函数并对辐照管环试件退火、拉伸，23–550℃范围屈服强度计算与实验表现一致。</li></ul></section>
+        <section><h3>不足</h3><ul><li>温度历程、长期退化和材料牌号外推须独立核验。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>Mechanical对比恢复前后材料曲线对局部应变的影响，按退火历程留出。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>恢复退火</h4><p>热作用下辐照缺陷重排及性质恢复。</p><p class="context"><b>本文语境</b> 包壳材料</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>本研究对辐照E110合金选取了涵盖乏核燃料干式贮存温度范围的恢复退火制度。通过分析辐照锆合金文献数据，建立这些材料的恢复程度f数据库，并确定可在研究的温度与时间范围内描述性能恢复动力学的解析函数f(T,t)。为验证模型，研究对已辐照的E110燃料棒包壳管进行恢复退火，随后对环形试样实施静态拉伸。23～550 °C范围内，计算和实验的屈服强度吻合良好。结果可用于预估长期干式贮存期间包壳材料的短时力学性能退化。</p></div>
+          <div><h3>English abstract</h3><p lang="en">In this study, the recovery annealing regime covering the spent nuclear fuel (SNF) dry storage temperature range was selected for irradiated E110 alloy. Based on literature data analysis for irradiated zirconium alloys, the database detailing the recovery degree f for these materials was compiled. Furthermore, the analytical function f(T, t) adequately describing property recovery kinetics within the investigated temperature-time range was identified. The model underwent experimental validation: irradiated E110 alloy fuel rod cladding tubes were subjected to recovery annealing using the selected regime, followed by static tensile testing on ring specimens. Calculated and experimental yield strength values showed satisfactory agreement across the 23–550 °C temperature range. The obtained results can be utilized to predict cladding material behavior during long-term SNF dry storage, specifically regarding short-term mechanical property degradation.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2126892735106658304" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.nucengdes.2026.115310" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2126892735106658304" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="离线模仿与集成学习的反应堆功率控制 an intelligent power control method for advanced nuclear energy systems based on imitation and ensemble learning 反应堆控制 annals of nuclear energy · 2026-11-26 · yu xing, jiaqiang wang, xiaojing liu, meiqi song 反应堆控制 模仿学习  从专家轨迹拟合动作策略。 反应堆控制">
+      <header class="paper-head">
+        <span class="number">04</span>
+        <div>
+          <div class="chips"><span>反应堆控制</span><span>反应堆控制</span></div>
+          <h2>离线模仿与集成学习的反应堆功率控制</h2>
+          <p class="title-en">An intelligent power control method for advanced nuclear energy systems based on imitation and ensemble learning</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-11-26 · Yu Xing, Jiaqiang Wang, Xiaojing Liu, Meiqi Song</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>真实历史数据训练Bagging策略，动作预测RMSE从4.2217降至1.8471，归一化棒位约束违规率从2.9265%降至0.0604%。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>真实历史数据训练Bagging策略，动作预测RMSE从4.2217降至1.8471，归一化棒位约束违规率从2.9265%降至0.0604%。</li></ul></section>
+        <section><h3>不足</h3><ul><li>离线轨迹拟合未证明闭环稳定，摘要未说明RMSE单位。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>先在独立工况检验越界和误差累积，再做高保真离线测试。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>模仿学习</h4><p>从专家轨迹拟合动作策略。</p><p class="context"><b>本文语境</b> 反应堆控制</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>作为一种低碳基荷能源，核电需要精确可靠的功率调节来保障电厂安全运行和电网稳定。尽管强化学习（RL）在智能控制方面具有潜力，但其在核电厂的应用受到在线探索带来的安全风险以及多工况运行动态复杂性的限制。为了应对这些挑战，本文提出了一种结合集成学习的离线模仿学习框架，利用历史运行数据逼近专家控制策略。该框架采用运行中的核电厂的控制系统输出和记录的操作员操作作为专家示范，用于学习典型工况（包括削峰、启动和停机）下的控制棒操作策略。此外，引入Bagging集成框架来提高动作预测的一致性和在不同运行工况下的泛化能力，并采用贝叶斯优化来确定合适的训练超参数。实验结果表明，所提出的多智能体模型比单智能体基线模型具有更高的模仿精度，整体均方根误差（RMSE）从4.2217降低至1.8471，平均绝对误差（MAE）降低了84.5%。补充的控制导向评估进一步表明，预测的额外运动率从46.06%降低至2.61%，同时累积绝对位置变化更接近于记录的专家轨迹。此外，归一化的杆位置约束违反率从2.9265%降低至0.0604%。这些结果表明，模型与专家控制行为的一致性得到提高，且预测位置超出预设范围的情况显著减少，为后续闭环控制器的开发和验证奠定了基础。</p></div>
+          <div><h3>English abstract</h3><p lang="en">As a low-carbon baseload energy source, nuclear power requires precise and reliable power regulation to support safe plant operation and grid stability. Although reinforcement learning (RL) offers potential for intelligent control, its application to nuclear power plants is constrained by the safety risks associated with online exploration and the complexity of multi-condition operating dynamics. To address these challenges, an offline imitation learning framework integrated with ensemble learning is proposed to approximate expert control policies using historical operational data. Control system outputs and recorded operator actions from an operating nuclear power plant are employed as expert demonstrations for learning control rod operation strategies under representative conditions, including peak shaving, startup, and shutdown. A Bagging ensemble framework is introduced to improve action prediction consistency and generalization across heterogeneous operating conditions, while Bayesian optimization is employed to determine suitable training hyperparameters. Experimental results demonstrate that the proposed multi-agent model achieves higher imitation accuracy than the single-agent baseline, reducing the overall root mean squared error (RMSE) from 4.2217 to 1.8471 and the mean absolute error (MAE) by 84.5 %. A supplementary control-oriented assessment further demonstrates that the additional predicted movement rate decreases from 46.06 % to 2.61 %, while the cumulative absolute position variation more closely approximates that of the recorded expert trajectories. Furthermore, the normalized rod-position constraint violation rate decreases from 2.9265 % to 0.0604 %. These findings indicate improved consistency with expert control behavior and substantially fewer predictions outside the prescribed position limits, providing a basis for subsequent closed-loop controller development and validation.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2126854638763520000" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.113048" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2126854638763520000" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="控制棒导向管旁流及冷却分析软件开发  控制棒旁流简化 核动力工程 · 2021 · 焦显凯 许志红 秦慧敏 王国忠 洪谦
+jiao xiankai;xu zhihong;qin huimin;wang guozhong;hong qian(shanghai nuclear engineering research and design institute,shanghai,200000,china) 控制棒旁流简化 缓冲段  限制落棒末端速度或冲击的流道区域。 控制棒旁流简化">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>控制棒旁流简化</span><span>控制棒旁流简化</span></div>
+          <h2>控制棒导向管旁流及冷却分析软件开发</h2>
+          
+          <p class="meta">核动力工程 · 2021 · 焦显凯 许志红 秦慧敏 王国忠 洪谦
+Jiao Xiankai;Xu Zhihong;Qin Huimin;Wang Guozhong;Hong Qian(Shanghai Nuclear Engineering Research and Design Institute,Shanghai,200000,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>SBYCO支持导向管旁通流量、缓冲段冷却及组件棒温，与同类软件比较。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>SBYCO支持导向管旁通流量、缓冲段冷却及组件棒温，与同类软件比较。</li></ul></section>
+        <section><h3>不足</h3><ul><li>摘要中的验证为程序对照，未报告独立旁流实测误差。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>用压差数据分别约束阻力关联和热边界。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>缓冲段</h4><p>限制落棒末端速度或冲击的流道区域。</p><p class="context"><b>本文语境</b> 控制棒旁流简化</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>反应堆热工水力设计是反应堆堆芯设计的基础之一,其中导向管旁流和缓冲段冷却分析是其中的重要分析内容,通常采用专用分析软件进行计算。为了支撑核电型号开发自主化,亟需开展自主化控制棒导向管旁流及缓冲段冷却分析软件研发。本文介绍了自主化导向管旁流及缓冲段冷却分析软件(SBYCO)的开发及测试验证情况。SBYCO软件具备多种相关组件结构的导向管旁通流量计算、缓冲段冷却分析计算和相关组件棒温度计算功能。通过下多种工况与国际主流软件的对比分析结果表明,SBYCO软件计算结果精确,可以满足CAP1400反应堆导向管旁流及缓冲段冷却分析计算的需求。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7105146757" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7105146757" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="反应堆下腔室涡流引起堆芯流动不稳定性试验研究  下腔室水力振动 核动力工程 · 2024 · 孟洋 廖恒基 姜林 方颖 张嘉琪 李勇 杨祖毛
+meng yang;liao hengji;jiang lin;fang ying;zhang jiaqi;li yong;yang zumao(nuclear power institute of china,chengdu,610213,china) 下腔室水力振动 流量分配裙  下腔室用于整流和分配的构件。 下腔室水力振动">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>下腔室水力振动</span><span>下腔室水力振动</span></div>
+          <h2>反应堆下腔室涡流引起堆芯流动不稳定性试验研究</h2>
+          
+          <p class="meta">核动力工程 · 2024 · 孟洋 廖恒基 姜林 方颖 张嘉琪 李勇 杨祖毛
+Meng Yang;Liao Hengji;Jiang Lin;Fang Ying;Zhang Jiaqi;Li Yong;Yang Zumao(Nuclear Power Institute of China,Chengdu,610213,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>有无流量分配裙的水力试验表明，碎涡整流降低组件入口流量脉动，运行环路减少使脉动增大。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>有无流量分配裙的水力试验表明，碎涡整流降低组件入口流量脉动，运行环路减少使脉动增大。</li></ul></section>
+        <section><h3>不足</h3><ul><li>需查看频带、比例和下腔室测点，不能只比较均值。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>Fluent对照流量时序，再把压力相干性传递给结构。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>流量分配裙</h4><p>下腔室用于整流和分配的构件。</p><p class="context"><b>本文语境</b> 下腔室水力振动</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>压水反应堆各个环路中的冷却剂在下腔室发生剧烈湍流交混,下腔室腔体内产生大量涡流,会导致堆芯燃料组件入口流量随机震荡,引发堆芯瞬态流动不稳定性,可能影响到反应堆热工、结构安全或传热性能。本文对反应堆内燃料组件区域流动特性开展研究,通过水力学试验手段获得反应堆堆芯在多种运行工况下,下腔室安装流量分配裙和不安装流量分配裙时的堆芯燃料组件入口流量脉动数据,试验结果表明,流量分配裙对下腔室涡流的抑制效果明显,在碎涡整流作用下,堆芯流量脉动明显降低;随着运行环路数的减少,下腔室流场对称性降低,涡流增强,堆芯流量脉动明显增大;下腔室涡流还会对堆芯入口流量分配均匀度造成不利影响,流量脉动偏大区域对应的流量分配因子明显较小。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7111833832" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7111833832" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="pche通道内铅铋合金中颗粒的受力及沉积研究  微通道颗粒沉积 科技创新与应用 · 2026 · 于松 程道喜 翟伟明 周平 马晓瑶 李睿之 齐晓光 微通道颗粒沉积 saffman升力  速度剪切作用下颗粒所受横向流体力。 微通道颗粒沉积">
+      <header class="paper-head">
+        <span class="number">03</span>
+        <div>
+          <div class="chips"><span>微通道颗粒沉积</span><span>微通道颗粒沉积</span></div>
+          <h2>PCHE通道内铅铋合金中颗粒的受力及沉积研究</h2>
+          
+          <p class="meta">科技创新与应用 · 2026 · 于松 程道喜 翟伟明 周平 马晓瑶 李睿之 齐晓光</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>PCHE通道理论与模拟中曳力主导颗粒沉积；由上向下流动工况中密度较大的颗粒更容易逃逸。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>PCHE通道理论与模拟中曳力主导颗粒沉积。</li></ul></section>
+        <section><h3>不足</h3><ul><li>结果受流向、粒径、壁面条件及黏附模型影响，摘要未给试验误差。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>分开比较颗粒轨迹与沉积阈值，先以非核台架数据检验堵塞分布。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>Saffman升力</h4><p>速度剪切作用下颗粒所受横向流体力。</p><p class="context"><b>本文语境</b> 微通道颗粒沉积</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>铅基堆印刷电路板式换热器主流通道为微通道结构,在通道壁面沉积的颗粒会影响铅铋合金的流动换热能力,产生的堵流事故会威胁反应堆的安全运行。该文基于理论分析和数值模拟计算相结合方法,研究印刷电路板式换热器通道内颗粒的受力和沉积情况。结果表明,颗粒在铅铋合金中沉积的主要作用力为曳力,但在颗粒沉积过程中还需考虑Saffman升力和热泳力等力的影响;铅铋合金中颗粒的高浓度区域主要集中在通道的入口中心处,随着颗粒受流场力的作用,颗粒逐渐沉积在通道壁面,并在通道后部逐步趋于稳定;通道内铅铋合金从上向下流动,密度较大的颗粒容易跟随流体逃逸,而低密度颗粒更容易沉积在通道壁面。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204878306" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204878306" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article></div><div class="empty" id="empty">没有找到匹配的文献。</div><aside class="method"><strong>阅读说明</strong><br>本页依据公开题录和摘要判断研究内容，提炼核心观点、创新点、不足与未来方向；“参数提醒”标出适合进一步下载全文并提取结构参数的文献。研究判断属于摘要证据上的分析推导，引用或开展工程分析前，请回到 DOI 或来源页面核对原文。<p>本轮检索X-MOL 544条候选，成功读取55篇详情，Crossref核对55篇DOI和题名，正式选入47篇。维普15组检索，读取60个详情，选入52篇。按DOI、规范题名和来源URL跨历史归档去重。研究判断以可见完整摘要及所列证据为依据。</p></aside></main>
+  <script>
+    const buttons=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('.paper-card')],search=document.querySelector('#search'),empty=document.querySelector('#empty');let filter='all';
+    function update(){const q=search.value.trim().toLowerCase();let shown=0;cards.forEach(c=>{const ok=(filter==='all'||c.dataset.source===filter)&&(!q||c.dataset.search.includes(q));c.hidden=!ok;if(ok)shown++});empty.style.display=shown?'none':'block'}
+    buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;update()}));search.addEventListener('input',update);
+    document.querySelector('#share').addEventListener('click',async()=>{const data={title:document.title,text:'先进反应堆每日文献阅读',url:location.href};if(navigator.share){await navigator.share(data)}else{await navigator.clipboard.writeText(location.href);const b=document.querySelector('#share');b.textContent='链接已复制';setTimeout(()=>b.textContent='分享本页',1800)}});
+  </script>
+</body></html>

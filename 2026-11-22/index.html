@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="2026-11-22 先进反应堆每日文献阅读：X-MOL 英文文献与维普中文文献双语摘要、核心观点、创新点、不足和未来方向。">
+  <meta name="theme-color" content="#071827">
+  <title>2026-11-22 先进反应堆文献阅读</title>
+  <style>
+    :root{--ink:#e8f4f5;--muted:#93aeb5;--bg:#04111c;--panel:#0a2030;--line:#173c4d;--cyan:#59d9df;--blue:#3b82f6;--gold:#f6c85f;--paper:#f4fbfa;--dark:#08202c}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 82% -5%,#123c50 0,transparent 36%),var(--bg);color:var(--ink);font:15px/1.75 Inter,"PingFang SC","Microsoft YaHei",sans-serif}
+    a{color:inherit} .shell{width:min(1180px,calc(100% - 32px));margin:auto}
+    .hero{padding:72px 0 48px;border-bottom:1px solid var(--line)} .eyebrow{color:var(--cyan);font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    h1{font-size:clamp(36px,6vw,70px);line-height:1.05;max-width:900px;margin:14px 0 20px;letter-spacing:-.04em} .lede{max-width:760px;color:#bcd0d4;font-size:18px}
+    .stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px} .stat strong{font-size:30px;display:block;color:white} .stat span{color:var(--muted)}
+    .toolbar{position:sticky;top:0;z-index:9;background:rgba(4,17,28,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .toolbar .shell{display:flex;gap:10px;align-items:center;padding:12px 0;flex-wrap:wrap} button,.search{border:1px solid var(--line);background:#0b2434;color:var(--ink);border-radius:999px;padding:10px 15px;font:inherit}
+    button{cursor:pointer;font-weight:700} button.active{background:var(--cyan);color:#032029;border-color:var(--cyan)} .share{margin-left:auto;background:transparent}
+    .search{min-width:240px;flex:1;outline:none} .search:focus{border-color:var(--cyan)}
+    main{padding:36px 0 80px} .paper-card{background:var(--paper);color:var(--dark);border-radius:18px;padding:26px;margin:0 0 20px;box-shadow:0 10px 35px rgba(0,0,0,.18)}
+    .paper-head{display:grid;grid-template-columns:58px 1fr;gap:16px} .number{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--dark);color:var(--cyan);font-weight:900}
+    h2{font-size:24px;line-height:1.35;margin:8px 0 4px} .title-en{color:#4b6269;font-family:Georgia,serif;font-size:16px;margin:0 0 5px} .meta{color:#5f747b;margin:5px 0;font-size:13px}
+    .chips{display:flex;gap:7px;flex-wrap:wrap} .chips span{background:#dceff0;color:#155362;border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700}
+    .analysis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0} .analysis-grid section{background:white;border:1px solid #d9e8e8;border-radius:12px;padding:15px 18px}
+    h3{margin:0 0 7px;font-size:15px;color:#0c6170} ul{margin:0;padding-left:20px} li+li{margin-top:5px} .muted{color:#657a80}
+    .parameter-alert{border-left:4px solid var(--gold);background:#fff5d9;padding:10px 13px;margin:12px 0;border-radius:0 8px 8px 0}
+    .glossary{margin:22px 0;padding:18px;border:1px solid #c9dfdd;border-radius:14px;background:#edf8f6} .glossary>h3{font-size:17px;margin-bottom:12px} .term-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px} .term{background:white;border:1px solid #d7e7e5;border-radius:10px;padding:13px 14px} .term h4{margin:0 0 7px;color:#0a6470;font-size:15px} .term h4 small{display:block;color:#668087;font-weight:500;font-size:12px;margin-top:2px} .term p{margin:5px 0;font-size:14px} .term .context{color:#536c73} .term .context b{color:#0a6470;margin-right:4px}
+    .research{margin:54px 0 0;padding-top:42px;border-top:1px solid var(--line)} .research>h2{font-size:clamp(30px,5vw,48px);color:white;margin:8px 0} .research-lede{max-width:900px;color:#bed1d5;font-size:17px} .opportunity{margin:18px 0;padding:24px;background:#0b2434;border:1px solid #1c4c5f;border-radius:18px} .opportunity-head{display:flex;gap:14px;align-items:center} .opportunity-head span{flex:none;background:var(--gold);color:#352a08;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:900} .opportunity-head h3{margin:0;color:white;font-size:22px} .opportunity-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px} .opportunity-grid section{background:#102d3e;border-radius:12px;padding:15px 18px} .opportunity h4{color:var(--cyan);margin:0 0 7px} .opportunity p,.opportunity li{color:#c3d6da} .opportunity details{border-top-color:#1d4a5c} .evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px} .research-note{color:#91abb1;font-size:13px;margin-top:18px} .web-research{border-top-color:var(--cyan)} .web-opportunity{border-color:#287489} .priority-change{margin:12px 0 0;color:#9fd4d9!important} .priority-change b{color:var(--gold);margin-right:6px} .source-list{padding-left:21px} .source-list li{margin-bottom:12px} .source-list a{color:var(--cyan);font-weight:800;text-decoration:none} .source-list p{margin:3px 0 0}
+    details{border-top:1px solid #cfdfdf;margin-top:18px;padding-top:14px} summary{cursor:pointer;color:#116978;font-weight:800} .abstracts{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding-top:15px} .abstracts p{margin:0;text-align:justify}
+    footer{display:flex;gap:14px;align-items:center;border-top:1px solid #cfdfdf;margin-top:18px;padding-top:13px;color:#64777c;font-size:13px} footer a{font-weight:800;color:#0b697a;text-decoration:none} footer span{margin-left:auto}
+    .method{margin-top:42px;border:1px solid var(--line);border-radius:14px;padding:22px;color:#b8cdd1} .empty{display:none;text-align:center;padding:70px 0;color:var(--muted)}
+    @media(max-width:720px){.hero{padding-top:46px}.shell{width:min(100% - 22px,1180px)}.share{margin-left:0}.search{order:3;flex-basis:100%}.paper-card{padding:18px}.paper-head{grid-template-columns:1fr}.number{width:38px;height:38px}.analysis-grid,.abstracts,.opportunity-grid,.evidence-grid{grid-template-columns:1fr}footer{flex-wrap:wrap}footer span{margin-left:0;width:100%}}
+    @media print{.toolbar{display:none}body{background:white;color:#111}.hero{color:#111}.paper-card{box-shadow:none;border:1px solid #bbb;break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <header class="hero"><div class="shell"><div class="eyebrow">Daily Reactor Literature Brief</div><h1>先进反应堆<br>每日文献阅读</h1><p class="lede">聚焦地面动力堆、热管堆、气冷堆、燃料碎片/碎片床与核—热—力多物理场耦合，面向反应堆热工安全及 ANSYS 热工结构仿真的中英文摘要研读。</p><div class="stats"><div class="stat"><strong>2026-11-22</strong><span>本期日期</span></div><div class="stat"><strong>2</strong><span>X-MOL 英文文献</span></div><div class="stat"><strong>3</strong><span>维普中文文献</span></div></div></div></header>
+  <nav class="toolbar"><div class="shell"><button class="active" data-filter="all">全部 5</button><button data-filter="xmol">X-MOL 2</button><button data-filter="cqvip">维普 3</button><input class="search" id="search" placeholder="搜索题目、方向、期刊或作者" aria-label="搜索文献"><button class="share" id="share">分享本页</button></div></nav>
+  <main class="shell"><aside class="method">2026-11-22日期归档。本批于2026-12-02实际采集并审读。X-MOL英文近30天未读回溯2篇。维普中文3篇，其中2026年刊0篇，较早方法基线3篇。距最低目标尚差英文8篇、中文5篇。较早中文基线单独标明刊年和用途，不计当期新增目标。</aside><div id="papers">
+    <article class="paper-card" data-source="xmol" data-search="移动粒子法与网格法双向耦合的熔池传热 investigation of flow and heat transfer behavior in a melt pool based on a coupled mps particle method and grid method 严重事故熔池 annals of nuclear energy · 2026-11-17 · shenao liang, danting sui, sihuiming huang, daogang lu 严重事故熔池 mps  移动粒子半隐式方法。 严重事故熔池">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>严重事故熔池</span><span>严重事故熔池</span></div>
+          <h2>移动粒子法与网格法双向耦合的熔池传热</h2>
+          <p class="title-en">Investigation of flow and heat transfer behavior in a melt pool based on a coupled MPS particle method and grid method</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-11-17 · Shenao Liang, Danting Sui, Sihuiming Huang, Daogang Lu</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>以热流/壁温双向交换，分别对照COPRA及TWINS；简化熔池局部峰热负荷由底部向侧壁迁移，平均负荷下降。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>以热流/壁温双向交换，分别对照COPRA及TWINS。</li></ul></section>
+        <section><h3>不足</h3><ul><li>子模型独立实验准确度不能直接覆盖耦合系统；熔池属于连续相，证据不涉及碎片床。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>把壁面时空热流映射给Mechanical，用守恒与局部极值双指标检查映射。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>MPS</h4><p>移动粒子半隐式方法。</p><p class="context"><b>本文语境</b> 严重事故熔池</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>本文建立了一个区域双向计算框架，将移动粒子半隐式（MPS）方法与基于网格的方法相结合，用于求解熔池流动和传热以及外部冷却通道传热，交换量为界面法向热流密度和壁面温度。两个子模型分别通过COPRA和TWINS实验进行了验证：熔池高度平均温度分布的平均相对误差约为7%，外部冷却侧监测点的壁面温度相对误差在10%以内。在本文研究的简化分层熔池的预设初始条件和外部冷却条件下，界面热负荷峰值区域从早期的熔池底部及其附近区域转移到后期的弯曲侧壁，同时界面平均法向热流密度随时间降低。这种瞬态响应表明，局部峰值区域的变化可能伴随着整体热负荷的降低；因此，壁面热负荷的评估需要关注其大小、空间分布和时间演化。</p></div>
+          <div><h3>English abstract</h3><p lang="en">A zonal two-way computational framework coupling the Moving Particle Semi-implicit (MPS) method with a grid-based method is established to solve melt-pool flow and heat transfer and external cooling-channel heat transfer, with interfacial normal heat flux and wall temperature as the exchanged quantities. The two submodels are independently validated against the COPRA and TWINS experiments: the mean relative error in the height-averaged melt-pool temperature distribution is approximately 7%, and the relative errors in wall temperature at the external-cooling-side monitoring points are within 10%. Under the prescribed initial and external cooling conditions for the simplified stratified melt pool investigated here, the region of peak interfacial heat load shifts from the pool bottom and its vicinity in the early stage to the curved side walls in the later stage, while the interface-averaged normal heat flux decreases with time. This transient response indicates that a reduction in the overall thermal load can accompany a change in the region of the local peak; wall thermal-load assessment therefore requires attention to magnitude, spatial distribution, and temporal evolution.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2125677977074413568" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.113021" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2125677977074413568" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="核余热热电转换双层微通道板换热器 thermal-hydraulic modeling of dual-layered mini-channel plate heat exchangers for nuclear thermoelectric energy conversion 传热简化 progress in nuclear energy · 2026-11-22 · zichao han, ruibo zhang, kailun guo, mingjun wang, hanrui qiu, jing zhang, wenxi tian 传热简化 肋效率  实际翅片热量与整片保持根部温度时热量之比。 传热简化">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>传热简化</span><span>传热简化</span></div>
+          <h2>核余热热电转换双层微通道板换热器</h2>
+          <p class="title-en">Thermal-hydraulic modeling of dual-layered mini-channel plate heat exchangers for nuclear thermoelectric energy conversion</p>
+          <p class="meta">Progress in Nuclear Energy · 2026-11-22 · Zichao Han, Ruibo Zhang, Kailun Guo, Mingjun Wang, Hanrui Qiu, Jing Zhang, Wenxi Tian</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>一维L形肋效率相对详细CFD差低于2%，隔板贡献8.68%换热量，随后进入多孔介质全模型。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>一维L形肋效率相对详细CFD差低于2%，隔板贡献8.68%换热量，随后进入多孔介质全模型。</li></ul></section>
+        <section><h3>不足</h3><ul><li>2%是数值对照；净功率假定转换效率3%且只计泵耗。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>Fluent比较全通道与多孔模型的温压，优先用实际入口边界和热损失测量验证。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>肋效率</h4><p>实际翅片热量与整片保持根部温度时热量之比。</p><p class="context"><b>本文语境</b> 传热简化</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>紧凑型水冷板式换热器（PHE）在核废热回收应用中的大型热电能量转换系统中至关重要，因为在这些应用中，必须平衡传热强化与水力损失。本研究针对具有双层矩形微通道的PHE，开发了一种耦合解析和多孔介质建模的方法。为了考虑中间隔板的额外传热贡献，基于一维热传导方程推导了一个L形翅片效率解析模型。所提出的模型通过详细的CFD模拟进行了验证，偏差低于2%。结果表明，中间隔板贡献了总传热量的8.68%，而侧翅片和底板分别贡献了21.23%和70.09%，证实了L形翅片处理的必要性。经验证的翅片效率模型被进一步集成到多孔介质模型中，用于全尺寸PHE的模拟。与开放式腔体和单层结构相比，双层结构分别提高了49.24%和31.24%的传热速率。本文采用保守的热电转换效率3%，并仅考虑水力泵送功率，对双层结构的净功率进行了初步评估。在2.0 kg/s的典型质量流量下，双层结构的净功率估计为3.9 kW，而单层结构的净功率为3.2 kW。参数化结果表明，减小通道宽度可以提高传热效率，但会显著增加泵送功率，因此建议通道宽度为2 mm或更大，以获得平衡的热工水力性能。这项工作为大型核热电能量转换系统中紧凑型板式换热器（PHE）的热工水力设计提供了理论基础。</p></div>
+          <div><h3>English abstract</h3><p lang="en">Compact water-cooled plate heat exchangers (PHEs) are important for large-scale thermoelectric energy conversion systems in nuclear waste heat recovery applications, where heat transfer enhancement must be balanced against hydraulic losses. This study develops a coupled analytical and porous media modeling method for a PHE with dual-layered rectangular mini-channels. To account for the additional heat transfer contribution of the intermediate partition, an analytical L-shaped fin efficiency model is derived based on the one-dimensional heat conduction equation. The proposed model is validated against detailed CFD simulations, with deviation below 2%. The results show that the intermediate partition contributes 8.68% of the total heat transfer, while the side fins and base plate contribute 21.23% and 70.09%, respectively, confirming the necessity of the L-shaped fin treatment. The validated fin efficiency model is further incorporated into a porous media model for full-scale PHE simulations. Compared with the open cavity and single-layered configurations, the dual-layered structure increases the heat transfer rate by 49.24% and 31.24%, respectively. A preliminary net power assessment is performed using a conservative thermoelectric conversion efficiency of 3% and considering only hydraulic pumping power. At a representative mass flow rate of 2.0 kg/s, the estimated net power of the dual-layered configuration is 3.9 kW, compared with 3.2 kW for the single-layered configuration. Parametric results show that reducing the channel width enhances heat transfer but sharply increases pumping power, and a channel width of 2 mm or greater is recommended for a balanced thermal-hydraulic performance. This work provides a theoretical basis for the thermal-hydraulic design of compact PHEs in large-scale nuclear thermoelectric energy conversion systems.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2126906375813738496" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.pnucene.2026.106718" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2126906375813738496" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="热管反应堆燃料元件的堆内行为演化模拟研究  热管堆接触热结构 核动力工程 · 2019 · 路怀玉 唐昌兵 李垣明 柴晓明 李权 李文杰 黄永忠 王璐
+lu huaiyu;tang changbing;li yuanming;chai xiaoming;li quan;li wenjie;huang yongzhong;wang lu(science and technology on reactor system design technology laboratory,nuclear power institute of china,chengdu,610213,china) 热管堆接触热结构 蠕变  材料受长期载荷产生的时间依赖变形。 热管堆接触热结构">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>热管堆接触热结构</span><span>热管堆接触热结构</span></div>
+          <h2>热管反应堆燃料元件的堆内行为演化模拟研究</h2>
+          
+          <p class="meta">核动力工程 · 2019 · 路怀玉 唐昌兵 李垣明 柴晓明 李权 李文杰 黄永忠 王璐
+Lu Huaiyu;Tang Changbing;Li Yuanming;Chai Xiaoming;Li Quan;Li Wenjie;Huang Yongzhong;Wang Lu(Science and Technology on Reactor System Design Technology Laboratory,Nuclear Power Institute of China,Chengdu,610213,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>Abaqus子程序处理辐照、热及间隙导热，计算燃料、包壳、基体和热管相互作用，两芯块间薄基体变形较大。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>Abaqus子程序处理辐照、热及间隙导热，计算燃料、包壳、基体和热管相互作用，两芯块间薄基体变形较大。</li></ul></section>
+        <section><h3>不足</h3><ul><li>代表性单元及本构决定局部形变；摘要未给独立试验。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>先校核材料和气隙闭合，再用Mechanical比较连续芯块与分段模型。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>蠕变</h4><p>材料受长期载荷产生的时间依赖变形。</p><p class="context"><b>本文语境</b> 热管堆接触热结构</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>热管反应堆采用固态堆芯设计,在长期蠕变作用下,燃料元件的燃料芯块、包壳、堆芯基体和热管间会发生相互作用,堆内行为复杂。为研究热管反应堆燃料元件在堆内的行为演化,提取代表性单元,并考虑了UO2燃料芯块、316不锈钢的相关辐照效应与热效应及间隙热传导影响,并将这些模型通过用户自定义子程序引入Abaqus软件,建立了热管反应堆燃料元件的辐照-热-力耦合行为数值模拟方法,并在此基础上对其燃料元件在运行过程中的行为演化,包含温度分布、间隙变化、变形等进行了模拟分析。结果表明:受温度的影响,2个芯块之间最薄的基体区域变形较大,在燃料元件设计中应重点关注其性能。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=00002GONL1807JP167507JP16BR" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=00002GONL1807JP167507JP16BR" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="基于刚柔耦合的改进型控制棒组件变形通道落棒行为分析  控制棒弯曲通道接触 核动力工程 · 2022 · 岳题 郑乐乐 朱发文 王浩煜 袁攀 孙渝 邓霜
+yue ti;zheng lele;zhu fawen;wang haoyu;yuan pan;sun yu;deng shuang(science and technology on reactor system design technology laboratory,nuclear power institute of china,chengdu,610213,china) 控制棒弯曲通道接触 刚柔耦合  刚体运动与柔性构件变形共同参与接触动力学。 控制棒弯曲通道接触">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>控制棒弯曲通道接触</span><span>控制棒弯曲通道接触</span></div>
+          <h2>基于刚柔耦合的改进型控制棒组件变形通道落棒行为分析</h2>
+          
+          <p class="meta">核动力工程 · 2022 · 岳题 郑乐乐 朱发文 王浩煜 袁攀 孙渝 邓霜
+Yue Ti;Zheng Lele;Zhu Fawen;Wang Haoyu;Yuan Pan;Sun Yu;Deng Shuang(Science and Technology on Reactor System Design Technology Laboratory,Nuclear Power Institute of China,Chengdu,610213,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>刚柔耦合比较直、C、S形通道，S形算例第二弯折处卡滞，C形算例未卡滞。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>刚柔耦合比较直、C、S形通道，S形算例第二弯折处卡滞，C形算例未卡滞。</li></ul></section>
+        <section><h3>不足</h3><ul><li>不能把两个形状的数值结果当通用阈值；摩擦、形变幅和支承需核查。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>Mechanical或动力学用同曲率不同曲率分布，留出实测卡滞位置。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>刚柔耦合</h4><p>刚体运动与柔性构件变形共同参与接触动力学。</p><p class="context"><b>本文语境</b> 控制棒弯曲通道接触</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>燃料组件在堆芯内经历长期辐照后易产生弯曲形变,影响控制棒的安全落棒,因此亟需研究变形通道下控制棒落棒行为影响机制。通过数值模拟手段对导向管发生弯曲变形后的落棒行为规律进行分析研究,利用刚柔耦合方法分别计算直型、C型、S型导向管内的落棒行为,分析整个落棒行程、速度、加速度、沿程碰撞力随时间的变化情况,对比直型和2种不同变形通道对落棒行为的影响。研究结果表明,刚柔耦合方法可以较好地模拟变形通道下的落棒行为,C型落棒未发生卡滞,S型落棒卡滞于第2道弯折处。本研究将有助于为弯曲变形导致落棒卡涩问题的极限弯曲阈值提供判断依据,为工程设计提供参考。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7107298722" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7107298722" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="铅铋环境下换热管腐蚀-传热耦合特性数值研究  铅铋氧化腐蚀 核动力工程 · 2025 · 王译锋 彭天骥 范旭凯 田旺盛 唐延泽 孟海燕
+wang yifeng;peng tianji;fan xukai;tian wangsheng;tang yanze;meng haiyan(advanced energy science and technology guangdong laboratory,huizhou,guangdong,516000,china;institute of modern physics,chinese academy of sciences,lanzhou,730000,china;university of chinese academy of sciences,beijing,100049,china;huizhou ion science research center,huizhou,guangdong,516000,china) 铅铋氧化腐蚀 氧化层热阻  氧化物厚度和导热率共同形成的附加导热阻力。 铅铋氧化腐蚀">
+      <header class="paper-head">
+        <span class="number">03</span>
+        <div>
+          <div class="chips"><span>铅铋氧化腐蚀</span><span>铅铋氧化腐蚀</span></div>
+          <h2>铅铋环境下换热管腐蚀-传热耦合特性数值研究</h2>
+          
+          <p class="meta">核动力工程 · 2025 · 王译锋 彭天骥 范旭凯 田旺盛 唐延泽 孟海燕
+Wang Yifeng;Peng Tianji;Fan Xukai;Tian Wangsheng;Tang Yanze;Meng Haiyan(Advanced Energy Science and Technology Guangdong Laboratory,Huizhou,Guangdong,516000,China;Institute of Modern Physics,Chinese Academy of Sciences,Lanzhou,730000,China;University of Chinese Academy of Sciences,Beijing,100049,China;Huizhou Ion Science Research Center,Huizhou,Guangdong,516000,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>Fluent UDF计算9500 h氧化层增长，基准工况平均壁面热阻增加7.8%，壁面与出口温度分别增0.26 K和0.2 K。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>Fluent UDF计算9500 h氧化层增长，基准工况平均壁面热阻增加7.8%，壁面与出口温度分别增0.26 K和0.2 K。</li></ul></section>
+        <section><h3>不足</h3><ul><li>层厚为模型结果，绝对值外推依赖氧浓度、溶解动力学和测量不确定度。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>从公开厚度试验标定动力学，留出低氧工况并比较等效薄膜与显式薄层。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>氧化层热阻</h4><p>氧化物厚度和导热率共同形成的附加导热阻力。</p><p class="context"><b>本文语境</b> 铅铋氧化腐蚀</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>为研究铅铋合金(LBE)换热管内的氧化腐蚀现象及氧化层生长对于换热的影响,本文基于氧化腐蚀模型、传质控制腐蚀模型、氧化层热阻模型,利用FLUENT软件结合用户自定义函数(UDF)对铅铋介质换热管在9500 h内的腐蚀与传热过程进行模拟计算。研究结果表明:基础工况运行9500 h后,磁铁矿层和尖晶石层的平均厚度分别达到23.84μm和25.02μm。由于氧化层生长引入额外热阻,壁面平均热阻增加7.8%,换热管壁面温度和出口温度分别升高0.26 K和0.2 K。入口温度越低,氧化层的厚度越小,但厚度随时间逐渐增加,说明相较于去除过程,氧化层生长过程占据主要地位。入口氧浓度越低,氧化层的厚度同样越小,当氧浓度降低到10-7%时,换热管入口磁铁矿层出现局部完全溶解,且溶解范围随时间逐渐扩大。尖晶石层由于较低的去除速率,接触铅铋后依然保持增长,对结构材料起到主要的保护作用。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7201457379" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7201457379" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article></div><div class="empty" id="empty">没有找到匹配的文献。</div><aside class="method"><strong>阅读说明</strong><br>本页依据公开题录和摘要判断研究内容，提炼核心观点、创新点、不足与未来方向；“参数提醒”标出适合进一步下载全文并提取结构参数的文献。研究判断属于摘要证据上的分析推导，引用或开展工程分析前，请回到 DOI 或来源页面核对原文。<p>本轮检索X-MOL 544条候选，成功读取55篇详情，Crossref核对55篇DOI和题名，正式选入47篇。维普15组检索，读取60个详情，选入52篇。按DOI、规范题名和来源URL跨历史归档去重。研究判断以可见完整摘要及所列证据为依据。</p></aside></main>
+  <script>
+    const buttons=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('.paper-card')],search=document.querySelector('#search'),empty=document.querySelector('#empty');let filter='all';
+    function update(){const q=search.value.trim().toLowerCase();let shown=0;cards.forEach(c=>{const ok=(filter==='all'||c.dataset.source===filter)&&(!q||c.dataset.search.includes(q));c.hidden=!ok;if(ok)shown++});empty.style.display=shown?'none':'block'}
+    buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;update()}));search.addEventListener('input',update);
+    document.querySelector('#share').addEventListener('click',async()=>{const data={title:document.title,text:'先进反应堆每日文献阅读',url:location.href};if(navigator.share){await navigator.share(data)}else{await navigator.clipboard.writeText(location.href);const b=document.querySelector('#share');b.textContent='链接已复制';setTimeout(()=>b.textContent='分享本页',1800)}});
+  </script>
+</body></html>

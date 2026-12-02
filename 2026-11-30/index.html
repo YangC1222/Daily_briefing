@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="2026-11-30 先进反应堆每日文献阅读：X-MOL 英文文献与维普中文文献双语摘要、核心观点、创新点、不足和未来方向。">
+  <meta name="theme-color" content="#071827">
+  <title>2026-11-30 先进反应堆文献阅读</title>
+  <style>
+    :root{--ink:#e8f4f5;--muted:#93aeb5;--bg:#04111c;--panel:#0a2030;--line:#173c4d;--cyan:#59d9df;--blue:#3b82f6;--gold:#f6c85f;--paper:#f4fbfa;--dark:#08202c}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 82% -5%,#123c50 0,transparent 36%),var(--bg);color:var(--ink);font:15px/1.75 Inter,"PingFang SC","Microsoft YaHei",sans-serif}
+    a{color:inherit} .shell{width:min(1180px,calc(100% - 32px));margin:auto}
+    .hero{padding:72px 0 48px;border-bottom:1px solid var(--line)} .eyebrow{color:var(--cyan);font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    h1{font-size:clamp(36px,6vw,70px);line-height:1.05;max-width:900px;margin:14px 0 20px;letter-spacing:-.04em} .lede{max-width:760px;color:#bcd0d4;font-size:18px}
+    .stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px} .stat strong{font-size:30px;display:block;color:white} .stat span{color:var(--muted)}
+    .toolbar{position:sticky;top:0;z-index:9;background:rgba(4,17,28,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .toolbar .shell{display:flex;gap:10px;align-items:center;padding:12px 0;flex-wrap:wrap} button,.search{border:1px solid var(--line);background:#0b2434;color:var(--ink);border-radius:999px;padding:10px 15px;font:inherit}
+    button{cursor:pointer;font-weight:700} button.active{background:var(--cyan);color:#032029;border-color:var(--cyan)} .share{margin-left:auto;background:transparent}
+    .search{min-width:240px;flex:1;outline:none} .search:focus{border-color:var(--cyan)}
+    main{padding:36px 0 80px} .paper-card{background:var(--paper);color:var(--dark);border-radius:18px;padding:26px;margin:0 0 20px;box-shadow:0 10px 35px rgba(0,0,0,.18)}
+    .paper-head{display:grid;grid-template-columns:58px 1fr;gap:16px} .number{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--dark);color:var(--cyan);font-weight:900}
+    h2{font-size:24px;line-height:1.35;margin:8px 0 4px} .title-en{color:#4b6269;font-family:Georgia,serif;font-size:16px;margin:0 0 5px} .meta{color:#5f747b;margin:5px 0;font-size:13px}
+    .chips{display:flex;gap:7px;flex-wrap:wrap} .chips span{background:#dceff0;color:#155362;border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700}
+    .analysis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0} .analysis-grid section{background:white;border:1px solid #d9e8e8;border-radius:12px;padding:15px 18px}
+    h3{margin:0 0 7px;font-size:15px;color:#0c6170} ul{margin:0;padding-left:20px} li+li{margin-top:5px} .muted{color:#657a80}
+    .parameter-alert{border-left:4px solid var(--gold);background:#fff5d9;padding:10px 13px;margin:12px 0;border-radius:0 8px 8px 0}
+    .glossary{margin:22px 0;padding:18px;border:1px solid #c9dfdd;border-radius:14px;background:#edf8f6} .glossary>h3{font-size:17px;margin-bottom:12px} .term-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px} .term{background:white;border:1px solid #d7e7e5;border-radius:10px;padding:13px 14px} .term h4{margin:0 0 7px;color:#0a6470;font-size:15px} .term h4 small{display:block;color:#668087;font-weight:500;font-size:12px;margin-top:2px} .term p{margin:5px 0;font-size:14px} .term .context{color:#536c73} .term .context b{color:#0a6470;margin-right:4px}
+    .research{margin:54px 0 0;padding-top:42px;border-top:1px solid var(--line)} .research>h2{font-size:clamp(30px,5vw,48px);color:white;margin:8px 0} .research-lede{max-width:900px;color:#bed1d5;font-size:17px} .opportunity{margin:18px 0;padding:24px;background:#0b2434;border:1px solid #1c4c5f;border-radius:18px} .opportunity-head{display:flex;gap:14px;align-items:center} .opportunity-head span{flex:none;background:var(--gold);color:#352a08;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:900} .opportunity-head h3{margin:0;color:white;font-size:22px} .opportunity-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px} .opportunity-grid section{background:#102d3e;border-radius:12px;padding:15px 18px} .opportunity h4{color:var(--cyan);margin:0 0 7px} .opportunity p,.opportunity li{color:#c3d6da} .opportunity details{border-top-color:#1d4a5c} .evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px} .research-note{color:#91abb1;font-size:13px;margin-top:18px} .web-research{border-top-color:var(--cyan)} .web-opportunity{border-color:#287489} .priority-change{margin:12px 0 0;color:#9fd4d9!important} .priority-change b{color:var(--gold);margin-right:6px} .source-list{padding-left:21px} .source-list li{margin-bottom:12px} .source-list a{color:var(--cyan);font-weight:800;text-decoration:none} .source-list p{margin:3px 0 0}
+    details{border-top:1px solid #cfdfdf;margin-top:18px;padding-top:14px} summary{cursor:pointer;color:#116978;font-weight:800} .abstracts{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding-top:15px} .abstracts p{margin:0;text-align:justify}
+    footer{display:flex;gap:14px;align-items:center;border-top:1px solid #cfdfdf;margin-top:18px;padding-top:13px;color:#64777c;font-size:13px} footer a{font-weight:800;color:#0b697a;text-decoration:none} footer span{margin-left:auto}
+    .method{margin-top:42px;border:1px solid var(--line);border-radius:14px;padding:22px;color:#b8cdd1} .empty{display:none;text-align:center;padding:70px 0;color:var(--muted)}
+    @media(max-width:720px){.hero{padding-top:46px}.shell{width:min(100% - 22px,1180px)}.share{margin-left:0}.search{order:3;flex-basis:100%}.paper-card{padding:18px}.paper-head{grid-template-columns:1fr}.number{width:38px;height:38px}.analysis-grid,.abstracts,.opportunity-grid,.evidence-grid{grid-template-columns:1fr}footer{flex-wrap:wrap}footer span{margin-left:0;width:100%}}
+    @media print{.toolbar{display:none}body{background:white;color:#111}.hero{color:#111}.paper-card{box-shadow:none;border:1px solid #bbb;break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <header class="hero"><div class="shell"><div class="eyebrow">Daily Reactor Literature Brief</div><h1>先进反应堆<br>每日文献阅读</h1><p class="lede">聚焦地面动力堆、热管堆、气冷堆、燃料碎片/碎片床与核—热—力多物理场耦合，面向反应堆热工安全及 ANSYS 热工结构仿真的中英文摘要研读。</p><div class="stats"><div class="stat"><strong>2026-11-30</strong><span>本期日期</span></div><div class="stat"><strong>3</strong><span>X-MOL 英文文献</span></div><div class="stat"><strong>3</strong><span>维普中文文献</span></div></div></div></header>
+  <nav class="toolbar"><div class="shell"><button class="active" data-filter="all">全部 6</button><button data-filter="xmol">X-MOL 3</button><button data-filter="cqvip">维普 3</button><input class="search" id="search" placeholder="搜索题目、方向、期刊或作者" aria-label="搜索文献"><button class="share" id="share">分享本页</button></div></nav>
+  <main class="shell"><aside class="method">2026-11-30日期归档。本批于2026-12-02实际采集并审读。X-MOL英文近30天未读回溯3篇。维普中文3篇，其中2026年刊1篇，较早方法基线2篇。距最低目标尚差英文7篇、中文4篇。较早中文基线单独标明刊年和用途，不计当期新增目标。</aside><div id="papers">
+    <article class="paper-card" data-source="xmol" data-search="3.2米风冷两相热虹吸管的mars-ks验证 experimental assessment of the applicability of a 1d system code (mars-ks) to a 3.2-m-long air-cooled two-phase closed thermosyphon for long-term passive decay-heat removal 余热排出与模型简化 progress in nuclear energy · 2026-11-21 · yonadan choi, min suk lee, hyoung suk yu, dong-hun shin, yong hoon jeong 余热排出与模型简化 tpct  靠相变与重力回流传热的封闭两相热虹吸管。 余热排出与模型简化">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>余热排出与模型简化</span><span>余热排出与模型简化</span></div>
+          <h2>3.2米风冷两相热虹吸管的MARS-KS验证</h2>
+          <p class="title-en">Experimental assessment of the applicability of a 1D system code (MARS-KS) to a 3.2-m-long air-cooled two-phase closed thermosyphon for long-term passive decay-heat removal</p>
+          <p class="meta">Progress in Nuclear Energy · 2026-11-21 · Yonadan Choi, Min Suk Lee, Hyoung Suk Yu, Dong-Hun Shin, Yong Hoon Jeong</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>单管准稳态试验中除2%极低充液率外，平均温度RMSE为1.32℃；程序捕捉液静压温差与充液率效应。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>单管准稳态试验中除2%极低充液率外，平均温度RMSE为1.32℃。</li></ul></section>
+        <section><h3>不足</h3><ul><li>未重现液膜耗尽、干涸和再润湿振荡；自然通风、多管及瞬态仍待验证。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>进一步考察两相闭式热虹吸管特有的瞬态工况。</li></ul><b>分析推导</b><ul><li>先用Fluent验证冷凝段换热，分开拟合蒸发侧和冷凝侧并留出充液率。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 获取完整研究参数与对照工况后再判断是否复现。先用Fluent验证冷凝段换热，分开拟合蒸发侧和冷凝侧并留出充液率。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>TPCT</h4><p>靠相变与重力回流传热的封闭两相热虹吸管。</p><p class="context"><b>本文语境</b> 余热排出与模型简化</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>本文对垂直单管两相闭式热虹吸管（TPCT）进行了实验研究，以评估调节系统代码MARS-KS在空冷式TPCT元件长期被动散热方面的适用性。蒸发器处于近乎均匀的水侧温度边界条件下，模拟浸没在大量水中的情况；冷凝器则通过控制气流进行冷却。通过改变填充率、进水温度、进风温度和空气流量，进行了准稳态实验。预测的传热速率基本符合独立评估的蒸发器侧和冷凝器侧实验值。MARS-KS还重现了轴向温度分布的关键特征，包括下部蒸发器的静水温度变化以及上部蒸发器温升位置随填充率的变化。除极低的填充率2%外，平均温度均方根误差（RMSE）为1.32 °C，各参数值范围为0.74至2.16 °C。然而，该代码未能重现与间歇性膜损耗、干涸和再润湿相关的瞬态振荡。其余差异与以下几点有关：在极低填充率下持续存在的控制容积沸腾；在高填充率下池沸腾和薄膜蒸发之间缺乏明确区分；以及在高空气流速下冷凝系数对TPCT流量的敏感性不足。结果表明，有两种互补的蒸发器模型改进途径：一种是基于机理解析的池-膜-干态处理方法，另一种是针对特定运行范围校准的TPCT专用有效关联式。在冷凝器侧，拉ef为了将内部冷凝阻力与传热速率的变化和空气侧冷却联系起来，需要建立依赖于TPCT的关联式。因此，本研究对现有的一维核系统代码框架进行了初步的组件级评估。在瞬态、自然通风和多管条件下，所提出的TPCT特定模型的实施和验证仍是未来工作的重点。</p></div>
+          <div><h3>English abstract</h3><p lang="en">A vertical single-tube two-phase closed thermosyphon (TPCT) was experimentally investigated to assess the applicability of the regulatory system code MARS-KS to an air-cooled TPCT element for long-term passive decay-heat removal. The evaporator was subjected to a nearly uniform water-side temperature boundary representative of immersion in a large water inventory, while the condenser was cooled by controlled air flow. Quasi-steady experiments were conducted by varying the filling ratio, water inlet temperature, air inlet temperature, and air flow rate. The predicted heat transfer rates were generally bounded by the independently evaluated evaporator- and condenser-side experimental values. MARS-KS also reproduced key features of the axial temperature distribution, including the hydrostatic temperature variation in the lower evaporator and the filling-ratio-dependent location of the upper-evaporator temperature rise. Except at the extremely low filling ratio of 2%, the mean temperature RMSE was 1.32 °C, with individual values ranging from 0.74 to 2.16 °C. However, the code did not reproduce the transient oscillations associated with intermittent film depletion, dry-out, and rewetting. The remaining discrepancies were associated with sustained control-volume boiling at very low filling ratios, the absence of an explicit distinction between pool boiling and thin-film evaporation at high filling ratios, and insufficient sensitivity of the condensation coefficient to TPCT throughput at high air flow rates. The results indicate two complementary evaporator-model improvement routes: a mechanism-resolved pool–film–dry-state treatment or a TPCT-specific effective correlation calibrated for a defined operating range. On the condenser side, an Ref-dependent TPCT correlation is required to couple the internal condensation resistance with changes in transferred heat rate and air-side cooling. The present study therefore provides a first-step component-level assessment of an existing one-dimensional nuclear system-code framework. Implementation and validation of the proposed TPCT-specific models under transient, natural-draft, and multi-tube conditions remain subjects of future work.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2126906368771502080" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.pnucene.2026.106700" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2126906368771502080" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="气冷堆新燃料球储罐跌落时的力链与结构边界 effect of boundary structure on dynamic response of pebble bed in htgr fresh fuel storage canister under vertical drop 颗粒接触与结构 annals of nuclear energy · 2026-11-24 · mengyao wang, yue li, bin wu, wei zhang, lihua gao, haitao wang, bing liu, jinhua wang 颗粒接触与结构 力链  颗粒床中承担主要接触力的路径。 颗粒接触与结构">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>颗粒接触与结构</span><span>颗粒接触与结构</span></div>
+          <h2>气冷堆新燃料球储罐跌落时的力链与结构边界</h2>
+          <p class="title-en">Effect of boundary structure on dynamic response of pebble bed in HTGR fresh fuel storage canister under vertical drop</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-11-24 · Mengyao Wang, Yue Li, Bin Wu, Wei Zhang, Lihua Gao, Haitao Wang, Bing Liu, Jinhua Wang</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>15 m竖直跌落的FEM–DEM模型显示，底部与侧壁刚度会改变燃料球力链和可能破损区域。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>15 m竖直跌落的FEM–DEM模型显示，底部与侧壁刚度会改变燃料球力链和可能破损区域。</li></ul></section>
+        <section><h3>不足</h3><ul><li>Hertz弹性球与力阈值是简化；规则堆积及新燃料储存不属于事故碎片床。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>先用球压缩及小规模跌落实验标定接触与破损阈值，再比较实体/等效壁。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 获取完整研究参数与对照工况后再判断是否复现。先用球压缩及小规模跌落实验标定接触与破损阈值，再比较实体/等效壁。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>力链</h4><p>颗粒床中承担主要接触力的路径。</p><p class="context"><b>本文语境</b> 颗粒接触与结构</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>由于高温气冷堆（HTGR）燃料元件具有独特的特性，其燃料容器需要特殊设计。容器结构对燃料在跌落条件下的动态行为的影响是容器设计的关键问题之一。本研究探讨了HTGR新鲜燃料储存容器底部结构和侧壁结构对规则排列的球床在15米垂直跌落条件下动态响应的影响。基于赫兹接触理论，采用耦合有限元法（FEM）和离散元法（DEM）对弹塑性薄壁结构和弹性球体进行建模。分析了底部结构、侧壁肋条布置和侧壁厚度影响球床力链分布的机制。结果表明，通过调整侧壁和底部结构的刚度，可以改变控制球床力链的主导机制，从而影响球床的受力分布和可能的破碎分布。通过比较球体上的最大受力与破碎阈值来确定卵石床的破碎情况。这项研究不仅加深了对规则排列卵石床中力链形成和传递机制的理解，而且为罐体设计优化提供了方向。</p></div>
+          <div><h3>English abstract</h3><p lang="en">Due to the unique characteristics of High-Temperature Gas-cooled Reactor (HTGR) fuel elements, the fuel containers of HTGR require special design. The influence of the canister structure on the dynamic behavior of fuel under drop conditions is one of the key issues in canister design. This study investigates the effects of the bottom structure and the sidewall structure on the dynamic response of regularly arranged pebble bed in the HTGR fresh fuel storage canister under 15 m vertical drop condition. Based on Hertz contact theory, the coupled finite element method (FEM) and discrete element method (DEM) are adopted to model the elastic‑plastic thin‑walled structure and elastic spheres. The mechanisms by which the bottom structure, sidewall rib arrangement, and sidewall thickness affect the pebble bed force chain distribution are analyzed. Results indicate that the dominant mechanism governing the pebble bed force chain can be changed by adjusting the stiffness of the sidewall and the bottom structure, thereby affecting the force and possible breakage distribution of the pebble bed. The breakage of pebble bed is determined by comparing the maximum force on the spheres with the breakage threshold. This study not only deepens the understanding of the formation and transmission mechanisms of force chains in regularly arranged pebble bed but also provides directions for the canister design optimization.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2126854638109208576" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.113047" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2126854638109208576" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="钠水直流蒸汽发生器两相换热关联式标定 genetic-algorithm calibration of a two-phase heat-transfer coefficient for a sodium-water once-through steam generator 钠冷堆换热 annals of nuclear energy · 2026-11-25 · yan zhang, bo wang, yang yang, zhengrong guo, jun li, shirui ren 钠冷堆换热 非侵入标定  通过既有接口调参而保持控制方程与求解器。 钠冷堆换热">
+      <header class="paper-head">
+        <span class="number">03</span>
+        <div>
+          <div class="chips"><span>钠冷堆换热</span><span>钠冷堆换热</span></div>
+          <h2>钠水直流蒸汽发生器两相换热关联式标定</h2>
+          <p class="title-en">Genetic-algorithm calibration of a two-phase heat-transfer coefficient for a sodium-water once-through steam generator</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-11-25 · Yan Zhang, Bo Wang, Yang Yang, Zhengrong Guo, Jun Li, Shirui Ren</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">来源日期为X-MOL Pub Date。实际采集和摘要审读为2026-12-02。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>TCOSS以遗传算法标定五参数乘法因子，推荐方案验证RMSE从18.78降至13.53 K；12组训练、15组验证。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>TCOSS以遗传算法标定五参数乘法因子，推荐方案验证RMSE从18.78降至13.53 K。</li></ul></section>
+        <section><h3>不足</h3><ul><li>随机划分未保证跨设备和跨工况，宽松约束的效果依赖划分。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>按运行区间留出，比较热平衡、测点温度和反演系数可识别性。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 获取完整研究参数与对照工况后再判断是否复现。按运行区间留出，比较热平衡、测点温度和反演系数可识别性。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>非侵入标定</h4><p>通过既有接口调参而保持控制方程与求解器。</p><p class="context"><b>本文语境</b> 钠冷堆换热</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>当应用于给定的钠水直流蒸汽发生器（OTSG）及其运行范围时，热工水力代码中的传热关联式可能会出现系统性偏差。本文针对水侧两相传热系数开发了一种非侵入式校准方法，该方法无需改变瞬态代码TCOSS的控制方程和求解程序。修正因子是局部焓、压力、壁温和二次侧质量流量的中心乘积函数。利用实数编码遗传算法，根据六个实测温度数据识别出五个参数，并采用加权均方根误差来强调蒸发器出口温度，同时对过大的修正值施加一定的惩罚。27个算例被随机分为12个训练算例和15个验证算例。对于推荐的中等正则化方案，训练集均方根误差 (RMSE)、加权均方根误差 (WRMSE) 和平均绝对误差 (MAE) 从 27.77 K、39.30 K 和 16.87 K 分别降至 16.78 K、21.45 K 和 11.49 K；在验证集中，它们分别从 18.78 K、23.95 K 和 12.98 K 分别降至 13.53 K、14.87 K 和 8.94 K，加权位置的平均绝对误差降低了 54.0%。松弛边界方案的训练集均方根误差为 12.01 K，其因子在 1.88 至 4.34 之间；其留出精度取决于分区。平均因子为 1.75 意味着两相系数的预测值偏低约 43%，这会导致预测的蒸发器出口温度偏移数十开尔文，并影响蒸汽温度和热负荷。该修正通过现有的因子文件接口进行应用，因此无需修改已验证的可执行文件即可激活或撤回。</p></div>
+          <div><h3>English abstract</h3><p lang="en">Heat-transfer correlations in thermal–hydraulic codes may deviate systematically when applied to a given sodium-water once-through steam generator (OTSG) and operating range. A non-intrusive calibration method is developed for the water-side two-phase heat-transfer coefficient that leaves the governing equations and solution procedure of the transient code TCOSS unchanged. The correction factor is a centered multiplicative function of local enthalpy, pressure, wall temperature and secondary-side mass flow rate. Five parameters are identified by a real-coded genetic algorithm against six measured temperatures, with a weighted root-mean-square error emphasizing the evaporator-outlet temperature and a soft penalty on excessive correction. The 27 cases are divided at random into 12 training and 15 validation cases. For the recommended moderately regularized scheme, the training RMSE, weighted RMSE and mean absolute error fall from 27.77, 39.30 and 16.87 K to 16.78, 21.45 and 11.49 K; on the validation cases they fall from 18.78, 23.95 and 12.98 K to 13.53, 14.87 and 8.94 K, and the mean absolute error at the weighted location is reduced by 54.0%. A relaxed-bound scheme reaches a training RMSE of 12.01 K with factors of 1.88–4.34; its held-out accuracy depends on the partition. The mean factor of 1.75 implies an underprediction of about 43% in the two-phase coefficient, which shifts the predicted evaporator-outlet temperature by tens of kelvin and propagates to steam temperature and heat duty. The correction is applied through the existing factor-file interface, so it can be activated or withdrawn without modifying the verified executable.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2126854648481722368" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.113076" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2126854648481722368" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="基于动网格的控制棒驱动线浮棒行为数值模拟  液态金属驱动线 科学技术创新 · 2021 · 颜达鹏 段春辉 李国栋 方才顺 王晓童 彭宇 徐世超 岳宁 液态金属驱动线 浮棒  依靠密度差产生的浮力实现控制棒移动。 液态金属驱动线">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>液态金属驱动线</span><span>液态金属驱动线</span></div>
+          <h2>基于动网格的控制棒驱动线浮棒行为数值模拟</h2>
+          
+          <p class="meta">科学技术创新 · 2021 · 颜达鹏 段春辉 李国栋 方才顺 王晓童 彭宇 徐世超 岳宁</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>瞬态动网格模拟密度差驱动的控制棒浮升，得到位移、速度和流场演变。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>瞬态动网格模拟密度差驱动的控制棒浮升，得到位移、速度和流场演变。</li></ul></section>
+        <section><h3>不足</h3><ul><li>未经摘要中的实验确认；间隙与阻力相互影响。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>用透明替代液做相似性验证，区分浮力、附加质量与导向阻力。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>浮棒</h4><p>依靠密度差产生的浮力实现控制棒移动。</p><p class="context"><b>本文语境</b> 液态金属驱动线</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>控制棒驱动线的合理设计是保证事故工况下控制棒实现安全停堆功能的必要条件。液态金属冷却反应堆由于其特殊的冷却剂性质,采用落棒方式实现停堆功能存在一定的困难。本文基于密度差原理,利用计算流体动力学瞬态动网格方法研究了在浮力作用下的液态重金属冷却反应堆控制棒浮棒过程,得到了浮棒过程中控制棒位移特性曲线及速度特性曲线,并探究了浮棒过程流场演化特性。通过本文的仿真计算分析,为后续液态金属冷却反应堆驱动线结构设计,特别是控制棒与导向管之间的间隙值的设计提供一定的参考。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7103968800" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7103968800" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="熔盐堆下舱室非能动冷却系统的优化设计  熔盐堆非能动冷却 核技术 · 2024 · 梅牡丹 周翀 傅瑶 邹杨 王纳秀
+mei mudan;zhou chong;fu yao;zou yang;wang naxiu(shanghai institute of applied physics,chinese academy of sciences,shanghai 201800,china;university of chinese academy of sciences,beijing 100049,china) 熔盐堆非能动冷却 双通道非能动空冷  靠自然对流承担结构热屏蔽与余热排出。 熔盐堆非能动冷却">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>熔盐堆非能动冷却</span><span>熔盐堆非能动冷却</span></div>
+          <h2>熔盐堆下舱室非能动冷却系统的优化设计</h2>
+          
+          <p class="meta">核技术 · 2024 · 梅牡丹 周翀 傅瑶 邹杨 王纳秀
+MEI Mudan;ZHOU Chong;FU Yao;ZOU Yang;WANG Naxiu(Shanghai Institute of Applied Physics,Chinese Academy of Sciences,Shanghai 201800,China;University of Chinese Academy of Sciences,Beijing 100049,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。 较早方法基线，仅供模型与试验方法追溯。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>Fluent 20.1计算四分之一舱室，隔热棉和进风口位置显著改变墙温及热屏蔽表现。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>Fluent 20.1计算四分之一舱室，隔热棉和进风口位置显著改变墙温及热屏蔽表现。</li></ul></section>
+        <section><h3>不足</h3><ul><li>对称边界可能忽略偏流，摘要未给自然通风实测。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>Fluent比较四分之一与全舱非对称边界，并核查壁面热流。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>双通道非能动空冷</h4><p>靠自然对流承担结构热屏蔽与余热排出。</p><p class="context"><b>本文语境</b> 熔盐堆非能动冷却</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>熔盐堆下舱室非能动冷却系统是确保反应堆安全运行的重要保障,其结构设计是热工水力设计中的重要一环,其功能是保证熔盐堆下堆舱所有设备在反应堆正常运行时不超温,同时在事故工况下,能够最大程度地导出堆芯衰变热。基于一种热功率为153 MWt的百兆瓦级熔盐堆的概念设计,建立了熔盐堆下堆舱的1/4结构模型,使用ANSYS FLUENT 20.1软件进行下堆舱三维流场与温度场的数值模拟,通过优化下舱室非能动冷却系统的结构布局、空气环腔的结构尺寸、隔热板上保温棉厚度以及进风管的入口位置,使得下舱室内双通道非能动空冷系统的热屏蔽效果最好,且在事故工况下导出堆芯衰变热最多。结果表明:改变空冷系统中空气环腔的结构尺寸对下堆舱热屏蔽结果的影响很小;在空冷系统的中间隔板上增加保温棉可以显著降低侧面混凝土墙的温度;冷却系统的进风管入口位置距离空冷环腔顶端越近热屏蔽效果越好。据此最终设计出了一种新型的下舱室内双通道非能动空冷系统,达到了153 MWt熔盐堆下堆舱的屏蔽冷却的设计要求。为未来大功率熔盐堆下舱室内非能动余热排出系统的工程优化设计提供了重要参考。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7112789208" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7112789208" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="大型池式钠冷快堆紧急停堆瞬态主系统集成仿真  钠冷快堆系统验证 吉林大学学报（理学版） · 2026 · 马远航 张东辉 叶尚尚 刘一哲 王晓坤 张瑞鹏
+ma yuanhang;zhang donghui;ye shangshang;liu yizhe;wang xiaokun;zhang ruipeng(china institute of atomic energy,beijing 102413,china;cnnp xiapu nuclear power co.,ltd.,ningde 355199,fujian province,china;beijing neoswise technology co.,ltd.,beijing 100085,china) 钠冷快堆系统验证 主系统集成仿真  在同一计算框架中联立主要热工回路与仪控响应。 钠冷快堆系统验证">
+      <header class="paper-head">
+        <span class="number">03</span>
+        <div>
+          <div class="chips"><span>钠冷快堆系统验证</span><span>钠冷快堆系统验证</span></div>
+          <h2>大型池式钠冷快堆紧急停堆瞬态主系统集成仿真</h2>
+          
+          <p class="meta">吉林大学学报（理学版） · 2026 · 马远航 张东辉 叶尚尚 刘一哲 王晓坤 张瑞鹏
+MA Yuanhang;ZHANG Donghui;YE Shangshang;LIU Yizhe;WANG Xiaokun;ZHANG Ruipeng(China Institute of Atomic Energy,Beijing 102413,China;CNNP Xiapu Nuclear Power Co.,Ltd.,Ningde 355199,Fujian Province,China;Beijing Neoswise Technology Co.,Ltd.,Beijing 100085,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">实际采集和摘要审读为2026-12-02。维普刊年不足以确定首次在线日期。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>vPower多回路及仪控模型与实堆试验对照，满功率稳态偏差小于1%，紧急停堆主要变量趋势一致。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>vPower多回路及仪控模型与实堆试验对照，满功率稳态偏差小于1%，紧急停堆主要变量趋势一致。</li></ul></section>
+        <section><h3>不足</h3><ul><li>1%为本摘要所述稳态偏差，瞬态峰值与时间误差没有给出。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>可见摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>将稳态与瞬态指标分开，比较各回路热惯性对峰值和延迟的影响。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 获取完整研究参数与对照工况后再判断是否复现。将稳态与瞬态指标分开，比较各回路热惯性对峰值和延迟的影响。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>主系统集成仿真</h4><p>在同一计算框架中联立主要热工回路与仪控响应。</p><p class="context"><b>本文语境</b> 钠冷快堆系统验证</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>基于国内仿真支撑平台vPower,建立大型钠冷快堆堆芯系统、一回路、二回路、三回路及主要仪控系统仿真模型,对大型池式钠冷快堆紧急停堆工况下主系统动态响应特性进行仿真分析,并将仿真计算结果与实堆试验数据进行对比验证.结果表明,在满功率稳态工况下,仿真计算结果与实堆运行数据偏差小于1%,紧急停堆瞬态下仿真计算结果与实堆数据符合较好,主要变量变化趋势基本一致,可准确反映反应堆主系统的动态特性.</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7203589197" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7203589197" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article></div><div class="empty" id="empty">没有找到匹配的文献。</div><aside class="method"><strong>阅读说明</strong><br>本页依据公开题录和摘要判断研究内容，提炼核心观点、创新点、不足与未来方向；“参数提醒”标出适合进一步下载全文并提取结构参数的文献。研究判断属于摘要证据上的分析推导，引用或开展工程分析前，请回到 DOI 或来源页面核对原文。<p>本轮检索X-MOL 544条候选，成功读取55篇详情，Crossref核对55篇DOI和题名，正式选入47篇。维普15组检索，读取60个详情，选入52篇。按DOI、规范题名和来源URL跨历史归档去重。研究判断以可见完整摘要及所列证据为依据。</p></aside></main>
+  <script>
+    const buttons=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('.paper-card')],search=document.querySelector('#search'),empty=document.querySelector('#empty');let filter='all';
+    function update(){const q=search.value.trim().toLowerCase();let shown=0;cards.forEach(c=>{const ok=(filter==='all'||c.dataset.source===filter)&&(!q||c.dataset.search.includes(q));c.hidden=!ok;if(ok)shown++});empty.style.display=shown?'none':'block'}
+    buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;update()}));search.addEventListener('input',update);
+    document.querySelector('#share').addEventListener('click',async()=>{const data={title:document.title,text:'先进反应堆每日文献阅读',url:location.href};if(navigator.share){await navigator.share(data)}else{await navigator.clipboard.writeText(location.href);const b=document.querySelector('#share');b.textContent='链接已复制';setTimeout(()=>b.textContent='分享本页',1800)}});
+  </script>
+</body></html>
