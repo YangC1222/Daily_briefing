@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="2026-12-07 先进反应堆每日文献阅读：X-MOL 英文文献与维普中文文献双语摘要、核心观点、创新点、不足和未来方向。">
+  <meta name="theme-color" content="#071827">
+  <title>2026-12-07 先进反应堆文献阅读</title>
+  <style>
+    :root{--ink:#e8f4f5;--muted:#93aeb5;--bg:#04111c;--panel:#0a2030;--line:#173c4d;--cyan:#59d9df;--blue:#3b82f6;--gold:#f6c85f;--paper:#f4fbfa;--dark:#08202c}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 82% -5%,#123c50 0,transparent 36%),var(--bg);color:var(--ink);font:15px/1.75 Inter,"PingFang SC","Microsoft YaHei",sans-serif}
+    a{color:inherit} .shell{width:min(1180px,calc(100% - 32px));margin:auto}
+    .hero{padding:72px 0 48px;border-bottom:1px solid var(--line)} .eyebrow{color:var(--cyan);font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    h1{font-size:clamp(36px,6vw,70px);line-height:1.05;max-width:900px;margin:14px 0 20px;letter-spacing:-.04em} .lede{max-width:760px;color:#bcd0d4;font-size:18px}
+    .stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px} .stat strong{font-size:30px;display:block;color:white} .stat span{color:var(--muted)}
+    .toolbar{position:sticky;top:0;z-index:9;background:rgba(4,17,28,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .toolbar .shell{display:flex;gap:10px;align-items:center;padding:12px 0;flex-wrap:wrap} button,.search{border:1px solid var(--line);background:#0b2434;color:var(--ink);border-radius:999px;padding:10px 15px;font:inherit}
+    button{cursor:pointer;font-weight:700} button.active{background:var(--cyan);color:#032029;border-color:var(--cyan)} .share{margin-left:auto;background:transparent}
+    .search{min-width:240px;flex:1;outline:none} .search:focus{border-color:var(--cyan)}
+    main{padding:36px 0 80px} .paper-card{background:var(--paper);color:var(--dark);border-radius:18px;padding:26px;margin:0 0 20px;box-shadow:0 10px 35px rgba(0,0,0,.18)}
+    .paper-head{display:grid;grid-template-columns:58px 1fr;gap:16px} .number{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--dark);color:var(--cyan);font-weight:900}
+    h2{font-size:24px;line-height:1.35;margin:8px 0 4px} .title-en{color:#4b6269;font-family:Georgia,serif;font-size:16px;margin:0 0 5px} .meta{color:#5f747b;margin:5px 0;font-size:13px}
+    .chips{display:flex;gap:7px;flex-wrap:wrap} .chips span{background:#dceff0;color:#155362;border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700}
+    .analysis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0} .analysis-grid section{background:white;border:1px solid #d9e8e8;border-radius:12px;padding:15px 18px}
+    h3{margin:0 0 7px;font-size:15px;color:#0c6170} ul{margin:0;padding-left:20px} li+li{margin-top:5px} .muted{color:#657a80}
+    .parameter-alert{border-left:4px solid var(--gold);background:#fff5d9;padding:10px 13px;margin:12px 0;border-radius:0 8px 8px 0}
+    .glossary{margin:22px 0;padding:18px;border:1px solid #c9dfdd;border-radius:14px;background:#edf8f6} .glossary>h3{font-size:17px;margin-bottom:12px} .term-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px} .term{background:white;border:1px solid #d7e7e5;border-radius:10px;padding:13px 14px} .term h4{margin:0 0 7px;color:#0a6470;font-size:15px} .term h4 small{display:block;color:#668087;font-weight:500;font-size:12px;margin-top:2px} .term p{margin:5px 0;font-size:14px} .term .context{color:#536c73} .term .context b{color:#0a6470;margin-right:4px}
+    .research{margin:54px 0 0;padding-top:42px;border-top:1px solid var(--line)} .research>h2{font-size:clamp(30px,5vw,48px);color:white;margin:8px 0} .research-lede{max-width:900px;color:#bed1d5;font-size:17px} .opportunity{margin:18px 0;padding:24px;background:#0b2434;border:1px solid #1c4c5f;border-radius:18px} .opportunity-head{display:flex;gap:14px;align-items:center} .opportunity-head span{flex:none;background:var(--gold);color:#352a08;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:900} .opportunity-head h3{margin:0;color:white;font-size:22px} .opportunity-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px} .opportunity-grid section{background:#102d3e;border-radius:12px;padding:15px 18px} .opportunity h4{color:var(--cyan);margin:0 0 7px} .opportunity p,.opportunity li{color:#c3d6da} .opportunity details{border-top-color:#1d4a5c} .evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px} .research-note{color:#91abb1;font-size:13px;margin-top:18px} .web-research{border-top-color:var(--cyan)} .web-opportunity{border-color:#287489} .priority-change{margin:12px 0 0;color:#9fd4d9!important} .priority-change b{color:var(--gold);margin-right:6px} .source-list{padding-left:21px} .source-list li{margin-bottom:12px} .source-list a{color:var(--cyan);font-weight:800;text-decoration:none} .source-list p{margin:3px 0 0}
+    details{border-top:1px solid #cfdfdf;margin-top:18px;padding-top:14px} summary{cursor:pointer;color:#116978;font-weight:800} .abstracts{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding-top:15px} .abstracts p{margin:0;text-align:justify}
+    footer{display:flex;gap:14px;align-items:center;border-top:1px solid #cfdfdf;margin-top:18px;padding-top:13px;color:#64777c;font-size:13px} footer a{font-weight:800;color:#0b697a;text-decoration:none} footer span{margin-left:auto}
+    .method{margin-top:42px;border:1px solid var(--line);border-radius:14px;padding:22px;color:#b8cdd1} .empty{display:none;text-align:center;padding:70px 0;color:var(--muted)}
+    @media(max-width:720px){.hero{padding-top:46px}.shell{width:min(100% - 22px,1180px)}.share{margin-left:0}.search{order:3;flex-basis:100%}.paper-card{padding:18px}.paper-head{grid-template-columns:1fr}.number{width:38px;height:38px}.analysis-grid,.abstracts,.opportunity-grid,.evidence-grid{grid-template-columns:1fr}footer{flex-wrap:wrap}footer span{margin-left:0;width:100%}}
+    @media print{.toolbar{display:none}body{background:white;color:#111}.hero{color:#111}.paper-card{box-shadow:none;border:1px solid #bbb;break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <header class="hero"><div class="shell"><div class="eyebrow">Daily Reactor Literature Brief</div><h1>先进反应堆<br>每日文献阅读</h1><p class="lede">聚焦地面动力堆、热管堆、气冷堆、燃料碎片/碎片床与核—热—力多物理场耦合，面向反应堆热工安全及 ANSYS 热工结构仿真的中英文摘要研读。</p><div class="stats"><div class="stat"><strong>2026-12-07</strong><span>本期日期</span></div><div class="stat"><strong>3</strong><span>X-MOL 英文文献</span></div><div class="stat"><strong>2</strong><span>维普中文文献</span></div></div></div></header>
+  <nav class="toolbar"><div class="shell"><button class="active" data-filter="all">全部 5</button><button data-filter="xmol">X-MOL 3</button><button data-filter="cqvip">维普 2</button><input class="search" id="search" placeholder="搜索题目、方向、期刊或作者" aria-label="搜索文献"><button class="share" id="share">分享本页</button></div></nav>
+  <main class="shell"><aside class="method">2026-12-07 回溯补报，实际审读日期为2026年12月12日。英文3篇、中文2篇。距当期目标下限还差英文7篇、中文3篇。英文按近30天来源日期筛选，中文按维普刊年核对。</aside><div id="papers">
+    <article class="paper-card" data-source="xmol" data-search="arsac三维水力模型的下降管验证 a preliminary exploration of the rationality of the three-dimensional hydraulics model of the arsac code 热工模型简化 annals of nuclear energy · 2026-12-01 · dan wu, mengjiao feng, yu liu 近30天未读回溯 空泡率 void fraction 气相占据的体积比例，文中比较其空间变化。 用同一环形下降管试验检验维度简化的代价。">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>热工模型简化</span><span>近30天未读回溯</span></div>
+          <h2>ARSAC三维水力模型的下降管验证</h2>
+          <p class="title-en">A preliminary exploration of the rationality of the three-dimensional hydraulics model of the ARSAC code</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-12-01 · Dan Wu, Mengjiao Feng, Yu Liu</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>DOBO实验对照显示三维模型更好捕捉横向流动和空泡率分布。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>用同一环形下降管试验检验维度简化的代价。</li></ul></section>
+        <section><h3>不足</h3><ul><li>摘要缺少网格收敛和最坏测点偏差。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>进一步开展三维水力模块的工程验证。</li></ul><b>分析推导</b><ul><li>以周向空泡率分布确定哪些区域必须保留三维。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>空泡率<small>void fraction</small></h4><p>气相占据的体积比例，文中比较其空间变化。</p><p class="context"><b>本文语境</b> 用同一环形下降管试验检验维度简化的代价。</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>反应堆安全分析中常用的系统分析程序，例如 CATHARE、RELAP5 和 TRACE，通常采用一维水力模型方法来模拟管道、堆芯和压力容器。对于大多数瞬态和事故场景，一维方法是提高计算效率和数值稳定性的理想选择。然而，在某些复杂情况下，尤其是在非对称和非均匀效应显著的区域，一维水力模型可能无法准确捕捉关键参数（如空泡率、流体温度等）的空间分布特征，从而导致模拟结果出现显著偏差。本文重点研究冷却剂丧失事故（LOCA）期间下降管环空内的两相流和传热过程。利用系统分析程序 ARSAC 的三维水力模型功能，模拟了 DOBO 实验，以验证该程序的三维水力模块是否能够合理地模拟空泡率和流体温度等关键参数的空间分布。与实验数据和一维水力模型结果的比较表明，三维水力模型能够更准确地计算下降管内流动沸腾过程中的关键参数。它有效地捕捉了环形空间内流体的横向流动和空隙率的空间分布，其结果显著优于一维模型。我们将开展更多验证工作，以评估ARSAC的三维水力模块，旨在将三维水力模型的应用扩展到实际工程场景中。</p></div>
+          <div><h3>English abstract</h3><p lang="en">System analysis codes commonly used in reactor safety analysis, such as CATHARE and RELAP5,and TRACE, generally employ one-dimensional hydraulic modeling methods to simulate pipes, cores, and pressure vessels. For most transient and accident scenarios, the one-dimensional approach is an excellent choice for improving computational efficiency and numerical stability. However, in certain complex situations, particularly in regions where asymmetric and non-uniform effects are pronounced, one-dimensional hydraulic modeling may fail to accurately capture the spatial distribution characteristics of key parameters, like void fraction, fluid temperature, and so on, leading to significant deviations in simulation results. This paper focuses on the two-phase flow and heat transfer process within the annulus of the downcomer during a loss-of-coolant accident (LOCA). Utilizing the three-dimensional hydraulic modeling capability of the system analysis code ARSAC, the DOBO experiment was simulated to verify whether the code’s 3D hydraulic module can reasonably simulate the spatial distribution of key parameters such as void fraction, and fluid temperature. Comparisons with experimental data and results from one-dimensional hydraulic modeling indicate that the 3D hydraulic model provides better calculations of key parameters during flow boiling in the downcomer. It effectively captures the transverse flow of fluid within the annulus and the spatial distribution of void fraction, yielding results significantly superior to those obtained with one-dimensional modeling. Further more validation work will be conducted to assess the 3D hydraulic module of ARSAC, with the aim of extending the application of 3D hydraulic modeling to practical engineering scenarios.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2129707111893532672" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.113084" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2129707111893532672" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="candu-6泵吸入管失水分析 loss of coolant accident in the pump suction line in candu-6 nuclear power plant: effect of ccfl modelling and the break size 事故热工 annals of nuclear energy · 2026-11-27 · santiago corzo, johan sarache, ricardo ugarte, damian ramajo 近30天未读回溯 逆流限制 counter-current flow limitation 气液逆向运动时发生相互阻滞，本文考察其与再淹没的关系。 从汽液速度与wallis极限的距离解释模型低敏感性。">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>事故热工</span><span>近30天未读回溯</span></div>
+          <h2>CANDU-6泵吸入管失水分析</h2>
+          <p class="title-en">Loss of coolant accident in the pump suction line in CANDU-6 nuclear power plant: Effect of CCFL modelling and the break size</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-11-27 · Santiago Corzo, Johan Sarache, Ricardo Ugarte, Damian Ramajo</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>RELAP5计算中三种破口条件下逆流限制关联式对堆芯再淹没时间影响较小。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>从汽液速度与Wallis极限的距离解释模型低敏感性。</li></ul></section>
+        <section><h3>不足</h3><ul><li>结论依赖压力管式布局及所选工况。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>比较局部空泡率和整体再淹没时刻的不同敏感度。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。结论依赖压力管式布局及所选工况。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>逆流限制<small>counter-current flow limitation</small></h4><p>气液逆向运动时发生相互阻滞，本文考察其与再淹没的关系。</p><p class="context"><b>本文语境</b> 从汽液速度与Wallis极限的距离解释模型低敏感性。</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>本研究利用RELAP5模型分析了CANDU-6反应堆主热输送系统一台泵吸入管路中的冷却剂丧失事故（LOCA）。研究重点在于堆芯再注水过程，以及逆流限制（CCFL）模型对热工水力系统预测和安全系统性能（特别是应急堆芯冷却系统（ECCS））的重要性。研究涵盖了一系列破口尺寸，考虑了5%、20%和40%的双端断头式破口。结果表明，CCFL模型对电厂整体运行和堆芯再注水过程的影响可以忽略不计。CCFL关联式的变化只会导致局部两相流行为的微小差异，对堆芯空泡率、干涸持续时间或堆芯再注水时间等宏观参数的影响甚微。CCFL影响有限的原因在于蒸汽和液体的速度通常低于Wallis CCFL极限。 CANDU-6反应堆的特殊几何形状和布局与容器式反应堆截然不同，后者可能更容易受到逆流限制（CCFL）现象的影响。对于所有冷却剂丧失事故（LOCA），应急冷却系统（ECCS）都能在相对较短的时间内完成堆芯再注水，即使在评估的最大破损情况下，也能确保在150秒后燃料得到充分覆盖。</p></div>
+          <div><h3>English abstract</h3><p lang="en">This study uses RELAP5 to analyse Loss of Coolant Accidents (LOCA) in the suction line of one pump of the primary heat transport system of a CANDU-6 reactor. Focus is put on core reflooding and the importance of Counter-Current Flow Limitation (CCFL) modelling for thermal–hydraulic system predictions and safety system performance, particularly the Emergency Core Cooling System (ECCS). The study covers a range of break sizes, considering a double-ended guillotine break of 5%, 20% and 40%. The results demonstrate that CCFL modelling has a negligible impact on the overall behaviour of the plant and core reflooding. Introducing variations into the CCFL correlations leads to minor differences in local two-phase flow behaviour, which has little effect on macroscopic quantities such as core void fraction, dryout duration or core reflood timing. The limited influence of CCFL is due to steam and liquid velocities generally remaining below the Wallis CCFL limit. The particular geometry and layout of CANDU-6 reactors contrasts with that of vessel-type reactors, for which CCFL phenomena could be more relevant. For all LOCA events, the ECCS is able to refill the core in a relatively short time, ensuring fuel coverage after 150 s, even for the largest break evaluated.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2128833110824550400" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.113017" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2128833110824550400" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="低普朗特数液态金属的湍流热通量闭合综述 turbulent heat transfer modelling for liquid metal coolants: a comprehensive review from reynolds analogy to second-moment closure and data-driven approaches 液态金属换热 annals of nuclear energy · 2026-11-30 · chen qijian, qiu jing, huang xin, zhang jinbiao, su xingkang, wang guan, gu long 近30天未读回溯 普朗特数 prandtl number 动量扩散率与热扩散率之比，用于解释液态金属热边界层的特征。 用不同闭合假设、计算成本及验证条件解释模型适用性。">
+      <header class="paper-head">
+        <span class="number">03</span>
+        <div>
+          <div class="chips"><span>液态金属换热</span><span>近30天未读回溯</span></div>
+          <h2>低普朗特数液态金属的湍流热通量闭合综述</h2>
+          <p class="title-en">Turbulent heat transfer modelling for liquid metal coolants: A comprehensive review from Reynolds analogy to second-moment closure and data-driven approaches</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-11-30 · Chen Qijian, Qiu Jing, Huang Xin, Zhang Jinbiao, Su Xingkang, Wang Guan, Gu Long</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>综述比较常数湍流普朗特数、四方程、代数及微分热通量模型，并提出分层验证路线。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>用不同闭合假设、计算成本及验证条件解释模型适用性。</li></ul></section>
+        <section><h3>不足</h3><ul><li>复杂几何与浮力主导条件下仍缺可互比的共轭传热数据。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>在Fluent中用同一液态金属试验比较简单闭合与高保真参考的热点误差。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>普朗特数<small>Prandtl number</small></h4><p>动量扩散率与热扩散率之比，用于解释液态金属热边界层的特征。</p><p class="context"><b>本文语境</b> 用不同闭合假设、计算成本及验证条件解释模型适用性。</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>铅铋共晶、铅和钠是第四代快堆和加速器驱动次临界系统的候选冷却剂，其分子普朗特数低至0.005～0.03。该范围内热边界层远厚于黏性层，分子导热在湍流核心区依然显著，常数湍流普朗特数模型依赖的雷诺类比失效。综述按后一类模型逐步放宽前一类假设的方式，讨论零阶湍流普朗特数模型、一阶四方程k–kθ模型、介于涡扩散和微分闭合之间的代数热通量模型、二阶微分热通量模型及数据驱动模型。作者逐类评估控制方程、系数、验证、成本和局限，重点考察近十年裸棒与绕丝棒束、混合和自然对流以及共轭传热成果，关注各向同性四方程及其浮力扩展、基于剪切应力输运SST的四参数与微分热通量变体，以及速度和热通量二阶矩闭合的耦合。文章评估机器学习和物理信息神经网络闭合，列出二阶矩耦合、浮力主导循环、数据辅助闭合、共轭传热、紧密栅格、不确定性、跨尺度及新型堆工况的开放问题，提出从直接数值模拟、积分棒束试验到工程尺度基准的验证层级。模型选择取决于目标问题的各向异性、浮力和几何复杂度，融合物理约束的数据模型是有待验证的方向。</p></div>
+          <div><h3>English abstract</h3><p lang="en">Liquid metals such as lead-bismuth eutectic (LBE), lead and sodium are candidate coolants for Generation-IV fast reactors and accelerator-driven subcritical systems, yet their molecular Prandtl numbers are as low as 0.005-0.03. In this regime the thermal boundary layer is far thicker than the viscous layer and molecular conduction remains active throughout the turbulent core, so the Reynolds-analogy assumption that underlies the constant turbulent Prandtl number (Prt) closure breaks down. This review examines turbulent heat-flux (THF) closures for low-Prandtl-number flows by following how each model relaxes the assumptions of its predecessor: zero-order Prt models, first-order four-equation k-kθ models, algebraic heat flux models (AHFM) that sit between eddy-diffusivity and differential closures, second-order differential heat flux models (DHFM), and the emerging data-driven closures. For each class the governing equations, closure coefficients, validation evidence, computational cost and intrinsic limitations are examined critically, with emphasis on results obtained over the last decade in bare and wire-wrapped rod bundles, mixed and natural convection, and conjugate heat transfer. Particular attention is given to the isotropic four-equation framework and its buoyancy extensions, the SST-based four-parameter and DHFM variants, and the coupling of second-moment velocity and thermal closures. The review then evaluates the most recent advances in machine-learning-assisted and physics-informed neural network closures, and closes by outlining open problems that remain for second-moment coupling, buoyancy-dominated circulation, data-assisted closures, conjugate transfer, tight lattices, uncertainty quantification, scale bridging and emerging reactor environments. A curated validation hierarchy spanning direct numerical simulation, integral rod-bundle experiments and engineering-scale benchmarks is proposed. Taken together, the studies show that closure choice depends on the anisotropy, buoyancy strength and geometric complexity of the target problem. Hybrid physics-informed closures represent a promising research direction for improving predictive capability while retaining physical structure.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2128833112259002368" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.113024" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2128833112259002368" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="导向管冷壁对花瓣形燃料组件内过冷沸腾特性影响的数值研究  导向管与沸腾 原子能科学技术 · 2026 · 杜利鹏 纪秉林 宋尚典 孙建闯 王加勇
+du lipeng;ji binglin;song shangdian;sun jianchuang;wang jiayong(laboratory of thermo-fluid science and nuclear engineering,school of energy and power engineering,northeast electric power university,jilin 132012,china;suzhou thermal power research institute co.,ltd.,suzhou 215026,china;college of intelligent equipment,suzhou vocational institute of industrial technology,suzhou 215026,china) 2026年刊，首次上线日期未核 过冷沸腾 subcooled boiling 主体液温低于饱和温度时壁面仍产生气泡，文中用于对比冷壁效应。 按周向位置区分冷壁的局部影响和平均换热表现。">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>导向管与沸腾</span><span>2026年刊，首次上线日期未核</span></div>
+          <h2>导向管冷壁对花瓣形燃料组件内过冷沸腾特性影响的数值研究</h2>
+          
+          <p class="meta">原子能科学技术 · 2026 · 杜利鹏 纪秉林 宋尚典 孙建闯 王加勇
+DU Lipeng;JI Binglin;SONG Shangdian;SUN Jianchuang;WANG Jiayong(Laboratory of Thermo-fluid Science and Nuclear Engineering,School of Energy and Power Engineering,Northeast Electric Power University,Jilin 132012,China;Suzhou Thermal Power Research Institute Co.,Ltd.,Suzhou 215026,China;College of Intelligent Equipment,Suzhou Vocational Institute of Industrial Technology,Suzhou 215026,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>两流体计算中，导向管使花瓣形棒内凹弧壁温降低最多近10 K，外凸弧变化很小。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>按周向位置区分冷壁的局部影响和平均换热表现。</li></ul></section>
+        <section><h3>不足</h3><ul><li>壁面沸腾闭合与近壁网格可能移动热点。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>用Fluent对照同一截面的周向壁温和空泡分布。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。壁面沸腾闭合与近壁网格可能移动热点。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>过冷沸腾<small>subcooled boiling</small></h4><p>主体液温低于饱和温度时壁面仍产生气泡，文中用于对比冷壁效应。</p><p class="context"><b>本文语境</b> 按周向位置区分冷壁的局部影响和平均换热表现。</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>为了解导向管冷壁对花瓣形燃料组件中过冷流动沸腾特性的影响,采用两流体模型结合RPI壁面沸腾模型,对含导向管的燃料组件和不含导向管的燃料组件内冷却剂过冷流动沸腾进行了数值研究。利用两种几何模型的模拟结果,研究了导向管对燃料组件内冷却剂过冷沸腾中流场、换热能力、气液两相流分界点(FDB)、空泡份额分布等流动与传热特性的影响。研究结果表明,导向管减小了横向扰流强度,使整个燃料组件通道的摩擦系数提升;入口段内,含导向管组件内换热系数较高,随着流动的进一步发展,两种工况下的换热系数逐渐趋于稳定,且变化趋势基本相同。在燃料组件内凹弧处,不含导向管的组件内燃料棒壁面温度高于有导向管的组件,温差最大值接近10 K,外凸弧处二者几乎相同;空泡份额呈现出内凹弧处较高、外凸弧处较低的分布特点。气液两相流分界点受导向管的影响较小。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204715297" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204715297" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="环形燃料沸腾传热特性数值模拟研究  环形燃料传热 原子能科学技术 · 2026 · 胡立强 季松涛 韩智杰 何晓军 肖瑶
+hu liqiang;ji songtao;han zhijie;he xiaojun;xiao yao(department of reactor engineering technology,china institute of atomic energy,beijing 102413,china;school of mechanical engineering,shanghai jiao tong university,shanghai 200240,china) 2026年刊，首次上线日期未核 热量分配 heat split 内外冷却通道分别移走的热量份额，用于检验双侧换热。 把内外通道流量分配与先后达到临界的顺序关联。">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>环形燃料传热</span><span>2026年刊，首次上线日期未核</span></div>
+          <h2>环形燃料沸腾传热特性数值模拟研究</h2>
+          
+          <p class="meta">原子能科学技术 · 2026 · 胡立强 季松涛 韩智杰 何晓军 肖瑶
+HU Liqiang;JI Songtao;HAN Zhijie;HE Xiaojun;XIAO Yao(Department of Reactor Engineering Technology,China Institute of Atomic Energy,Beijing 102413,China;School of Mechanical Engineering,Shanghai Jiao Tong University,Shanghai 200240,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>单棒CFD中内外通道在沸腾临界时分担约47%与53%热量，所定义流量比为1.6时两侧同时达临界。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>把内外通道流量分配与先后达到临界的顺序关联。</li></ul></section>
+        <section><h3>不足</h3><ul><li>需查明流量比的分子、分母及临界判据，防止跨几何误用。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>先以双侧能量平衡校核热分配，再单独比较格架引起的局部强化。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。需查明流量比的分子、分母及临界判据，防止跨几何误用。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>热量分配<small>heat split</small></h4><p>内外冷却通道分别移走的热量份额，用于检验双侧换热。</p><p class="context"><b>本文语境</b> 把内外通道流量分配与先后达到临界的顺序关联。</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>环形燃料是一种具有内外双冷却通道的先进燃料元件,本文基于计算流体力学(CFD)方法建立了环形燃料单棒数值计算模型,通过分析内外通道热量分配特性、沸腾临界发生顺序以及定位格架的强化换热作用,研究了环形燃料在典型工况下的沸腾传热特性。结果表明:在沸腾临界工况下,环形燃料内外通道热量分配份额分别约为47%和53%;流量分配比(φ)显著影响内外通道沸腾临界的触发顺序,当φ=1.6时,内外通道同时达到沸腾临界状态;定位格架具有显著的强化换热作用,可以有效缓解子通道沸腾危机。本文结果可为环形燃料组件研制提供支撑。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204099243" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204099243" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article></div><div class="empty" id="empty">没有找到匹配的文献。</div><aside class="method"><strong>阅读说明</strong><br>本页依据公开题录和摘要判断研究内容，提炼核心观点、创新点、不足与未来方向；“参数提醒”标出适合进一步下载全文并提取结构参数的文献。研究判断属于摘要证据上的分析推导，引用或开展工程分析前，请回到 DOI 或来源页面核对原文。<p>12月12日核能关注分组核对5页，全部期刊分组切换未完成。维普沿用12月10日43组查询，12日展开详情。英文DOI与题名经Crossref匹配，按题名、来源地址和DOI跨历史去重。仅据摘要研读，作者跟踪8条中未发现符合条件的新增材料论文。</p></aside></main>
+  <script>
+    const buttons=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('.paper-card')],search=document.querySelector('#search'),empty=document.querySelector('#empty');let filter='all';
+    function update(){const q=search.value.trim().toLowerCase();let shown=0;cards.forEach(c=>{const ok=(filter==='all'||c.dataset.source===filter)&&(!q||c.dataset.search.includes(q));c.hidden=!ok;if(ok)shown++});empty.style.display=shown?'none':'block'}
+    buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;update()}));search.addEventListener('input',update);
+    document.querySelector('#share').addEventListener('click',async()=>{const data={title:document.title,text:'先进反应堆每日文献阅读',url:location.href};if(navigator.share){await navigator.share(data)}else{await navigator.clipboard.writeText(location.href);const b=document.querySelector('#share');b.textContent='链接已复制';setTimeout(()=>b.textContent='分享本页',1800)}});
+  </script>
+</body></html>

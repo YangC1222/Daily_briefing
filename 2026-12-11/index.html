@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="2026-12-11 先进反应堆每日文献阅读：X-MOL 英文文献与维普中文文献双语摘要、核心观点、创新点、不足和未来方向。">
+  <meta name="theme-color" content="#071827">
+  <title>2026-12-11 先进反应堆文献阅读</title>
+  <style>
+    :root{--ink:#e8f4f5;--muted:#93aeb5;--bg:#04111c;--panel:#0a2030;--line:#173c4d;--cyan:#59d9df;--blue:#3b82f6;--gold:#f6c85f;--paper:#f4fbfa;--dark:#08202c}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 82% -5%,#123c50 0,transparent 36%),var(--bg);color:var(--ink);font:15px/1.75 Inter,"PingFang SC","Microsoft YaHei",sans-serif}
+    a{color:inherit} .shell{width:min(1180px,calc(100% - 32px));margin:auto}
+    .hero{padding:72px 0 48px;border-bottom:1px solid var(--line)} .eyebrow{color:var(--cyan);font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    h1{font-size:clamp(36px,6vw,70px);line-height:1.05;max-width:900px;margin:14px 0 20px;letter-spacing:-.04em} .lede{max-width:760px;color:#bcd0d4;font-size:18px}
+    .stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px} .stat strong{font-size:30px;display:block;color:white} .stat span{color:var(--muted)}
+    .toolbar{position:sticky;top:0;z-index:9;background:rgba(4,17,28,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .toolbar .shell{display:flex;gap:10px;align-items:center;padding:12px 0;flex-wrap:wrap} button,.search{border:1px solid var(--line);background:#0b2434;color:var(--ink);border-radius:999px;padding:10px 15px;font:inherit}
+    button{cursor:pointer;font-weight:700} button.active{background:var(--cyan);color:#032029;border-color:var(--cyan)} .share{margin-left:auto;background:transparent}
+    .search{min-width:240px;flex:1;outline:none} .search:focus{border-color:var(--cyan)}
+    main{padding:36px 0 80px} .paper-card{background:var(--paper);color:var(--dark);border-radius:18px;padding:26px;margin:0 0 20px;box-shadow:0 10px 35px rgba(0,0,0,.18)}
+    .paper-head{display:grid;grid-template-columns:58px 1fr;gap:16px} .number{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--dark);color:var(--cyan);font-weight:900}
+    h2{font-size:24px;line-height:1.35;margin:8px 0 4px} .title-en{color:#4b6269;font-family:Georgia,serif;font-size:16px;margin:0 0 5px} .meta{color:#5f747b;margin:5px 0;font-size:13px}
+    .chips{display:flex;gap:7px;flex-wrap:wrap} .chips span{background:#dceff0;color:#155362;border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700}
+    .analysis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0} .analysis-grid section{background:white;border:1px solid #d9e8e8;border-radius:12px;padding:15px 18px}
+    h3{margin:0 0 7px;font-size:15px;color:#0c6170} ul{margin:0;padding-left:20px} li+li{margin-top:5px} .muted{color:#657a80}
+    .parameter-alert{border-left:4px solid var(--gold);background:#fff5d9;padding:10px 13px;margin:12px 0;border-radius:0 8px 8px 0}
+    .glossary{margin:22px 0;padding:18px;border:1px solid #c9dfdd;border-radius:14px;background:#edf8f6} .glossary>h3{font-size:17px;margin-bottom:12px} .term-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px} .term{background:white;border:1px solid #d7e7e5;border-radius:10px;padding:13px 14px} .term h4{margin:0 0 7px;color:#0a6470;font-size:15px} .term h4 small{display:block;color:#668087;font-weight:500;font-size:12px;margin-top:2px} .term p{margin:5px 0;font-size:14px} .term .context{color:#536c73} .term .context b{color:#0a6470;margin-right:4px}
+    .research{margin:54px 0 0;padding-top:42px;border-top:1px solid var(--line)} .research>h2{font-size:clamp(30px,5vw,48px);color:white;margin:8px 0} .research-lede{max-width:900px;color:#bed1d5;font-size:17px} .opportunity{margin:18px 0;padding:24px;background:#0b2434;border:1px solid #1c4c5f;border-radius:18px} .opportunity-head{display:flex;gap:14px;align-items:center} .opportunity-head span{flex:none;background:var(--gold);color:#352a08;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:900} .opportunity-head h3{margin:0;color:white;font-size:22px} .opportunity-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px} .opportunity-grid section{background:#102d3e;border-radius:12px;padding:15px 18px} .opportunity h4{color:var(--cyan);margin:0 0 7px} .opportunity p,.opportunity li{color:#c3d6da} .opportunity details{border-top-color:#1d4a5c} .evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px} .research-note{color:#91abb1;font-size:13px;margin-top:18px} .web-research{border-top-color:var(--cyan)} .web-opportunity{border-color:#287489} .priority-change{margin:12px 0 0;color:#9fd4d9!important} .priority-change b{color:var(--gold);margin-right:6px} .source-list{padding-left:21px} .source-list li{margin-bottom:12px} .source-list a{color:var(--cyan);font-weight:800;text-decoration:none} .source-list p{margin:3px 0 0}
+    details{border-top:1px solid #cfdfdf;margin-top:18px;padding-top:14px} summary{cursor:pointer;color:#116978;font-weight:800} .abstracts{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding-top:15px} .abstracts p{margin:0;text-align:justify}
+    footer{display:flex;gap:14px;align-items:center;border-top:1px solid #cfdfdf;margin-top:18px;padding-top:13px;color:#64777c;font-size:13px} footer a{font-weight:800;color:#0b697a;text-decoration:none} footer span{margin-left:auto}
+    .method{margin-top:42px;border:1px solid var(--line);border-radius:14px;padding:22px;color:#b8cdd1} .empty{display:none;text-align:center;padding:70px 0;color:var(--muted)}
+    @media(max-width:720px){.hero{padding-top:46px}.shell{width:min(100% - 22px,1180px)}.share{margin-left:0}.search{order:3;flex-basis:100%}.paper-card{padding:18px}.paper-head{grid-template-columns:1fr}.number{width:38px;height:38px}.analysis-grid,.abstracts,.opportunity-grid,.evidence-grid{grid-template-columns:1fr}footer{flex-wrap:wrap}footer span{margin-left:0;width:100%}}
+    @media print{.toolbar{display:none}body{background:white;color:#111}.hero{color:#111}.paper-card{box-shadow:none;border:1px solid #bbb;break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <header class="hero"><div class="shell"><div class="eyebrow">Daily Reactor Literature Brief</div><h1>先进反应堆<br>每日文献阅读</h1><p class="lede">聚焦地面动力堆、热管堆、气冷堆、燃料碎片/碎片床与核—热—力多物理场耦合，面向反应堆热工安全及 ANSYS 热工结构仿真的中英文摘要研读。</p><div class="stats"><div class="stat"><strong>2026-12-11</strong><span>本期日期</span></div><div class="stat"><strong>2</strong><span>X-MOL 英文文献</span></div><div class="stat"><strong>1</strong><span>维普中文文献</span></div></div></div></header>
+  <nav class="toolbar"><div class="shell"><button class="active" data-filter="all">全部 3</button><button data-filter="xmol">X-MOL 2</button><button data-filter="cqvip">维普 1</button><input class="search" id="search" placeholder="搜索题目、方向、期刊或作者" aria-label="搜索文献"><button class="share" id="share">分享本页</button></div></nav>
+  <main class="shell"><aside class="method">2026-12-11 回溯补报，实际审读日期为2026年12月12日。英文2篇、中文1篇。距当期目标下限还差英文8篇、中文4篇。英文按近30天来源日期筛选，中文按维普刊年核对。</aside><div id="papers">
+    <article class="paper-card" data-source="xmol" data-search="三周期极小曲面燃料的中子学与经济性 coupled neutronics and techno-economic assessment of triply periodic minimal surface fuel concepts for nuclear reactors 新型燃料 nuclear engineering and design · 2026-12-01 · cihang lu, arantxa cuadra, wen-chi cheng, jason hansen, nicolas woolstenhulme 近30天未读回溯 三周期极小曲面 triply periodic minimal surface 在三维周期重复的曲面，本文用来形成连通流道。 同时考虑几何改造的能谱影响与制造成本。">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>新型燃料</span><span>近30天未读回溯</span></div>
+          <h2>三周期极小曲面燃料的中子学与经济性</h2>
+          <p class="title-en">Coupled neutronics and techno-economic assessment of triply periodic minimal surface fuel concepts for nuclear reactors</p>
+          <p class="meta">Nuclear Engineering and Design · 2026-12-01 · Cihang Lu, Arantxa Cuadra, Wen-Chi Cheng, Jason Hansen, Nicolas Woolstenhulme</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>固定燃料装量等条件下，Serpent预测压水堆燃耗降低约5%～15%，高温气冷堆降低约18%，钠冷快堆变化较小。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>同时考虑几何改造的能谱影响与制造成本。</li></ul></section>
+        <section><h3>不足</h3><ul><li>经济结论取决于成本假设和可实现的功率提升。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>用相同体积约束比较热工侧压降和局部最高温度。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。经济结论取决于成本假设和可实现的功率提升。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>三周期极小曲面<small>triply periodic minimal surface</small></h4><p>在三维周期重复的曲面，本文用来形成连通流道。</p><p class="context"><b>本文语境</b> 同时考虑几何改造的能谱影响与制造成本。</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>三重周期最小表面（TPMS）燃料几何形状具有显著增强反应堆散热的潜力，这得益于其极大的燃料-冷却剂界面面积和相互连通的流动路径。本研究通过耦合中子学和技术经济分析，对压水堆（PWR）、钠冷快堆（SFR）和棱柱形高温气冷堆（HTGR）的TPMS燃料概念进行了初步评估。研究采用改造方法，将具有实心网络和片状网络结构的菱形和螺旋形TPMS几何形状引入到具有代表性的反应堆模型中，并使用连续能量蒙特卡罗程序Serpent进行分析。该方法保持了原始燃料量、包壳体积、冷却剂体积和燃料富集度不变。燃耗计算表明，TPMS燃料会改变热谱反应堆中的中子能谱，使压水堆（PWR）的燃耗降低约5%～15%，高温气冷堆（HTGR）的燃耗降低约18%，而对快堆（SFR）的影响则微乎其微。由于这些结果是通过保持原有燃料装载量和富集度的改造方法获得的，因此预测的燃耗损失有可能通过针对特定反应堆的设计优化来降低或消除。TPMS燃料通常会提高热谱反应堆的燃料温度系数，而对慢化剂和冷却剂的温度系数影响甚微，表明其对反应堆固有安全性的影响很小。一项结合自上而下和自下而上分析的初步技术经济评估表明，如果反应堆功率提升约20%或以上，TPMS燃料在压水堆中将具有经济可行性。由于TPMS燃料的中子损耗可忽略不计且预计制造成本相对较低，因此对于快堆而言，TPMS燃料在经济上似乎很有吸引力。对于高温气冷堆而言，目前制造成本估算的不确定性使得无法对经济可行性进行明确评估，但这些结果并不排除经济上可行的实施方案。这些结果首次对TPMS燃料概念的中子性能、固有安全特性和经济可行性进行了综合评估。</p></div>
+          <div><h3>English abstract</h3><p lang="en">Triply periodic minimal surface (TPMS) fuel geometries have the potential to substantially enhance reactor heat removal because of their exceptionally large fuel–coolant interfacial areas and interconnected flow pathways. This study presents a preliminary evaluation of TPMS fuel concepts through coupled neutronics and techno-economic analyses for pressurized water reactors (PWRs), sodium-cooled fast reactors (SFRs), and prismatic high-temperature gas-cooled reactors (HTGRs). Diamond and Gyroid TPMS geometries with both solid-network and sheet-network architectures were incorporated into representative reactor models analyzed using the continuous-energy Monte Carlo code Serpent through a retrofitting methodology that preserved the original fuel inventory, cladding volume, coolant volume, and fuel enrichment. Depletion calculations showed that TPMS fuels redistributed the neutron spectrum in thermal-spectrum reactors, reducing the achievable discharge burnup by approximately 5–15% in PWRs and about 18% in HTGRs, while producing negligible changes in SFRs. Because these results were obtained using a retrofitting methodology that preserved the original fuel loading and enrichment, the predicted burnup penalties could potentially be reduced or eliminated through reactor-specific design optimization. TPMS fuels generally increased the magnitude of the fuel temperature coefficient in thermal-spectrum reactors while producing only minor changes in moderator and coolant temperature coefficients, indicating little impact on inherent reactor safety. A preliminary techno-economic assessment combining top-down and bottom-up analyses indicated that TPMS fuels could become economically viable for PWRs if reactor power uprates of approximately 20% or greater are achieved. TPMS fuels appear economically attractive for SFRs because of their negligible neutronic penalty and relatively low estimated fabrication cost. For HTGRs, the current uncertainty in fabrication cost estimates prevents a definitive assessment of economic viability, but the results do not preclude economically viable implementations. These results provide the first integrated assessment of the neutronic performance, inherent safety characteristics, and economic feasibility of TPMS fuel concepts.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2128310521220485120" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.nucengdes.2026.115358" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2128310521220485120" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="600合金在高温水中的晶间开裂与变形观测 mechanistic understanding of scc initiation of alloy 600 in high temperature water using in-situ observation of surface deformation with digital image correlation 结构材料 nuclear engineering and technology · 2026-12-01 · jung-ho shin, sung-woo kim, dong-jin kim, woo-young lee 近30天未读回溯 应变不相容 strain incompatibility 邻近晶粒变形不协调，本文据此修正晶界驱动力。 将晶粒应变差引入晶界法向应力估计。">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>结构材料</span><span>近30天未读回溯</span></div>
+          <h2>600合金在高温水中的晶间开裂与变形观测</h2>
+          <p class="title-en">Mechanistic Understanding of SCC Initiation of Alloy 600 in High Temperature Water using In-situ Observation of Surface Deformation with Digital Image Correlation</p>
+          <p class="meta">Nuclear Engineering and Technology · 2026-12-01 · Jung-Ho Shin, Sung-Woo Kim, Dong-Jin Kim, Woo-Young Lee</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>原位拉伸及数字图像相关分析覆盖43条晶界，开裂晶界的应变不相容因子约为其余晶界的3倍。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>将晶粒应变差引入晶界法向应力估计。</li></ul></section>
+        <section><h3>不足</h3><ul><li>同一试样内晶界可能具有空间相关性。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>以试样为单位留出验证，比较几何应力与修正应力的判别能力。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。同一试样内晶界可能具有空间相关性。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>应变不相容<small>strain incompatibility</small></h4><p>邻近晶粒变形不协调，本文据此修正晶界驱动力。</p><p class="context"><b>本文语境</b> 将晶粒应变差引入晶界法向应力估计。</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>本研究通过以下方法研究了600合金中应力腐蚀开裂（SCC）的萌生：原位观察高温一回路水中的表面变形。在模拟压水反应堆一回路水环境中，对拉伸试样进行了慢应变速率试验。试验过程中，使用激光共聚焦显微镜观察拉伸试样的表面。原位利用数字图像相关技术分析局部变形和微裂纹。原位分析表明，应力腐蚀开裂（SCC）优先在高角度晶界处萌生，这些晶界处相邻晶粒间存在较大的应变不相容性。本文提出了一种新的应变不相容性修正晶界应力（SIMGBS）模型，该模型通过将基于数字图像相关（DIC）法测得的晶粒内部应变得到的应变不相容因子（SIF）与几何正应力项相结合，来估算作用于晶界平面上的净有效正应力。对总共43个晶界计算得到的净有效正应力表明，开裂晶界的净有效正应力值普遍高于未开裂晶界。开裂晶界的SIF值约为未开裂晶界的3倍，表明应变不相容性作为几何项之外的额外应力增量，在SCC萌生过程中起着重要作用。</p></div>
+          <div><h3>English abstract</h3><p lang="en">In this study, the initiation of stress corrosion cracking (SCC) in Alloy 600 was investigated through in-situ observation of surface deformation in high-temperature primary water. A slow strain rate test was performed on a tensile specimen in the simulated primary water environment of pressurized water reactors. During the test, the surface of the tensile specimen was observed using a laser confocal microscope for in-situ analysis of local deformation and microcracking with the aid of a digital image correlation technique. The in-situ analysis revealed that SCC preferentially initiated at high-angle grain boundaries (GBs) where relatively large strain incompatibility developed between adjacent grains. The strain incompatibility modified grain boundary stress (SIMGBS) model was newly proposed to estimate the net effective normal stress acting on the GB plane by integrating the strain incompatibility factor (SIF) obtained from DIC-derived grain interior strains with geometric normal stress term. The net effective normal stress calculated for total 43 GBs exhibited that cracked GBs generally exhibited higher values than uncracked GBs. The SIF value for cracked GBs was about 3 times higher than that for uncracked GBs, indicating that the strain incompatibility plays an important role in SCC initiation as additional stress increment to the geometric term.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>找到候选地址，但下载验证失败：HTTPError</p>
+      <footer><a href="https://www.x-mol.com/paper/2128310755833073672" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.net.2026.104895" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2128310755833073672" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="铬涂层锆合金包壳管疲劳裂纹扩展特性研究  包壳疲劳 力学学报 · 2026 · 康凯 李思功 杨博文 张国梁 薛佳祥 高长源 张志家 刘益伦
+kang kai;li sigong;yang bowen;zhang guoliang;xue jiaxiang;gao changyuan;zhang zhijia;liu yilun(laboratory for multiscale mechanics and medical science,school of aerospace engineering,xi’an jiaotong university,xi’an 710049,china;nuclear fuel and materials department,china nuclear power technology research institute co.,ltd.,shenzhen 518026,guangdong,china;national energy advanced nuclear fuel element research and development(experimental)center,shenzhen 518026,guangdong,china) 2026年刊，首次上线日期未核 缺口根部 notch root 几何缺口最深处，局部拉应力影响起裂与扩展。 用缺口有限元应力解释两种厚度下相反的试验趋势。">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>包壳疲劳</span><span>2026年刊，首次上线日期未核</span></div>
+          <h2>铬涂层锆合金包壳管疲劳裂纹扩展特性研究</h2>
+          
+          <p class="meta">力学学报 · 2026 · 康凯 李思功 杨博文 张国梁 薛佳祥 高长源 张志家 刘益伦
+Kang Kai;Li Sigong;Yang Bowen;Zhang Guoliang;Xue Jiaxiang;Gao Changyuan;Zhang Zhijia;Liu Yilun(Laboratory for Multiscale Mechanics and Medical Science,School of Aerospace Engineering,Xi’an Jiaotong University,Xi’an 710049,China;Nuclear Fuel and Materials Department,China Nuclear Power Technology Research Institute Co.,Ltd.,Shenzhen 518026,Guangdong,China;National Energy Advanced Nuclear Fuel Element Research and Development(Experimental)Center,Shenzhen 518026,Guangdong,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>相同载荷下，15 μm铬层使平均裂纹扩展速率下降19.2%～43.6%，10 μm却使其上升20.4%～27.6%。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>用缺口有限元应力解释两种厚度下相反的试验趋势。</li></ul></section>
+        <section><h3>不足</h3><ul><li>仅两个涂层厚度，残余应力与界面状态可能混入厚度效应。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>用Mechanical留出一种厚度，检验等效层能否预测变化方向。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。仅两个涂层厚度，残余应力与界面状态可能混入厚度效应。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>缺口根部<small>notch root</small></h4><p>几何缺口最深处，局部拉应力影响起裂与扩展。</p><p class="context"><b>本文语境</b> 用缺口有限元应力解释两种厚度下相反的试验趋势。</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>铬(Cr)涂层锆(Zr)合金包壳具有良好的高温抗氧化性能和事故容错能力,近年来在事故容错燃料领域受到广泛关注.然而,Cr涂层对包壳管疲劳裂纹扩展行为的影响规律尚不清晰,尤其是涂层厚度对疲劳裂纹扩展特性的影响仍缺乏系统的定量研究.本文针对未涂层、10和15μm Cr涂层Zr合金包壳管,开展疲劳裂纹扩展试验,测定不同涂层状态下裂纹长度与循环次数曲线及平均裂纹扩展速率,并结合有限元分析考察涂层厚度对初始缺口根部局部应力分布的影响.结果表明,Cr涂层对裂纹扩展行为的影响具有明显的厚度依赖性:在相同载荷条件下,15μm Cr涂层试样的平均裂纹扩展速率较未涂层试样降低约19.2%~43.6%,裂纹扩展过程有所延缓;而10μm Cr涂层试样的平均裂纹扩展速率提高约20.4%~27.6%,未表现出裂纹扩展抑制作用.有限元分析显示,Cr涂层与Zr基体的弹性模量差异会改变Zr基体缺口根部附近的局部应力分布;较厚涂层有助于降低局部拉应力,从而延缓裂纹扩展,而较薄涂层增加局部拉应力,使裂纹扩展加快.以上结果揭示了涂层厚度对裂纹扩展行为的调控作用,为Cr涂层Zr合金包壳的厚度优化和损伤容限设计提供了试验依据和力学参考.</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204744838" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204744838" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article></div><div class="empty" id="empty">没有找到匹配的文献。</div><aside class="method"><strong>阅读说明</strong><br>本页依据公开题录和摘要判断研究内容，提炼核心观点、创新点、不足与未来方向；“参数提醒”标出适合进一步下载全文并提取结构参数的文献。研究判断属于摘要证据上的分析推导，引用或开展工程分析前，请回到 DOI 或来源页面核对原文。<p>12月12日核能关注分组核对5页，全部期刊分组切换未完成。维普沿用12月10日43组查询，12日展开详情。英文DOI与题名经Crossref匹配，按题名、来源地址和DOI跨历史去重。仅据摘要研读，作者跟踪8条中未发现符合条件的新增材料论文。</p></aside></main>
+  <script>
+    const buttons=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('.paper-card')],search=document.querySelector('#search'),empty=document.querySelector('#empty');let filter='all';
+    function update(){const q=search.value.trim().toLowerCase();let shown=0;cards.forEach(c=>{const ok=(filter==='all'||c.dataset.source===filter)&&(!q||c.dataset.search.includes(q));c.hidden=!ok;if(ok)shown++});empty.style.display=shown?'none':'block'}
+    buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;update()}));search.addEventListener('input',update);
+    document.querySelector('#share').addEventListener('click',async()=>{const data={title:document.title,text:'先进反应堆每日文献阅读',url:location.href};if(navigator.share){await navigator.share(data)}else{await navigator.clipboard.writeText(location.href);const b=document.querySelector('#share');b.textContent='链接已复制';setTimeout(()=>b.textContent='分享本页',1800)}});
+  </script>
+</body></html>

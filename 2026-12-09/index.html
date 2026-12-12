@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="2026-12-09 先进反应堆每日文献阅读：X-MOL 英文文献与维普中文文献双语摘要、核心观点、创新点、不足和未来方向。">
+  <meta name="theme-color" content="#071827">
+  <title>2026-12-09 先进反应堆文献阅读</title>
+  <style>
+    :root{--ink:#e8f4f5;--muted:#93aeb5;--bg:#04111c;--panel:#0a2030;--line:#173c4d;--cyan:#59d9df;--blue:#3b82f6;--gold:#f6c85f;--paper:#f4fbfa;--dark:#08202c}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 82% -5%,#123c50 0,transparent 36%),var(--bg);color:var(--ink);font:15px/1.75 Inter,"PingFang SC","Microsoft YaHei",sans-serif}
+    a{color:inherit} .shell{width:min(1180px,calc(100% - 32px));margin:auto}
+    .hero{padding:72px 0 48px;border-bottom:1px solid var(--line)} .eyebrow{color:var(--cyan);font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    h1{font-size:clamp(36px,6vw,70px);line-height:1.05;max-width:900px;margin:14px 0 20px;letter-spacing:-.04em} .lede{max-width:760px;color:#bcd0d4;font-size:18px}
+    .stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px} .stat strong{font-size:30px;display:block;color:white} .stat span{color:var(--muted)}
+    .toolbar{position:sticky;top:0;z-index:9;background:rgba(4,17,28,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .toolbar .shell{display:flex;gap:10px;align-items:center;padding:12px 0;flex-wrap:wrap} button,.search{border:1px solid var(--line);background:#0b2434;color:var(--ink);border-radius:999px;padding:10px 15px;font:inherit}
+    button{cursor:pointer;font-weight:700} button.active{background:var(--cyan);color:#032029;border-color:var(--cyan)} .share{margin-left:auto;background:transparent}
+    .search{min-width:240px;flex:1;outline:none} .search:focus{border-color:var(--cyan)}
+    main{padding:36px 0 80px} .paper-card{background:var(--paper);color:var(--dark);border-radius:18px;padding:26px;margin:0 0 20px;box-shadow:0 10px 35px rgba(0,0,0,.18)}
+    .paper-head{display:grid;grid-template-columns:58px 1fr;gap:16px} .number{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--dark);color:var(--cyan);font-weight:900}
+    h2{font-size:24px;line-height:1.35;margin:8px 0 4px} .title-en{color:#4b6269;font-family:Georgia,serif;font-size:16px;margin:0 0 5px} .meta{color:#5f747b;margin:5px 0;font-size:13px}
+    .chips{display:flex;gap:7px;flex-wrap:wrap} .chips span{background:#dceff0;color:#155362;border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700}
+    .analysis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0} .analysis-grid section{background:white;border:1px solid #d9e8e8;border-radius:12px;padding:15px 18px}
+    h3{margin:0 0 7px;font-size:15px;color:#0c6170} ul{margin:0;padding-left:20px} li+li{margin-top:5px} .muted{color:#657a80}
+    .parameter-alert{border-left:4px solid var(--gold);background:#fff5d9;padding:10px 13px;margin:12px 0;border-radius:0 8px 8px 0}
+    .glossary{margin:22px 0;padding:18px;border:1px solid #c9dfdd;border-radius:14px;background:#edf8f6} .glossary>h3{font-size:17px;margin-bottom:12px} .term-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px} .term{background:white;border:1px solid #d7e7e5;border-radius:10px;padding:13px 14px} .term h4{margin:0 0 7px;color:#0a6470;font-size:15px} .term h4 small{display:block;color:#668087;font-weight:500;font-size:12px;margin-top:2px} .term p{margin:5px 0;font-size:14px} .term .context{color:#536c73} .term .context b{color:#0a6470;margin-right:4px}
+    .research{margin:54px 0 0;padding-top:42px;border-top:1px solid var(--line)} .research>h2{font-size:clamp(30px,5vw,48px);color:white;margin:8px 0} .research-lede{max-width:900px;color:#bed1d5;font-size:17px} .opportunity{margin:18px 0;padding:24px;background:#0b2434;border:1px solid #1c4c5f;border-radius:18px} .opportunity-head{display:flex;gap:14px;align-items:center} .opportunity-head span{flex:none;background:var(--gold);color:#352a08;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:900} .opportunity-head h3{margin:0;color:white;font-size:22px} .opportunity-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px} .opportunity-grid section{background:#102d3e;border-radius:12px;padding:15px 18px} .opportunity h4{color:var(--cyan);margin:0 0 7px} .opportunity p,.opportunity li{color:#c3d6da} .opportunity details{border-top-color:#1d4a5c} .evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px} .research-note{color:#91abb1;font-size:13px;margin-top:18px} .web-research{border-top-color:var(--cyan)} .web-opportunity{border-color:#287489} .priority-change{margin:12px 0 0;color:#9fd4d9!important} .priority-change b{color:var(--gold);margin-right:6px} .source-list{padding-left:21px} .source-list li{margin-bottom:12px} .source-list a{color:var(--cyan);font-weight:800;text-decoration:none} .source-list p{margin:3px 0 0}
+    details{border-top:1px solid #cfdfdf;margin-top:18px;padding-top:14px} summary{cursor:pointer;color:#116978;font-weight:800} .abstracts{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding-top:15px} .abstracts p{margin:0;text-align:justify}
+    footer{display:flex;gap:14px;align-items:center;border-top:1px solid #cfdfdf;margin-top:18px;padding-top:13px;color:#64777c;font-size:13px} footer a{font-weight:800;color:#0b697a;text-decoration:none} footer span{margin-left:auto}
+    .method{margin-top:42px;border:1px solid var(--line);border-radius:14px;padding:22px;color:#b8cdd1} .empty{display:none;text-align:center;padding:70px 0;color:var(--muted)}
+    @media(max-width:720px){.hero{padding-top:46px}.shell{width:min(100% - 22px,1180px)}.share{margin-left:0}.search{order:3;flex-basis:100%}.paper-card{padding:18px}.paper-head{grid-template-columns:1fr}.number{width:38px;height:38px}.analysis-grid,.abstracts,.opportunity-grid,.evidence-grid{grid-template-columns:1fr}footer{flex-wrap:wrap}footer span{margin-left:0;width:100%}}
+    @media print{.toolbar{display:none}body{background:white;color:#111}.hero{color:#111}.paper-card{box-shadow:none;border:1px solid #bbb;break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <header class="hero"><div class="shell"><div class="eyebrow">Daily Reactor Literature Brief</div><h1>先进反应堆<br>每日文献阅读</h1><p class="lede">聚焦地面动力堆、热管堆、气冷堆、燃料碎片/碎片床与核—热—力多物理场耦合，面向反应堆热工安全及 ANSYS 热工结构仿真的中英文摘要研读。</p><div class="stats"><div class="stat"><strong>2026-12-09</strong><span>本期日期</span></div><div class="stat"><strong>2</strong><span>X-MOL 英文文献</span></div><div class="stat"><strong>2</strong><span>维普中文文献</span></div></div></div></header>
+  <nav class="toolbar"><div class="shell"><button class="active" data-filter="all">全部 4</button><button data-filter="xmol">X-MOL 2</button><button data-filter="cqvip">维普 2</button><input class="search" id="search" placeholder="搜索题目、方向、期刊或作者" aria-label="搜索文献"><button class="share" id="share">分享本页</button></div></nav>
+  <main class="shell"><aside class="method">2026-12-09 回溯补报，实际审读日期为2026年12月12日。英文2篇、中文2篇。距当期目标下限还差英文8篇、中文3篇。英文按近30天来源日期筛选，中文按维普刊年核对。</aside><div id="papers">
+    <article class="paper-card" data-source="xmol" data-search="铅冷快堆公共集管与独立给水方案比较 comparative study on common header and unit feedwater control schemes for lead-cooled fast reactor systems 快堆动态建模 annals of nuclear energy · 2026-11-30 · xingquan wu, chunlei dong, qinlong ren, pengfei wang 近30天未读回溯 公共集管 common header 多支路共用的汇流或分配管段，本文比较其对支路控制的影响。 用非均匀退化工况区分系统稳定和支路均衡。">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>快堆动态建模</span><span>近30天未读回溯</span></div>
+          <h2>铅冷快堆公共集管与独立给水方案比较</h2>
+          <p class="title-en">Comparative study on common header and unit feedwater control schemes for lead-cooled fast reactor systems</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-11-30 · Xingquan Wu, Chunlei Dong, Qinlong Ren, Pengfei Wang</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>常规负荷扰动下两种方案响应相近，结垢引起偏流时分支控制改善了均衡性。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>用非均匀退化工况区分系统稳定和支路均衡。</li></ul></section>
+        <section><h3>不足</h3><ul><li>模型中的退化分布、控制成本与实际仪表误差需核实。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>对照相同阻力扰动下各支路的最大流量偏差。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>公共集管<small>common header</small></h4><p>多支路共用的汇流或分配管段，本文比较其对支路控制的影响。</p><p class="context"><b>本文语境</b> 用非均匀退化工况区分系统稳定和支路均衡。</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>小型铅冷快堆（LFR）系统配备多个直流蒸汽发生器（OTSG），可采用公共集管或单元给水控制方案。这两种方案在OTSG蒸汽压力调节方面存在差异，从而影响系统整体稳定性。然而，这两种给水方案对LFR性能的影响仍未得到充分研究。为弥补这一空白，本文建立了集成式LFR的动态模型，并在典型和非均匀OTSG工况下，从动态响应和控制性能方面比较了两种给水方案。结果表明，在阶跃和斜坡负荷变化以及甩负荷等典型负荷扰动下，两种给水方案的LFR响应几乎相同，且控制器能够有效地稳定关键过程变量。在结垢/腐蚀引起的OTSG流量分布不均的情况下，单元给水方案通过独立支路控制来缓解流量不平衡。公共集管方案虽然存在稳态偏差，但仍能确保系统整体稳定性。总体而言，单元给水方案能够提供更优的流量均衡，但其复杂性和成本更高。在大多数情况下，公共集管方案能够以更简单的结构和集中控制实现相当的性能，因此是 LFR 系统的首选方案。</p></div>
+          <div><h3>English abstract</h3><p lang="en">A small lead-cooled fast reactor (LFR) system equipped with multiple once-through steam generators (OTSGs) can employ either common header or unit feedwater control schemes. The two schemes differ in OTSG steam pressure regulation, affecting overall system stability. However, the effects of these two feedwater schemes on LFR performance remain underexplored. To fill this gap, this paper develops a dynamic model for an integrated LFR and compares the two feedwater schemes in terms of dynamic response and control performance under typical and non-uniform OTSG conditions. Results show that under typical load disturbances such as step and ramp load changes and load rejection, the two feedwater schemes yield nearly identical LFR responses, and the controllers adequately stabilize key process variables. Under fouling/corrosion-induced OTSG maldistribution, the unit feedwater scheme mitigates flow imbalances through independent branch control. The common-header scheme, though subject to steady-state deviations, still ensures overall system stability. Overall, the unit feedwater scheme offers superior flow equalization but at higher complexity and cost. The common-header scheme delivers comparable performance under most conditions with simpler structure and centralized control, thus is preferred for the LFR system.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2128833122593767424" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.113059" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2128833122593767424" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="氦替代试验的安全壳轻气体羽流预测 analysis of helium-surrogate buoyant plume dispersion for nuclear containment hydrogen risk assessment 事故热工 progress in nuclear energy · 2026-11-30 · yongkang li, jiapeng ma, fashan wu, shihao wu, guanghui su, yapei zhang 近30天未读回溯 卷吸 entrainment 羽流把周围流体带入自身运动区域，影响轻气体稀释。 在无重新拟合条件下检查替代气体标定的跨介质误差。">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>事故热工</span><span>近30天未读回溯</span></div>
+          <h2>氦替代试验的安全壳轻气体羽流预测</h2>
+          <p class="title-en">Analysis of helium-surrogate buoyant plume dispersion for nuclear containment hydrogen risk assessment</p>
+          <p class="meta">Progress in Nuclear Energy · 2026-11-30 · Yongkang Li, Jiapeng Ma, Fashan Wu, Shihao Wu, Guanghui Su, Yapei Zhang</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>经氦测量校准的模型应用于独立氢释放试验时，低估了三个保留测点的浓度，最大偏差在顶部附近。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>在无重新拟合条件下检查替代气体标定的跨介质误差。</li></ul></section>
+        <section><h3>不足</h3><ul><li>仅使用一个独立氢释放工况，容器背景气氛变化需进一步验证。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>用多高度测量分别评估中心线稀释与顶部浓度预测。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。仅使用一个独立氢释放工况，容器背景气氛变化需进一步验证。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>卷吸<small>entrainment</small></h4><p>羽流把周围流体带入自身运动区域，影响轻气体稀释。</p><p class="context"><b>本文语境</b> 在无重新拟合条件下检查替代气体标定的跨介质误差。</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>压水堆严重事故产生的氢可能在安全壳内积聚并形成可燃混合物。采用不可燃氦气作定量替代时，需要检验氦气标定的羽流模型能否用于氢气。作者在透明密闭容器内测试三种入口条件，弗劳德数Fr为5.8～10.5，雷诺数Re为382～696。平面粒子图像测速与局部氦浓度在名义条件相同的独立试验中测得。基于El-Amin公式建立非Boussinesq积分羽流模型，以实测中心线速度及氦摩尔分数的沿程衰减来标定卷吸关系。近场主要受入口动量影响，下游浮力作用增强。中心线速度和摩尔分数随高度下降，远场归一径向浓度近似高斯分布。模型再现了主要下游趋势。在超出氦气标定范围的独立氢气释放试验INERIS-TEST-6C中，未经重拟合的模型再现了部分轴向稀释趋势，但低估了三处保留测量值，最大差异接近容器顶面。Fr＝10.5、Re＝696时，模型推得的湍流施密特数在r/d≤1的范围内沿径向降低，固定半径下也随下游距离降低。分别施加±10%的参数扰动后趋势仍在，变化量对设定的径向剖面宽度比敏感。该结果描述局部轻气羽流的发展，安全壳定量应用仍需处理并验证周围气氛随时间演化的影响。</p></div>
+          <div><h3>English abstract</h3><p lang="en">Hydrogen generated during severe accidents in pressurized water reactors may accumulate in containment and form flammable mixtures. Quantitative use of helium as a non-flammable surrogate requires assessing the transferability of helium-calibrated plume models to hydrogen. Experiments were conducted in a transparent confined vessel under three inlet conditions, covering Fr = 5.8–10.5 and Re = 382–696. Planar particle image velocimetry and local helium concentration measurements were obtained in separate runs under matched nominal conditions. An entrainment relation was calibrated against the measured centerline decays of velocity and helium mole fraction within a non-Boussinesq integral plume model based on El-Amin&#x27;s formulation. Inlet momentum strongly influenced the near field, whereas buoyancy became increasingly important downstream. The centerline velocity and mole fraction decreased with height, and normalized radial mole-fraction profiles were approximately Gaussian in the far field. The calibrated model reproduced the main downstream trends. Without refitting, it was assessed against the single independent INERIS-TEST-6C hydrogen release outside the helium calibration range. It reproduced part of the axial dilution trend but underpredicted all three retained measurements, with the largest discrepancy near the ceiling. For Fr = 10.5 and Re = 696, the model-derived turbulent Schmidt number decreased radially within r/d ≤ 1 and downstream at fixed radius. These trends persisted under separate ±10% parameter perturbations, although the magnitude depended strongly on the assumed radial-profile width ratio. The results characterize local light-gas plume development; quantitative containment applications require further treatment and validation of the evolving ambient atmosphere.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2128805159521320960" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.pnucene.2026.106728" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2128805159521320960" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="轴流式核主泵卡转子事故下压力波特性  核主泵瞬态载荷 排灌机械工程学报 · 2026 · 杨从新 陈孝炎 崔昊宇 郭艳磊 尹皓
+yang congxin;chen xiaoyan;cui haoyu;guo yanlei;yin hao(school of energy and power engineering,lanzhou university of technology,lanzhou,gansu 730050,china;key laboratory of fluid machinery and systems in gansu province,lanzhou,gansu 730050,china) 2026年刊，首次上线日期未核 水锤 water hammer 流速突变形成的压力波，本文关注弯管瞬态载荷。 追踪压力波在不同管段的传播及载荷空间分布。">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>核主泵瞬态载荷</span><span>2026年刊，首次上线日期未核</span></div>
+          <h2>轴流式核主泵卡转子事故下压力波特性</h2>
+          
+          <p class="meta">排灌机械工程学报 · 2026 · 杨从新 陈孝炎 崔昊宇 郭艳磊 尹皓
+YANG Congxin;CHEN Xiaoyan;CUI Haoyu;GUO Yanlei;YIN Hao(School of Energy and Power Engineering,Lanzhou University of Technology,Lanzhou,Gansu 730050,China;Key Laboratory of Fluid Machinery and Systems in Gansu Province,Lanzhou,Gansu 730050,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>闭式等效流场计算给出主泵入口压力峰值16.60 MPa，最大水力载荷位于附近弯管。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>追踪压力波在不同管段的传播及载荷空间分布。</li></ul></section>
+        <section><h3>不足</h3><ul><li>波速和管壁柔性处理会影响瞬态峰值。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>在Mechanical比较保留压力相位与统一峰值载荷的支承反力。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。波速和管壁柔性处理会影响瞬态峰值。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>水锤<small>water hammer</small></h4><p>流速突变形成的压力波，本文关注弯管瞬态载荷。</p><p class="context"><b>本文语境</b> 追踪压力波在不同管段的传播及载荷空间分布。</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>为研究卡转子事故工况下轴流式核主泵瞬态过渡过程与压力波传递情况,通过建立反应堆一回路系统的三维闭式等效流场模型,应用计算流体力学方法对核主泵转子卡滞事故过程中系统管路内的瞬态压力波及水力载荷特性进行数值模拟.模拟结果表明:转子卡滞会引发显著的水锤效应,导致管路内出现局部压力突变并以压力波形式传播,其中主泵进口处监测到最高压力峰值为16.60 MPa,压力容器出口处监测到最低压力谷值为14.61 MPa,压力波由此沿管路传播并逐渐耗散;在流动截面与方向变化处产生显著水力载荷,最大载荷出现在主泵进口附近弯管处,为3.22×106 N,最小载荷位于反应堆压力容器进口弯管处,为8.94×105 N;空间分布上,蒸汽发生器出口因靠近主泵进口而压力较高,U型管顶部因流向变化压力进一步增大,而进口段与阻力元件处压力较低,反应堆压力容器进口侧因接近主泵出口而压降更为明显.研究结果揭示了转子卡滞事故下系统内压力波及水力载荷的时空演变规律,对反应堆一回路安全设计与瞬态动力学分析具有重要工程意义.</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7203175762" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7203175762" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="铅铋快堆核主泵卡滞事故下流场特性分析  铅铋快堆主泵 液压气动与密封 · 2026 · 杨从新 崔士林 郭艳磊 段鑫森 吕天智
+yang cong-xin;cui shi-lin;guo yan-lei;duan xin-sen;lyu tian-zhi(college of energy and power engineering,lanzhou university of technology,lanzhou 730050,china;key laboratory of fluid machinery and systems of gansu province,lanzhou 730050,china) 2026年刊，首次上线日期未核 压力脉动 pressure fluctuation 压力相对平均量的波动，文中按流道位置对比。 以回路阻力匹配连接系统流量变化与叶轮局部回流。">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>铅铋快堆主泵</span><span>2026年刊，首次上线日期未核</span></div>
+          <h2>铅铋快堆核主泵卡滞事故下流场特性分析</h2>
+          
+          <p class="meta">液压气动与密封 · 2026 · 杨从新 崔士林 郭艳磊 段鑫森 吕天智
+YANG Cong-xin;CUI Shi-lin;GUO Yan-lei;DUAN Xin-sen;LYU Tian-zhi(College of Energy and Power Engineering,Lanzhou University of Technology,Lanzhou 730050,China;Key Laboratory of Fluid Machinery and Systems of Gansu Province,Lanzhou 730050,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>简化回路瞬态CFD显示卡滞后入口附近低频压力脉动强，沿导叶流道衰减。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>以回路阻力匹配连接系统流量变化与叶轮局部回流。</li></ul></section>
+        <section><h3>不足</h3><ul><li>稳态阻力相同的简化回路可能有不同的瞬态惯性。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>比较不同等效管长的压力时程，检查结构模态附近的激励谱。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>压力脉动<small>pressure fluctuation</small></h4><p>压力相对平均量的波动，文中按流道位置对比。</p><p class="context"><b>本文语境</b> 以回路阻力匹配连接系统流量变化与叶轮局部回流。</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>为探究反应堆冷却剂泵(Reactor Coolant Pump,RCP)卡滞事故瞬态过渡过程的水动力特性,基于反应堆一回路三维简化模型,通过管路阻力匹配动态调节建立闭式等效流场,采用计算流体动力学(Computational Fluid Dynamics,CFD)方法对RCP卡滞事故工况进行瞬态数值模拟,分析卡轴时叶轮和导叶的压力云图分布、流场结构变化及压力脉动特性,揭示其对RCP性能的影响机制。结果表明:卡轴导致流量、扬程、扭矩急剧下降;叶轮停转后流场严重扰动,压力分布极度不均,大规模涡流和回流显著;压力脉动集中于低频段,近叶轮入口处波动剧烈,沿导叶流道脉动幅度降低,流场趋于稳定。结论表明,卡滞事故使RCP由动力输出角色突变为流动阻力元件,瞬态过程中入口堵塞效应与低频压力脉动主导流动重构,是影响一回路系统安全的关键风险源。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204667498" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204667498" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article></div><div class="empty" id="empty">没有找到匹配的文献。</div><aside class="method"><strong>阅读说明</strong><br>本页依据公开题录和摘要判断研究内容，提炼核心观点、创新点、不足与未来方向；“参数提醒”标出适合进一步下载全文并提取结构参数的文献。研究判断属于摘要证据上的分析推导，引用或开展工程分析前，请回到 DOI 或来源页面核对原文。<p>12月12日核能关注分组核对5页，全部期刊分组切换未完成。维普沿用12月10日43组查询，12日展开详情。英文DOI与题名经Crossref匹配，按题名、来源地址和DOI跨历史去重。仅据摘要研读，作者跟踪8条中未发现符合条件的新增材料论文。</p></aside></main>
+  <script>
+    const buttons=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('.paper-card')],search=document.querySelector('#search'),empty=document.querySelector('#empty');let filter='all';
+    function update(){const q=search.value.trim().toLowerCase();let shown=0;cards.forEach(c=>{const ok=(filter==='all'||c.dataset.source===filter)&&(!q||c.dataset.search.includes(q));c.hidden=!ok;if(ok)shown++});empty.style.display=shown?'none':'block'}
+    buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;update()}));search.addEventListener('input',update);
+    document.querySelector('#share').addEventListener('click',async()=>{const data={title:document.title,text:'先进反应堆每日文献阅读',url:location.href};if(navigator.share){await navigator.share(data)}else{await navigator.clipboard.writeText(location.href);const b=document.querySelector('#share');b.textContent='链接已复制';setTimeout(()=>b.textContent='分享本页',1800)}});
+  </script>
+</body></html>

@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="2026-12-12 先进反应堆每日文献阅读：X-MOL 英文文献与维普中文文献双语摘要、核心观点、创新点、不足和未来方向。">
+  <meta name="theme-color" content="#071827">
+  <title>2026-12-12 先进反应堆文献阅读</title>
+  <style>
+    :root{--ink:#e8f4f5;--muted:#93aeb5;--bg:#04111c;--panel:#0a2030;--line:#173c4d;--cyan:#59d9df;--blue:#3b82f6;--gold:#f6c85f;--paper:#f4fbfa;--dark:#08202c}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 82% -5%,#123c50 0,transparent 36%),var(--bg);color:var(--ink);font:15px/1.75 Inter,"PingFang SC","Microsoft YaHei",sans-serif}
+    a{color:inherit} .shell{width:min(1180px,calc(100% - 32px));margin:auto}
+    .hero{padding:72px 0 48px;border-bottom:1px solid var(--line)} .eyebrow{color:var(--cyan);font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    h1{font-size:clamp(36px,6vw,70px);line-height:1.05;max-width:900px;margin:14px 0 20px;letter-spacing:-.04em} .lede{max-width:760px;color:#bcd0d4;font-size:18px}
+    .stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px} .stat strong{font-size:30px;display:block;color:white} .stat span{color:var(--muted)}
+    .toolbar{position:sticky;top:0;z-index:9;background:rgba(4,17,28,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .toolbar .shell{display:flex;gap:10px;align-items:center;padding:12px 0;flex-wrap:wrap} button,.search{border:1px solid var(--line);background:#0b2434;color:var(--ink);border-radius:999px;padding:10px 15px;font:inherit}
+    button{cursor:pointer;font-weight:700} button.active{background:var(--cyan);color:#032029;border-color:var(--cyan)} .share{margin-left:auto;background:transparent}
+    .search{min-width:240px;flex:1;outline:none} .search:focus{border-color:var(--cyan)}
+    main{padding:36px 0 80px} .paper-card{background:var(--paper);color:var(--dark);border-radius:18px;padding:26px;margin:0 0 20px;box-shadow:0 10px 35px rgba(0,0,0,.18)}
+    .paper-head{display:grid;grid-template-columns:58px 1fr;gap:16px} .number{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--dark);color:var(--cyan);font-weight:900}
+    h2{font-size:24px;line-height:1.35;margin:8px 0 4px} .title-en{color:#4b6269;font-family:Georgia,serif;font-size:16px;margin:0 0 5px} .meta{color:#5f747b;margin:5px 0;font-size:13px}
+    .chips{display:flex;gap:7px;flex-wrap:wrap} .chips span{background:#dceff0;color:#155362;border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700}
+    .analysis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0} .analysis-grid section{background:white;border:1px solid #d9e8e8;border-radius:12px;padding:15px 18px}
+    h3{margin:0 0 7px;font-size:15px;color:#0c6170} ul{margin:0;padding-left:20px} li+li{margin-top:5px} .muted{color:#657a80}
+    .parameter-alert{border-left:4px solid var(--gold);background:#fff5d9;padding:10px 13px;margin:12px 0;border-radius:0 8px 8px 0}
+    .glossary{margin:22px 0;padding:18px;border:1px solid #c9dfdd;border-radius:14px;background:#edf8f6} .glossary>h3{font-size:17px;margin-bottom:12px} .term-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px} .term{background:white;border:1px solid #d7e7e5;border-radius:10px;padding:13px 14px} .term h4{margin:0 0 7px;color:#0a6470;font-size:15px} .term h4 small{display:block;color:#668087;font-weight:500;font-size:12px;margin-top:2px} .term p{margin:5px 0;font-size:14px} .term .context{color:#536c73} .term .context b{color:#0a6470;margin-right:4px}
+    .research{margin:54px 0 0;padding-top:42px;border-top:1px solid var(--line)} .research>h2{font-size:clamp(30px,5vw,48px);color:white;margin:8px 0} .research-lede{max-width:900px;color:#bed1d5;font-size:17px} .opportunity{margin:18px 0;padding:24px;background:#0b2434;border:1px solid #1c4c5f;border-radius:18px} .opportunity-head{display:flex;gap:14px;align-items:center} .opportunity-head span{flex:none;background:var(--gold);color:#352a08;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:900} .opportunity-head h3{margin:0;color:white;font-size:22px} .opportunity-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px} .opportunity-grid section{background:#102d3e;border-radius:12px;padding:15px 18px} .opportunity h4{color:var(--cyan);margin:0 0 7px} .opportunity p,.opportunity li{color:#c3d6da} .opportunity details{border-top-color:#1d4a5c} .evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px} .research-note{color:#91abb1;font-size:13px;margin-top:18px} .web-research{border-top-color:var(--cyan)} .web-opportunity{border-color:#287489} .priority-change{margin:12px 0 0;color:#9fd4d9!important} .priority-change b{color:var(--gold);margin-right:6px} .source-list{padding-left:21px} .source-list li{margin-bottom:12px} .source-list a{color:var(--cyan);font-weight:800;text-decoration:none} .source-list p{margin:3px 0 0}
+    details{border-top:1px solid #cfdfdf;margin-top:18px;padding-top:14px} summary{cursor:pointer;color:#116978;font-weight:800} .abstracts{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding-top:15px} .abstracts p{margin:0;text-align:justify}
+    footer{display:flex;gap:14px;align-items:center;border-top:1px solid #cfdfdf;margin-top:18px;padding-top:13px;color:#64777c;font-size:13px} footer a{font-weight:800;color:#0b697a;text-decoration:none} footer span{margin-left:auto}
+    .method{margin-top:42px;border:1px solid var(--line);border-radius:14px;padding:22px;color:#b8cdd1} .empty{display:none;text-align:center;padding:70px 0;color:var(--muted)}
+    @media(max-width:720px){.hero{padding-top:46px}.shell{width:min(100% - 22px,1180px)}.share{margin-left:0}.search{order:3;flex-basis:100%}.paper-card{padding:18px}.paper-head{grid-template-columns:1fr}.number{width:38px;height:38px}.analysis-grid,.abstracts,.opportunity-grid,.evidence-grid{grid-template-columns:1fr}footer{flex-wrap:wrap}footer span{margin-left:0;width:100%}}
+    @media print{.toolbar{display:none}body{background:white;color:#111}.hero{color:#111}.paper-card{box-shadow:none;border:1px solid #bbb;break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <header class="hero"><div class="shell"><div class="eyebrow">Daily Reactor Literature Brief</div><h1>先进反应堆<br>每日文献阅读</h1><p class="lede">聚焦地面动力堆、热管堆、气冷堆、燃料碎片/碎片床与核—热—力多物理场耦合，面向反应堆热工安全及 ANSYS 热工结构仿真的中英文摘要研读。</p><div class="stats"><div class="stat"><strong>2026-12-12</strong><span>本期日期</span></div><div class="stat"><strong>10</strong><span>X-MOL 英文文献</span></div><div class="stat"><strong>5</strong><span>维普中文文献</span></div></div></div></header>
+  <nav class="toolbar"><div class="shell"><button class="active" data-filter="all">全部 15</button><button data-filter="xmol">X-MOL 10</button><button data-filter="cqvip">维普 5</button><input class="search" id="search" placeholder="搜索题目、方向、期刊或作者" aria-label="搜索文献"><button class="share" id="share">分享本页</button></div></nav>
+  <main class="shell"><aside class="method">2026-12-12 回溯补报，实际审读日期为2026年12月12日。英文10篇、中文5篇。距当期目标下限还差英文0篇、中文0篇。英文按近30天来源日期筛选，中文按维普刊年核对。</aside><div id="papers">
+    <article class="paper-card" data-source="xmol" data-search="倾斜与摩擦接触对落棒时间的影响 numerical investigation of control rod drop under inclined conditions with frictional contact mechanical接触 nuclear engineering and design · 2026-11-28 · gil-yong lee, kwanghyun ahn, dae-guen lim 近30天未读回溯 摩擦接触 frictional contact 法向接触产生切向阻力，本文关注持续接触对运动的影响。 将倾角、摩擦与c形及s形变形放入同一参数研究。">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>Mechanical接触</span><span>近30天未读回溯</span></div>
+          <h2>倾斜与摩擦接触对落棒时间的影响</h2>
+          <p class="title-en">Numerical investigation of control rod drop under inclined conditions with frictional contact</p>
+          <p class="meta">Nuclear Engineering and Design · 2026-11-28 · Gil-Yong Lee, Kwanghyun Ahn, Dae-Guen Lim</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>1100个梁模型工况显示倾角主导落棒时间，出现侧向接触后摩擦作用增强，S形导管的延迟更大。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>将倾角、摩擦与C形及S形变形放入同一参数研究。</li></ul></section>
+        <section><h3>不足</h3><ul><li>接触持续时间的准确性取决于导管轮廓与流体阻力。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>用Mechanical比较梁与局部实体的接触时长，并留出一种导管形状验证。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。接触持续时间的准确性取决于导管轮廓与流体阻力。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>摩擦接触<small>frictional contact</small></h4><p>法向接触产生切向阻力，本文关注持续接触对运动的影响。</p><p class="context"><b>本文语境</b> 将倾角、摩擦与C形及S形变形放入同一参数研究。</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>本文通过数值模拟研究了倾斜体力条件和摩擦接触如何影响控制棒下落过程，该瞬态过程对反应堆停堆安全至关重要。数值模型采用梁单元构建，考虑了控制棒与导向管之间的流体动力阻力和摩擦接触。针对十个倾斜角度和十个摩擦系数，开展了包含1100个模拟算例的全面参数化研究。此外，还评估了十一种导向管构型，包括未变形基准构型以及五种不同程度的C形和S形变形。数值结果表明，倾斜角度是影响下落时间的主要参数，并量化了两个参数的相对影响。摩擦系数仅在倾斜引发横向接触后才变得显著，导致下落时间累积增加。C形和S形导向管变形的比较表明，由于持续的摩擦接触，S形变形会导致下落时间更长。</p></div>
+          <div><h3>English abstract</h3><p lang="en">This work presents a computational investigation of how inclined body force conditions and frictional contact govern control rod drop, a transient that is critical to reactor shutdown safety. The numerical model is constructed using beam elements, incorporating hydrodynamic drag and frictional contact between the control rod and guide tube. A comprehensive parametric study comprising 1100 simulation cases is conducted across ten inclination angles and ten friction coefficients. Furthermore, eleven guide tube configurations are evaluated, including an undeformed baseline and five different levels of both C-shaped and S-shaped deformations. The numerical results indicate that the inclination angle is the dominant parameter governing the drop time, and the relative influence of the two parameters is quantified. The friction coefficient becomes significant only after lateral contact is initiated by the inclination, resulting in a cumulative increase in the drop time. A comparison of the C-shaped and S-shaped guide-tube deformations reveals that the S-shaped deformation causes a greater delay in the drop time due to sustained frictional contact.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2128310519756673024" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.nucengdes.2026.115334" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2128310519756673024" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="小型压水堆逐棒蒙卡核热耦合燃耗分析 monte carlo based pin-resolved neutronics and thermal-hydraulics coupling burnup analysis for a small pressurized water reactor rmc耦合 nuclear engineering and design · 2026-11-28 · mingtao he, xinxin wang, rong duan, xuezhong li, zhaoyang qi, changyou zhao, dechang cai 近30天未读回溯 逐棒分辨 pin-resolved 单独表示每根燃料棒，本文用于检查组件均匀化误差。 在逐棒模型中同时处理径向泄漏、热反馈和燃耗。">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>RMC耦合</span><span>近30天未读回溯</span></div>
+          <h2>小型压水堆逐棒蒙卡核热耦合燃耗分析</h2>
+          <p class="title-en">Monte Carlo based pin-resolved neutronics and thermal-hydraulics coupling burnup analysis for a small pressurized water reactor</p>
+          <p class="meta">Nuclear Engineering and Design · 2026-11-28 · Mingtao He, Xinxin Wang, Rong Duan, Xuezhong Li, Zhaoyang Qi, Changyou Zhao, Dechang Cai</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>RMC先与商用堆测量比较，再生成小堆首循环详细解供PCM对照。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>在逐棒模型中同时处理径向泄漏、热反馈和燃耗。</li></ul></section>
+        <section><h3>不足</h3><ul><li>商用堆实测与小堆程序互校的证据强度不同。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>保持总功率一致，考察逐棒和均匀化热源对边缘温度的影响。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>逐棒分辨<small>pin-resolved</small></h4><p>单独表示每根燃料棒，本文用于检查组件均匀化误差。</p><p class="context"><b>本文语境</b> 在逐棒模型中同时处理径向泄漏、热反馈和燃耗。</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>由于径向尺寸有限，小型压水反应堆存在显著的中子泄漏。因此，采用组件级均质化方案的确定性程序难以获得精确结果。同时，在小型反应堆的核设计中，通常采用大量的钆可燃毒物来控制燃料循环期间的反应性和堆芯功率分布。这也促使人们采用详细的燃耗计算。蒙特卡罗方法因其能量和几何形状的连续自适应性而可作为参考。面向反应堆的蒙特卡罗程序RMC可通过与热工水力学和燃耗计算耦合，执行全堆芯循环计算。该程序模型首先通过商用反应堆的测量数据进行验证，然后应用于小型反应堆设计。通过与全堆芯详细模型的耦合分析，给出了小型反应堆首个循环的一些中子学参数。这些结果也被用作核设计程序PCM的比较目标。比较结果表明，PCM的计算精度是可以接受的。</p></div>
+          <div><h3>English abstract</h3><p lang="en">Due to their limited radial dimensions, small pressurized water reactors have significant neutron leakage. Consequently, it is difficult to obtain accurate results for a deterministic code with assembly-wise homogenization scheme. Meanwhile, in the nuclear design of small reactors, large amounts of gadolinium burnable poisons are adopted to control the reactivity and core power distribution during the fuel cycle. This also motivates the use of detailed burnup calculations. Monte Carlo method can be used as the reference due to the characteristics of continuous energy and geometry adaptability. The reactor-oriented Monte Carlo code, RMC, can perform a full-core cycle computation by coupling with the thermal-hydraulic and depletion calculations. The code model is validated against measurements from commercial reactors firstly, and then applied to a small reactor design. Some neutronics parameters of the first cycle of the small reactor are given by the coupling analysis with a full-core detailed model. These results are also used as the comparison target for the nuclear design code, PCM. The comparison shows that the accurate calculation with PCM is acceptable.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2128310519408545792" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.nucengdes.2026.115352" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2128310519408545792" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="水与铅铋中螺旋十字形燃料棒流致振动 flow-induced vibration response of helical cruciform fuel rods in water and lead-bismuth eutectic 流固耦合 annals of nuclear energy · 2026-11-30 · hongyu yang, junyong liu, xiaopeng sun, guangyun min, naibin jiang 近30天未读回溯 湿模态 wet mode 流体参与时的结构振动模态，文中比较水与铅铋的附加质量效应。 将大涡模拟载荷投影到传递矩阵与模态叠加梁模型。">
+      <header class="paper-head">
+        <span class="number">03</span>
+        <div>
+          <div class="chips"><span>流固耦合</span><span>近30天未读回溯</span></div>
+          <h2>水与铅铋中螺旋十字形燃料棒流致振动</h2>
+          <p class="title-en">Flow-induced vibration response of helical cruciform fuel rods in water and lead-bismuth eutectic</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-11-30 · Hongyu Yang, Junyong Liu, Xiaopeng Sun, Guangyun Min, Naibin Jiang</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>第一湿模态频率和均方根位移相对实验分别偏离约2.4%和3%，作者报告全流程较Workbench方案快约6倍。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>将大涡模拟载荷投影到传递矩阵与模态叠加梁模型。</li></ul></section>
+        <section><h3>不足</h3><ul><li>加速比受结构离散、耦合策略和硬件影响。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>用同一载荷序列比较Mechanical梁与实体的湿模态和跨中位移。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。加速比受结构离散、耦合策略和硬件影响。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>湿模态<small>wet mode</small></h4><p>流体参与时的结构振动模态，文中比较水与铅铋的附加质量效应。</p><p class="context"><b>本文语境</b> 将大涡模拟载荷投影到传递矩阵与模态叠加梁模型。</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>螺旋十字形燃料棒（HCF）能够增强横向混合，但可能产生复杂的流动诱导振动（FIV）。本研究开发了一种高效的FIV分析框架，该框架耦合了大涡模拟（LES）、传递矩阵法（TMM）和模态叠加法（MSM）。HCF棒被建模为欧拉-伯努利梁，并将CFD计算得到的湍流激励力投影到结构模型上，以获得瞬态振动响应。与有限元结果的验证表明，前三个固有频率的偏差小于0.1%，中点均方根位移的偏差约为0.1%。与轴向FIV实验的比较进一步表明，第一湿模态频率的偏差约为2.4%，均方根位移的偏差约为3.0%。结构响应的求解仅需约0.25分钟，完整的流固耦合（FSI）工作流程比ANSYS Workbench方法快约六倍。参数化结果表明，杆位置、入口速度和扭转螺距主要影响振动幅值，而主导响应频率接近第一湿模态。与水相比，由于更强的流体动力激励和附加质量效应，LBE 产生的振动幅值显著更大，湿模态频率更低。</p></div>
+          <div><h3>English abstract</h3><p lang="en">The helical cruciform fuel (HCF) rod enhances transverse mixing but may experience complex flow-induced vibration (FIV). This study develops an efficient FIV analysis framework coupling large eddy simulation (LES), the transfer matrix method (TMM), and the mode superposition method (MSM). The HCF rod is modeled as an Euler-Bernoulli beam, while CFD derived turbulent excitation forces are projected onto the structural model to obtain the transient vibration response. Validation against finite element results shows deviations below 0.1 % in the first three natural frequencies and approximately 0.1 % in the midpoint RMS displacement. Comparison with an axial FIV experiment further yields deviations of approximately 2.4 % in the first wet modal frequency and 3.0 % in the RMS displacement. The structural response solution requires only about 0.25 min, and the complete FSI workflow is approximately six times faster than the ANSYS Workbench approach. Parametric results show that rod position, inlet velocity, and twist pitch mainly affect vibration amplitude, while the dominant response frequency remains close to the first wet mode. Compared with water, LBE produces substantially larger vibration amplitudes and lower wet modal frequencies because of stronger hydrodynamic excitation and added mass effects.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2128833129782804480" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.113075" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2128833129782804480" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="池式铅铋冷却系统全厂断电后的盒间排热 transient cfd analysis of natural circulation and inter-wrapper flow heat removal in a pool-type lbe-cooled accelerator-driven system under station blackout 液态金属热工 progress in nuclear energy · 2026-11-30 · ruizhi qi, lujie yan, dalin zhang, cheng chen, ziang li, pengrui qiao, wenxi tian 近30天未读回溯 盒间流 inter-wrapper flow 组件盒壁之间的冷却剂流动，本文追踪其排热贡献。 将容器尺度流动重组与组件尺度热量再分配关联。">
+      <header class="paper-head">
+        <span class="number">04</span>
+        <div>
+          <div class="chips"><span>液态金属热工</span><span>近30天未读回溯</span></div>
+          <h2>池式铅铋冷却系统全厂断电后的盒间排热</h2>
+          <p class="title-en">Transient CFD analysis of natural circulation and inter-wrapper flow heat removal in a pool-type LBE-cooled accelerator-driven system under station blackout</p>
+          <p class="meta">Progress in Nuclear Energy · 2026-11-30 · Ruizhi Qi, Lujie Yan, Dalin Zhang, Cheng Chen, Ziang Li, Pengrui Qiao, Wenxi Tian</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>10 MW系统瞬态计算中，盒间流约占堆芯流量10.53%，承担排热的10.2%～11.9%。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>将容器尺度流动重组与组件尺度热量再分配关联。</li></ul></section>
+        <section><h3>不足</h3><ul><li>多孔等效阻力和热源分布影响流量分配。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>在Fluent对照显式盒间隙与等效通道的排热份额。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。多孔等效阻力和热源分布影响流量分配。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>盒间流<small>inter-wrapper flow</small></h4><p>组件盒壁之间的冷却剂流动，本文追踪其排热贡献。</p><p class="context"><b>本文语境</b> 将容器尺度流动重组与组件尺度热量再分配关联。</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>在铅铋共晶（LBE）冷却的加速器驱动次临界系统（ADS）中，自然循环和盒间流动（IWF）有助于被动地移除衰变热，但对于池式堆芯-靶结构中二者耦合的三维演化过程，目前研究有限。本研究建立了一个10 MW ADS主系统的全尺寸共轭传热计算流体动力学（CFD）模型，并将其应用于10,000 s的电站断电瞬态过程。该模型解析了反应堆压力容器内的流动区域，并通过多孔介质处理和源项模拟了72个堆芯组件、散裂靶、中间换热器（IHX）和主泵。这种建模策略为涉及几何形状复杂部件的反应堆尺度分析提供了参考。泵停止运转后，主流量在约2 s内急剧下降，浮力成为主要的驱动力。在监测的堆芯或靶出口处，未观察到停堆后的温度骤升。相反，随着衰变热的移除，温度会降低。下腔室由泵驱动的高动量射流转变为持续的低速入口路径，流向堆芯-靶区；而热池则由射流引起的涡旋混合演变为以浮力为主导的向上输送，流向中间换热器（IHX）。上部热池和IHX入口附近会出现热分层。在自然循环条件下，盒间流（IWF）的流量保持在堆芯流量的10.53%左右，并贡献了10.2%至11.9%的堆芯散热量，表明它构成了一条辅助传热路径。这些发现建立了容器尺度自然循环重组与组件尺度热量重新分配之间的联系，表明即使盒间流的质量流量占比几乎保持不变，其对堆芯传热的贡献也会显著增加。</p></div>
+          <div><h3>English abstract</h3><p lang="en">Natural circulation and inter-wrapper flow (IWF) contribute to passive decay-heat removal in the lead–bismuth eutectic (LBE)-cooled accelerator-driven subcritical system (ADS), but their coupled three-dimensional evolution in pool-type core–target configurations has received limited investigation. This study develops a full-scale conjugate heat-transfer computational fluid dynamics (CFD) model of a 10 MW ADS primary system and applies it to a 10,000 s station blackout transient. The model resolves the reactor-vessel flow domain while representing 72 core assemblies, the spallation target, intermediate heat exchangers (IHXs), and primary pumps through porous-media treatments and source terms. This modeling strategy provides a reference for reactor-scale analyses involving geometrically complex components. Following pump coastdown, the primary flow decreases sharply within about 2 s, and buoyancy becomes the dominant driving force. No post-trip temperature excursion is observed at the monitored core or target outlets; instead, the temperatures decrease as decay heat is removed. The lower plenum changes from pump-driven high-momentum jets to a persistent low-velocity inlet path toward the core–target region, whereas the hot pool evolves from jet-induced vortical mixing to buoyancy-dominated upward transport toward the IHXs. Thermal stratification develops in the upper hot pool and near the IHX inlets. The IWF remains near 10.53% of the core flow and contributes 10.2%–11.9% of core heat removal under natural circulation, indicating that it forms a supplementary heat-transfer path. These findings establish a connection between vessel-scale natural-circulation reorganization and assembly-scale heat redistribution, demonstrating that the contribution of IWF to core heat transport can increase substantially even when its mass-flow fraction remains nearly unchanged.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2128805157608718336" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.pnucene.2026.106720" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2128805157608718336" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="dynasty回路的浅层循环解码器状态重构 from models to experiments: shallow recurrent decoders on the dynasty experimental facility 降阶与状态估计 nuclear engineering and design · 2026-12-02 · stefano riva, andrea missaglia, carolina introini, j. nathan kutz, antonio cammi 近30天未读回溯 浅层循环解码器 shallow recurrent decoder 用少量时间序列恢复状态，本文由测温推断回路响应。 将relap5参考数据同真实回路的稀疏测温相结合。">
+      <header class="paper-head">
+        <span class="number">05</span>
+        <div>
+          <div class="chips"><span>降阶与状态估计</span><span>近30天未读回溯</span></div>
+          <h2>DYNASTY回路的浅层循环解码器状态重构</h2>
+          <p class="title-en">From models to experiments: Shallow Recurrent Decoders on the DYNASTY experimental facility</p>
+          <p class="meta">Nuclear Engineering and Design · 2026-12-02 · Stefano Riva, Andrea Missaglia, Carolina Introini, J. Nathan Kutz, Antonio Cammi</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>以三处热电偶输入重构热工状态，平均相对百分误差低于1.5%。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>将RELAP5参考数据同真实回路的稀疏测温相结合。</li></ul></section>
+        <section><h3>不足</h3><ul><li>流量实测只有一处，重构场其他位置缺少直接观测。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>与POD基线采用相同测点和整段工况留出，比较峰值偏差。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。流量实测只有一处，重构场其他位置缺少直接观测。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>浅层循环解码器<small>shallow recurrent decoder</small></h4><p>用少量时间序列恢复状态，本文由测温推断回路响应。</p><p class="context"><b>本文语境</b> 将RELAP5参考数据同真实回路的稀疏测温相结合。</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>基于稀疏传感器测量数据的状态估计是核工程中数字孪生技术发展的关键能力，它能够利用少量物理传感器对复杂的多物理场系统进行实时监测和控制。本研究首次将浅层循环解码器（SHRED）应用于核相关实验装置的真实测量数据，而非仅应用于模拟数据，并对其进行了研究。SHRED应用于DYNASTY实验装置，该装置是一个用于研究与熔盐快堆等先进核反应堆概念相关的浮力驱动流动的自然循环回路。用于生成参考热工水力数据集的数学模型是经过验证的RELAP5模型，而来自装置本身的温度测量数据则作为状态估计的输入，质量流量（仅在一个位置测量）则通过间接方法重建。本研究的主要成果是，即使仅从三个温度热电偶开始，该架构也能高精度地重建未知的热工水力状态（平均相对百分比误差低于1.5%）。此外，该架构能够预测超出可用数据时间范围的未见时间点，其实验不确定度为 2.5 K。这些结果表明，SHRED 能够在准实时范围内进行泛化，无论是在时间上还是在不同的运行条件下，这支持了它作为核反应堆数字孪生和在线监测系统的构建模块的应用。</p></div>
+          <div><h3>English abstract</h3><p lang="en">State estimation from sparse sensor measurements is a key capability for the development of digital twins in nuclear engineering, enabling real-time monitoring and control of complex multi-physics systems from a handful of physical sensors. This work investigates the Shallow Recurrent Decoder (SHRED), a scientific machine learning architecture for state estimation, applying it for the first time to real measured data from a nuclear-relevant experimental facility rather than to simulation data alone. SHRED is therefore applied to DYNASTY, an experimental natural circulation loop designed to study buoyancy-driven flows relevant to advanced nuclear reactor concepts such as the Molten Salt Fast Reactor. The mathematical model for generating the reference thermal–hydraulic dataset is a validated RELAP5 model, while temperature measurements from the facility itself are used as input for the state estimation, and the mass flow rate, which is measured only on one location, is indirectly reconstructed. The key result of this work is that the architecture can reconstruct the unknown thermal–hydraulic state, even starting from only three temperature thermocouples, with high accuracy (the average relative percentage error remains below 1.5%). Furthermore, the architecture can predict unseen time instants beyond the temporal range of the available data, within the experimental uncertainty of 2.5 K. These results demonstrate that SHRED can generalize in quasi-real-time, both in time and across different operating conditions, supporting its use as a building block for nuclear reactor digital twins and online monitoring systems.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>开放 PDF 已下载并验证，保存于本地；不向 Zotero 同步</p>
+      <footer><a href="https://www.x-mol.com/paper/2128821235185451008" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.nucengdes.2026.115321" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2128821235185451008" target="_blank" rel="noopener">摘要核验 ↗</a> <a href="https://arxiv.org/pdf/2503.08907" target="_blank" rel="noopener">开放PDF ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="石墨慢化通道式熔盐堆多孔介质模型验证 verification of a porous medium model for the graphite-moderated channel-type molten salt reactor 传热简化 annals of nuclear energy · 2026-12-04 · jue wu, jiajie shen, long he 近30天未读回溯 局部热非平衡 local thermal non-equilibrium 允许同一控制体内流固异温，本文单独求解石墨温度。 活性区分开求石墨与燃料盐温度，其他区域使用热平衡模型。">
+      <header class="paper-head">
+        <span class="number">06</span>
+        <div>
+          <div class="chips"><span>传热简化</span><span>近30天未读回溯</span></div>
+          <h2>石墨慢化通道式熔盐堆多孔介质模型验证</h2>
+          <p class="title-en">Verification of a porous medium model for the graphite-moderated channel-type molten salt reactor</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-12-04 · Jue Wu, JiaJie Shen, Long He</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>与MSRE公开参考比较，最热通道温差0.3 K，活性区压降偏差2.623%。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>活性区分开求石墨与燃料盐温度，其他区域使用热平衡模型。</li></ul></section>
+        <section><h3>不足</h3><ul><li>出口温度吻合仍需检查局部石墨温度梯度。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>比较Fluent双温和单温模型的峰值偏差与耗时。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。出口温度吻合仍需检查局部石墨温度梯度。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>局部热非平衡<small>local thermal non-equilibrium</small></h4><p>允许同一控制体内流固异温，本文单独求解石墨温度。</p><p class="context"><b>本文语境</b> 活性区分开求石墨与燃料盐温度，其他区域使用热平衡模型。</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>本文采用多孔介质理论建立了石墨慢化通道式熔盐反应堆（GMC-MSR）的热工水力模型，用于预测反应堆内部的温度、速度和压力分布。根据不同区域的传热特性，在活性堆芯中采用局部热非平衡（LTNE）模型分别求解石墨慢化剂和燃料盐的温度分布，其余区域的传热计算则采用局部热平衡（LTE）模型。复杂的石墨通道结构及其对燃料盐流动的阻力通过孔隙率和渗透率来表征。该模型已通过公开的熔盐反应堆（MSRE）数据进行了验证。预测的温度和活性堆芯压降与已报道的参考值吻合良好。最热通道温度的偏差为0.3 K，堆芯压降的偏差为2.623%。对于堆芯的轴向温度分布，石墨峰值温度差约为 0.51 K，出口处的燃料盐温度差约为 0.46 K。</p></div>
+          <div><h3>English abstract</h3><p lang="en">In this paper, a thermal-hydraulic model of a graphite-moderated channel-type molten salt reactor (GMC-MSR) is developed using a porous-medium formulation to predict the temperature, velocity, and pressure distributions within the reactor. According to the heat transfer characteristics of different regions, a local thermal non-equilibrium (LTNE) model is employed in the active core to solve for the temperature distributions of the graphite moderator and the fuel salt separately. A local thermal equilibrium (LTE) model is adopted for the heat transfer calculation in the remaining regions. The complex graphite channel structure and its resistance to the fuel salt flow are characterized by the porosity and permeability. The model is verified against publicly available MSRE data. The predicted temperatures and active-core pressure drop agree with the reported reference values. The deviation in the hottest channel temperature is 0.3 K, and the deviation in the core pressure drop is 2.623%. For the axial temperature profile in the core, the peak graphite temperature difference is approximately 0.51 K, and the fuel salt temperature difference at the outlet is approximately 0.46 K.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2130581158768508928" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.113082" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2130581158768508928" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="材料试验堆板状燃料性能程序maia maia: the 3d fuel performance code of the pleiades platform dedicated to the simulation of materials testing reactor fuels 板燃料热机械 annals of nuclear energy · 2026-12-03 · gentien marois, denis lorenzo, allan germain 近30天未读回溯 燃料芯体 fuel meat 燃料板中含燃料的内部区域，其肿胀会改变包壳应力。 把相互作用层、包壳氧化和燃料芯体肿胀集成到多种几何层级。">
+      <header class="paper-head">
+        <span class="number">07</span>
+        <div>
+          <div class="chips"><span>板燃料热机械</span><span>近30天未读回溯</span></div>
+          <h2>材料试验堆板状燃料性能程序MAIA</h2>
+          <p class="title-en">MAIA: the 3D fuel performance code of the PLEIADES platform dedicated to the simulation of materials testing reactor fuels</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-12-03 · Gentien Marois, Denis Lorenzo, Allan Germain</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>MAIA覆盖薄板辐照热机械和物理化学行为，作者汇总与DART及试验的对照。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>把相互作用层、包壳氧化和燃料芯体肿胀集成到多种几何层级。</li></ul></section>
+        <section><h3>不足</h3><ul><li>摘要未列各验证案例的误差与输入。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>用Mechanical同一膨胀场比较二维截面与三维板的边缘应变。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。摘要未列各验证案例的误差与输入。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>燃料芯体<small>fuel meat</small></h4><p>燃料板中含燃料的内部区域，其肿胀会改变包壳应力。</p><p class="context"><b>本文语境</b> 把相互作用层、包壳氧化和燃料芯体肿胀集成到多种几何层级。</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>材料试验堆用于燃料与结构材料鉴定及医用放射性同位素生产，其燃料具有薄板几何特征。本文介绍MAIA程序，用于模拟研究堆燃料辐照下的热机械与物理化学耦合行为。MAIA属于法国原子能和替代能源委员会开发燃料性能程序的PLEIADES平台。论文介绍热工水力和热机械求解模型，以及描述相互作用层生长、包壳氧化和燃料芯体肿胀的物理化学模型。程序支持二维、三维和燃料元件几何，涵盖多种铝合金及带涂层或无涂层的弥散U₃Si₂和UMo燃料，可后处理应力、应变和体积分数。作者新增热机械解析校核算例，回顾了与阿贡国家实验室DART程序的基准比较和实验对照。相关验证已有论文或会议报告，提升了程序可信度。</p></div>
+          <div><h3>English abstract</h3><p lang="en">Material Testing Reactors (MTRs) play a central role in the qualification of fuels and structural materials, as well as in the production of medical radioisotopes. Fuels used in this type of reactors have a specific geometry, featuring thin plates. The aim of this article is to present the MAIA fuel code, which is designed to simulate the coupled thermomechanical and physicochemical behaviour of research reactor fuel under irradiation. MAIA code is part of the PLEIADES platform, the CEA software environment for developing fuel performance codes. This article presents the thermomechanical models implemented in MAIA (thermal–hydraulic solution, thermomechanical solution) as well as the physicochemical models which describe the main physical phenomena occurring during irradiation in MTR reactors: growth of the interaction layer, oxidation of the cladding and swelling of the meat. The scope of MAIA is then detailed with the available geometries (2D, 3D and fuel element), the available materials (various aluminium alloys, dispersed U3Si2 and UMo fuels, coated or not) and the post-processing capabilities (stress, strain, volume fraction, etc.). Finally, this article exhibits the validation of the code by introducing new analytical thermomechanical verifications tests and reminding previous validations. This validation is composed of benchmarks against the DART code, developed at Argonne National Laboratory and comparisons with experimental results. All the validation has already been presented in articles or conferences and enhance the reliability of the code.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2129707105941815296" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.113050" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2129707105941815296" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="液态金属堵流子通道程序lmb-sac development and validation of the lmb-sac subchannel code for liquid-metal anomalies: multi-property physics and conjugate blockage models 共轭换热 annals of nuclear energy · 2026-11-30 · qijian chen, jing qiu, xin huang, jinbiao zhang, yongquan wang, xingkang su, guan wang, long gu 近30天未读回溯 共轭传热 conjugate heat transfer 联立固体导热与流体传热，文中保留冷热壁差异。 在全轴向域同时处理反向流动和棒内周向热量重分配。">
+      <header class="paper-head">
+        <span class="number">08</span>
+        <div>
+          <div class="chips"><span>共轭换热</span><span>近30天未读回溯</span></div>
+          <h2>液态金属堵流子通道程序LMB-SAC</h2>
+          <p class="title-en">Development and validation of the LMB-SAC subchannel code for liquid-metal anomalies: Multi-property physics and conjugate blockage models</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-11-30 · Qijian Chen, Jing Qiu, Xin Huang, Jinbiao Zhang, Yongquan Wang, Xingkang Su, Guan Wang, Long Gu</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>六个中心子通道封堵时，计入棒内导热使壁温均方根误差由93.3降至30.0℃。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>在全轴向域同时处理反向流动和棒内周向热量重分配。</li></ul></section>
+        <section><h3>不足</h3><ul><li>共轭模型仍有29.9～51.3℃正偏差。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>用显式导热模型分离热源分布与尾流闭合对误差的贡献。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。共轭模型仍有29.9～51.3℃正偏差。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>共轭传热<small>conjugate heat transfer</small></h4><p>联立固体导热与流体传热，文中保留冷热壁差异。</p><p class="context"><b>本文语境</b> 在全轴向域同时处理反向流动和棒内周向热量重分配。</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>对于液态金属快堆而言，从紧密排列的燃料组件中可靠地散热是一项核心安全要求。低流速或局部阻塞会导致冷却极不均匀，然而，基于仅下游流动和均匀棒表面热通量的传统子通道模型无法模拟上游耦合、内部流动反转或热量在固体中的重新分布。本研究开发了液态金属阻塞子通道代码（LMB-SAC），这是一种适用于钠、铅铋共晶体（LBE）和铅的集总参数代码。质量、轴向动量和焓守恒与温度相关的流体性质耦合。牛顿求解器覆盖整个轴向域，并同时求解有符号的质量流量、压力、焓、浮力和轴向导热。该模型还考虑了低普朗特数输运、分布式阻塞阻力、多层径向和周向棒导热、局部棒-流体耦合以及保守的尾流热释放。这些阻塞特定模型，连同全轴向符号流求解器，构成了LMB-SAC相对于现有液态金属子通道代码的主要增量贡献；其余守恒框架和封闭关系遵循既定方法。未按实测温度拟合系数时，无堵塞铅铋棒束92.8%的预测温度与测量值相差不超过20℃。极低流量下有五个内部控制体出现反向流动。六个中心子通道被不透流固体堵塞时，共轭模型再现了实验冷热壁分区，使非共轭模型的均方根误差从93.3℃降至30.0℃，但仍存在29.9～51.3℃的系统性高估。逐通道汇总后，流向动量通量变化的束平均贡献为1.2 kPa，占总压降1.4%，单通道最大值25.9 kPa。联立动量、能量和共轭传热使子通道分析可覆盖低流量逆流和严重局部堵塞。作者认为，在所述闭合关系适用范围内，对逆流峰值壁温和固体堵塞壁温偏差进行保守处理后，该方法可用于液态金属堆燃料组件热工设计与安全分析。</p></div>
+          <div><h3>English abstract</h3><p lang="en">Reliable heat removal from tightly packed fuel assemblies is a central safety requirement for liquid-metal fast reactors. Low flow or a local obstruction can produce strongly nonuniform cooling, yet conventional subchannel formulations based on downstream-only flow and uniform rod-surface heat flux cannot represent upstream coupling, internal flow reversal, or heat redistribution through the solid. This work develops the Liquid-Metal Blockage Sub-Channel Code (LMB-SAC), a lumped-parameter code for sodium, lead–bismuth eutectic (LBE), and lead. Mass, axial-momentum, and enthalpy conservation are coupled to temperature-dependent fluid properties. A Newton solver covers the full axial domain and solves signed mass flow, pressure, enthalpy, buoyancy, and axial conduction together. The formulation also includes low-Prandtl-number transport, distributed blockage resistance, multilayer radial and circumferential rod conduction, local rod–fluid coupling, and conservative wake heat release. These blockage-specific models, together with the full-axial signed-flow solver, constitute the principal incremental contributions of LMB-SAC relative to existing liquid-metal subchannel codes; the remaining conservation framework and closure relations follow established methods. Without fitting coefficients to measured temperatures, 92.8% of the predictions for an unblocked LBE bundle are within 20°C of the measurements. The extreme low-flow calculation resolves five internal control volumes with reversed flow. For an impermeable blockage closing six central subchannels, conjugate heat transfer preserves the measured hot–cold wall partition and reduces the root-mean-square error (RMSE) from 93.3°C with a non-conjugate rod formulation to 30.0°C (the wall temperatures retain a consistent positive bias of 29.9–51.3°C). Aggregated channel by channel, the streamwise momentum-flux change contributes a bundle average of 1.2kPa (1.4% of the total pressure drop), with a maximum single-channel value of 25.9kPa. Coupling momentum and energy with conjugate heat transfer extends assembly-scale subchannel analysis to low-flow reversal and severe local blockage. Subject to the stated closure limits, and with explicit conservative treatment of peak wall temperature under reversed flow and of the wall-temperature bias under solid blockage, LMB-SAC is suitable for thermal-hydraulic design and safety analysis of liquid-metal reactor fuel assemblies.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2128833111554359296" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.113022" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2128833111554359296" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="lstf小破口失水试验的堆芯出口温度 cfd simulation of core exit temperature behavior during lstf small-break loca experiment 实验与cfd nuclear engineering and design · 2026-12-02 · yuria okagaki, takeshi takeda, akira satou, yuki wada, satoshi abe, kyoko ichihara, hitoshi shiotani 近30天未读回溯 堆芯出口温度 core exit temperature 出口测点记录的流体温度，受混合与输运路径影响。 将二次流与出口结构对蒸汽到达测点路径的影响联系起来。">
+      <header class="paper-head">
+        <span class="number">09</span>
+        <div>
+          <div class="chips"><span>实验与CFD</span><span>近30天未读回溯</span></div>
+          <h2>LSTF小破口失水试验的堆芯出口温度</h2>
+          <p class="title-en">CFD simulation of core exit temperature behavior during LSTF small-break LOCA experiment</p>
+          <p class="meta">Nuclear Engineering and Design · 2026-12-02 · Yuria Okagaki, Takeshi Takeda, Akira Satou, Yuki Wada, Satoshi Abe, Kyoko Ichihara, Hitoshi Shiotani</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>CFD高估20个测点的出口温度，平均绝对误差39.7 K，均方根误差42.1 K。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>将二次流与出口结构对蒸汽到达测点路径的影响联系起来。</li></ul></section>
+        <section><h3>不足</h3><ul><li>计算覆盖选定阶段，入口边界直接影响温度差。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>以测点温度和响应时滞双重检验结构简化。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。计算覆盖选定阶段，入口边界直接影响温度差。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>堆芯出口温度<small>core exit temperature</small></h4><p>出口测点记录的流体温度，受混合与输运路径影响。</p><p class="context"><b>本文语境</b> 将二次流与出口结构对蒸汽到达测点路径的影响联系起来。</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>在许多国家，堆芯出口温度（CET）被用作启动事故管理（AM）操作的关键参数，用于检测压水反应堆（PWR）事故期间的堆芯温度异常变化。由于堆芯内各种热工水力现象都会影响事故期间的CET变化，因此CET被用于将事故响应程序从防止堆芯损坏转向防止安全壳失效。以往的研究表明，CET的上升速度可能慢于包壳表面温度（CST），并且这种延迟时间和温差可能是由三维流动效应造成的。因此，本研究旨在利用计算流体动力学（CFD）模拟，阐明典型事故场景下与CET变化相关的三维热工水力行为。特别是，本研究考察了堆芯出口区域二次流和周围结构的影响，以补充实验结果。本次模拟的目标是模拟2023年在日本原子能研究开发机构（JAEA）大型试验装置（LSTF）进行的1%压力容器顶部封头小破口失水事故（LOCA）试验。该试验假设应急堆芯冷却系统的高压注入（HPI）系统完全失效。本研究重点关注堆芯暴露期间堆芯温度显著升高的典型阶段，并针对该阶段施加了堆芯顶部质量流量、温度和压力等边界条件。结果表明，CFD模拟在所有20个测量点均高估了实验测得的堆芯出口温度（CET），平均绝对误差（MAE）为39.7 K，均方根误差（RMSE）为42.1 K。此外，研究还表明，由于周围结构几何形状引起的流动通道化导致二次流，来自堆芯的蒸汽可能无法直接到达CET测量点。本研究为 CET 行为及相关的热工水力现象提供了有益的见解。</p></div>
+          <div><h3>English abstract</h3><p lang="en">Core exit temperature (CET) is used in many countries as a crucial parameter to initiate accident management (AM) operator actions by detecting core temperature excursions during accidents in pressurized water reactors (PWRs). Because various thermal-hydraulic phenomena in the core influence CET behavior during an accident, the CET is used to switch accident response procedures from preventing core damage to preventing containment failure. Previous studies have indicated that CET may rise more slowly than the cladding surface temperature (CST), and that the delay time and temperature difference may be caused by three-dimensional flow effects. Therefore, this study aimed to clarify the three-dimensional thermo-hydraulic behavior associated with CET behavior during representative accident scenarios using computational fluid dynamics (CFD) simulations. In particular, the effects of secondary flows and surrounding structures in the core outlet region were investigated to complement the experimental findings. The simulation target was a 1% vessel upper-head small-break loss-of-coolant accident (LOCA) experiment conducted at the Large-Scale Test Facility (LSTF) of the Japan Atomic Energy Agency (JAEA) in 2023. The experiment assumed a complete failure of the high-pressure injection (HPI) system of the emergency core cooling system. This study focused on a representative period during core uncovery in which the core temperature increased significantly, and boundary conditions such as the mass flow rate, temperature, and pressure at the top of the core were applied for that period. As a result, the CFD simulation overestimated the experimentally measured CETs at all 20 locations, with a mean absolute error (MAE) of 39.7 K and a root mean square error (RMSE) of 42.1 K. Furthermore, it was clarified that steam from the core may not directly reach the CET measurement points because of secondary flows associated with flow canalization due to the geometry of the surrounding structures. This study provides useful insights into CET behavior and the associated thermal-hydraulic phenomena.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2128821233897799680" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.nucengdes.2026.115287" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2128821233897799680" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="大破口失水事故的可解释混合代理模型 an interpretable hybrid surrogate model for lbloca accident prediction 降阶与不确定性 annals of nuclear energy · 2026-11-30 · peiyu yu, deyan kong, jiaxin hu, yifu wang, jie cheng, di wu, jianjun wang 近30天未读回溯 分位数 quantile 表征分布指定比例的位置，本文用来检查高温尾部。 分阶段归因与秩相关交叉检查安全壳压力的贡献。">
+      <header class="paper-head">
+        <span class="number">10</span>
+        <div>
+          <div class="chips"><span>降阶与不确定性</span><span>近30天未读回溯</span></div>
+          <h2>大破口失水事故的可解释混合代理模型</h2>
+          <p class="title-en">An interpretable hybrid surrogate model for LBLOCA accident prediction</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-11-30 · Peiyu Yu, Deyan Kong, Jiaxin Hu, Yifu Wang, Jie Cheng, Di Wu, Jianjun Wang</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>与七类网络比较后，模型整体精度接近最优基线，但峰温第95百分位仍低估29.82 K。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>分阶段归因与秩相关交叉检查安全壳压力的贡献。</li></ul></section>
+        <section><h3>不足</h3><ul><li>模型归因受训练样本影响，尾部偏差需独立核验。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>在高分位评估时考虑显式裕量或采用非对称训练目标。</li></ul><b>分析推导</b><ul><li>同样本比较POD与序列模型并单列上分位偏差。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。模型归因受训练样本影响，尾部偏差需独立核验。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>分位数<small>quantile</small></h4><p>表征分布指定比例的位置，本文用来检查高温尾部。</p><p class="context"><b>本文语境</b> 分阶段归因与秩相关交叉检查安全壳压力的贡献。</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>最佳估计加不确定性（BEPU）方法广泛应用于核电站安全评估，但热工水力模拟的高昂计算成本限制了其在实际不确定性分析中的应用。尽管数据驱动的代理模型能够加速事故预测，但传统的单网络架构特征提取能力有限，且物理可解释性较差。本研究开发了一种混合多层感知器（MLP）-Transformer-长短期记忆网络（LSTM）代理模型，用于预测大破口失水事故（LBLOCA）瞬态过程中的包壳峰值温度（PCT）轨迹。建立了一个多阶段SHAP可解释性框架，用于量化各阶段参数对模型预测的贡献。通过拉丁超立方抽样，针对一座1000 MW压水反应堆生成了包含11个不确定参数的LBLOCA瞬态样本。共享的MLP前端嵌入了这些输入，并行的Transformer和LSTM分支增加了非线性能力，并采用贝叶斯优化进行超参数调优。针对七个深度学习基准测试，该模型达到了与最强模型相当的准确度，并且其预测轨迹在输入扰动下相对于纯净输入参考值平滑变化。分阶段SHAP分析表明，安全壳压力是预测PCT的主要贡献因素，且这种贡献具有阶段依赖性，这得到了基于模拟数据库计算的无模型秩相关性的证实。该框架可作为BEPU类型研究中可解释的筛选和灵敏度分析工具。所提出的模型低估了模拟峰值的第95百分位数29.82 K，因此，在验收比较中使用的上限估计值需要在该分位数处留出约30 K的明确裕度，或者采用非对称训练目标。</p></div>
+          <div><h3>English abstract</h3><p lang="en">Best Estimate Plus Uncertainty (BEPU) methods are extensively utilized for nuclear power plant safety evaluation, yet the high computational cost of thermal–hydraulic simulations restricts practical uncertainty analysis applications. Although data-driven surrogate models accelerate accident prediction, conventional single-network architectures show limited feature extraction capability and poor physical interpretability. This study develops a hybrid MLP–Transformer–LSTM surrogate model for predicting the peak cladding temperature (PCT) trajectory during large-break loss-of-coolant accident (LBLOCA) transients. A multi-stage SHAP interpretability framework is established to quantify stage-dependent parameter contributions to the model predictions. LBLOCA transient samples with eleven uncertain parameters are generated via Latin hypercube sampling for a 1000 MW pressurized water reactor, a shared MLP front end embeds these inputs, parallel Transformer and LSTM branches add nonlinear capacity, and Bayesian optimization is adopted for hyperparameter tuning. Against seven deep learning benchmarks, the model achieves accuracy comparable to the strongest, and its predicted trajectory varies smoothly under input perturbations relative to the clean-input reference. Staged SHAP analysis demonstrates that containment pressure is the dominant attributed contributor to the predicted PCT in a stage-dependent manner, corroborated by model-free rank correlations computed on the simulation database. The framework serves as an interpretable screening and sensitivity tool within BEPU-type studies. The proposed model under-predicts the 95th percentile of the simulated peak by 29.82 K, so an upper estimate used in an acceptance comparison requires an explicit margin of the order of 30 K at that quantile, or an asymmetric training objective.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2128833128553873408" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.113072" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2128833128553873408" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="核燃料组件定位格架静态屈曲特性评估及敏感性分析  格架接触与屈曲 力学学报 · 2026 · 段浩东 段书用 何瑞 康君伟 周明 张坤 任全耀 韦凯
+duan haodong;duan shuyong;he rui;kang junwei;zhou ming;zhang kun;ren quanyao;wei kai(college of mechanical and vehicle engineering,hunan university,changsha 410082,china;school of mechanical engineering,hebei university of technology,tianjin 300401,china;state key laboratory of advanced nuclear energy technology,nuclear power institute of china,chengdu 610213,china) 2026年刊，首次上线日期未核 全局敏感性 global sensitivity 在输入变化区间评估输出方差贡献，本文分别针对载荷和位移。 发现屈曲位移主要受摩擦和夹持力控制，两项指数和为93.75%。">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>格架接触与屈曲</span><span>2026年刊，首次上线日期未核</span></div>
+          <h2>核燃料组件定位格架静态屈曲特性评估及敏感性分析</h2>
+          
+          <p class="meta">力学学报 · 2026 · 段浩东 段书用 何瑞 康君伟 周明 张坤 任全耀 韦凯
+Duan Haodong;Duan Shuyong;He Rui;Kang Junwei;Zhou Ming;Zhang Kun;Ren Quanyao;Wei Kai(College of Mechanical and Vehicle Engineering,Hunan University,Changsha 410082,China;School of Mechanical Engineering,Hebei University of Technology,Tianjin 300401,China;State Key Laboratory of Advanced Nuclear Energy Technology,Nuclear Power Institute of China,Chengdu 610213,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>试验校核后，多输出高斯过程与Sobol分析显示，摩擦、条带厚度、夹持力和模量的载荷敏感性指数和达99.27%。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>发现屈曲位移主要受摩擦和夹持力控制，两项指数和为93.75%。</li></ul></section>
+        <section><h3>不足</h3><ul><li>敏感性排序取决于输入范围和相关性。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>用独立夹持水平检验简化弹簧接触模型能否同时预测峰值载荷和位移。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。敏感性排序取决于输入范围和相关性。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>全局敏感性<small>global sensitivity</small></h4><p>在输入变化区间评估输出方差贡献，本文分别针对载荷和位移。</p><p class="context"><b>本文语境</b> 发现屈曲位移主要受摩擦和夹持力控制，两项指数和为93.75%。</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>静态屈曲载荷是评价核燃料组件定位格架结构稳定性和基础承载能力的重要指标.然而,定位格架的屈曲特性受到材料特性、几何参数以及装配精度等诸多不确定性因素影响,导致关键影响因素难以定量识别,进而影响结构设计与参数优化.因此,本文围绕定位格架屈曲特性评估及敏感性分析开展研究.首先,建立定位格架的数值分析模型,并开展屈曲实验获取其屈曲特性,验证了数值模型的有效性.进一步,基于多输出高斯过程(MOGP)构建屈曲响应的代理模型,结合Sobol全局敏感性分析方法,系统量化材料、几何、夹持力及摩擦参数对屈曲特性的影响程度,从而识别关键影响因素并量化其对屈曲特性的贡献度.研究结果表明:摩擦系数、条带厚度、夹持力和Zr4杨氏模量是影响定位格架屈曲载荷的主要因素,其敏感性指数之和达99.27%;屈曲位移主要取决于摩擦系数和夹持力,其敏感性指数之和达93.75%.本文定量识别了定位格架静态屈曲响应的关键影响因素,可为定位格架结构设计、参数优先级控制和可靠性优化提供参考.</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204744839" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204744839" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="核燃料棒组装过程中的变形行为与优化控制方法  燃料棒装配接触 今日自动化 · 2026 · 王曲直 2026年刊，首次上线日期未核 夹持力 clamping force 格架对棒的约束载荷，与摩擦共同影响装配变形。 把接触摩擦、夹持速度耦合及几何公差关联到不同变形指标。">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>燃料棒装配接触</span><span>2026年刊，首次上线日期未核</span></div>
+          <h2>核燃料棒组装过程中的变形行为与优化控制方法</h2>
+          
+          <p class="meta">今日自动化 · 2026 · 王曲直</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>多体仿真与试验表明，调节侧向力并补偿公差累积可降低组装弓曲及定位偏差。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>把接触摩擦、夹持速度耦合及几何公差关联到不同变形指标。</li></ul></section>
+        <section><h3>不足</h3><ul><li>摘要缺少干预前后误差和重复试验离散度。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>在Mechanical中比较等效支承与局部实体的插入力及卸载残余弓曲。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。摘要缺少干预前后误差和重复试验离散度。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>夹持力<small>clamping force</small></h4><p>格架对棒的约束载荷，与摩擦共同影响装配变形。</p><p class="context"><b>本文语境</b> 把接触摩擦、夹持速度耦合及几何公差关联到不同变形指标。</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>核燃料组件组装过程中,燃料棒因接触摩擦、工艺参数及制造公差等易产生弓曲、端部定位偏差及侧向挠度等变形,威胁其服役可靠性。针对该问题,研究通过力学建模与试验分析,揭示了燃料棒与格架接触摩擦诱发的弓曲机理、夹持力与插入速度耦合引发的端部偏差成因,以及组件公差累积导致的侧向挠度特性。基于此,提出柔顺力位协同控制策略以动态调节侧向接触力,设计多目标优化算法平衡插入速度与夹持力参数,并构建在线测量自适应补偿方法以修正公差累积效应。通过多体动力学仿真与试验验证,结果表明优化控制方法显著抑制了燃料棒变形,提升了组装几何精度。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7203869646" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7203869646" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="三维随机特征线输运计算的一致性cmfd加速方法  moc与中子输运 原子能科学技术 · 2026 · 史锦康 贺清明 郑琪 曹良志
+shi jinkang;he qingming;zheng qi;cao liangzhi(school of nuclear science and technology,xi’an jiaotong university,xi’an 710049,china) 2026年刊，首次上线日期未核 粗网有限差分 coarse mesh finite difference 在较粗网格上求解低阶平衡方程，本文用于加速源迭代。 将随机特征线端点净流残差转为伪吸收项，并用统计窗口减小涨落。">
+      <header class="paper-head">
+        <span class="number">03</span>
+        <div>
+          <div class="chips"><span>MOC与中子输运</span><span>2026年刊，首次上线日期未核</span></div>
+          <h2>三维随机特征线输运计算的一致性CMFD加速方法</h2>
+          
+          <p class="meta">原子能科学技术 · 2026 · 史锦康 贺清明 郑琪 曹良志
+SHI Jinkang;HE Qingming;ZHENG Qi;CAO Liangzhi(School of Nuclear Science and Technology,Xi’an Jiaotong University,Xi’an 710049,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>NECP-MCX在C5G7-3D非活跃代加速最高5.67倍，扩展题为2.31～2.49倍。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>将随机特征线端点净流残差转为伪吸收项，并用统计窗口减小涨落。</li></ul></section>
+        <section><h3>不足</h3><ul><li>非活跃代加速比只覆盖裂变源收敛阶段。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>固定统计精度比较总墙钟时间、局部功率与端点守恒残差。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。非活跃代加速比只覆盖裂变源收敛阶段。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>粗网有限差分<small>coarse mesh finite difference</small></h4><p>在较粗网格上求解低阶平衡方程，本文用于加速源迭代。</p><p class="context"><b>本文语境</b> 将随机特征线端点净流残差转为伪吸收项，并用统计窗口减小涨落。</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>针对三维随机特征线输运计算中裂变源收敛较慢的问题,建立了一种一致性粗网有限差分(consistent CMFD)加速方法。该方法在粗网面中子净流统计之外,引入活跃长度起止端点中子流贡献,将端点平衡残差转化为粗网方程中的伪吸收修正,以保持粗网方程与随机特征线输运守恒的一致性;采用统计窗口以降低统计涨落对粗网方程的影响;将该加速方法在NECP-MCX程序中实现,并利用C5G7-3D与C5G7-3D Extension基准题进行了数值验证。结果表明,在保持计算精度的前提下,C5G7-3D基准题中非活跃代计算加速比可达5.67,C5G7-3D Extension基准题中非活跃代计算加速比为2.31~2.49。所提出的一致性CMFD方法能够在保持计算精度的同时,有效加速三维随机特征线临界计算的裂变源收敛。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204949089" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204949089" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="物理信息粗网格方法与全堆芯精细化热工分析  热工模型简化 原子能科学技术 · 2026 · 丁冠群 傅俊森 肖瑶 顾汉洋
+ding guanqun;fu junsen;xiao yao;gu hanyang(school of mechanical engineering,shanghai jiao tong university,shanghai 200240,china;key laboratory of nuclear power systems and equipment of ministry of education,shanghai jiao tong university,shanghai 200240,china;state key laboratory of nuclear power safety technology and equipment,shanghai jiao tong university,shanghai 200240,china) 2026年刊，首次上线日期未核 粗网格 coarse mesh 以较大的控制体代表流场，本文通过附加源项表示细小构件。 把格架与绕丝的亚网格效应带入单相和两相计算。">
+      <header class="paper-head">
+        <span class="number">04</span>
+        <div>
+          <div class="chips"><span>热工模型简化</span><span>2026年刊，首次上线日期未核</span></div>
+          <h2>物理信息粗网格方法与全堆芯精细化热工分析</h2>
+          
+          <p class="meta">原子能科学技术 · 2026 · 丁冠群 傅俊森 肖瑶 顾汉洋
+DING Guanqun;FU Junsen;XIAO Yao;GU Hanyang(School of Mechanical Engineering,Shanghai Jiao Tong University,Shanghai 200240,China;Key Laboratory of Nuclear Power Systems and Equipment of Ministry of Education,Shanghai Jiao Tong University,Shanghai 200240,China;State Key Laboratory of Nuclear Power Safety Technology and Equipment,Shanghai Jiao Tong University,Shanghai 200240,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>物理信息粗网格方法以流型和经验关系修正源项，作者报告相对CFD计算效率提高约三个数量级。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>把格架与绕丝的亚网格效应带入单相和两相计算。</li></ul></section>
+        <section><h3>不足</h3><ul><li>需核对硬件、精度目标与计算域是否相同。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>用Fluent精细棒束对照粗网格的热点位置和压降。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>粗网格<small>coarse mesh</small></h4><p>以较大的控制体代表流场，本文通过附加源项表示细小构件。</p><p class="context"><b>本文语境</b> 把格架与绕丝的亚网格效应带入单相和两相计算。</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>传统安全分析方法和计算流体力学(CFD)方法难以满足精细化反应堆瞬态安全分析的需要,为此本文提出了物理信息粗网格方法(PICM)。PICM采用粗网格计算,依托流型图与经验模型修正壁面及相间源项,并引入附加模型描述绕丝、格架等精细结构所致效应。结果表明,PICM预测值与单相及两相实验数据吻合良好,能有效捕捉关键热工现象,计算效率较CFD方法提高了约3个数量级,且具有良好几何适应性。PICM已成功应用于带格架小型压水堆及带绕丝铅铋快堆全堆芯稳、瞬态计算,并实现了铅铋快堆全堆芯精细化氧化腐蚀沉积耦合分析。PICM可视作一种高效CFD或精细化子通道方法,为反应堆精细化设计与多物理耦合分析提供新尺度选择。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204565187" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204565187" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="先进核反应堆haynes 230结构材料高温非弹性响应及蠕变-疲劳损伤评估研究  高温结构 强度与环境 · 2026 · 张芯 杜柔 魏悦广 刘小明
+zhang xin;du rou;wei yueguang;liu xiaoming(the state key laboratory of nonlinear mechanics,institute of mechanics,chinese academy of sciences,beijing 100190,china;school of engineering science,university of chinese academy of sciences,beijing 100049,china;college of engineering,peking university,beijing 100871,china) 2026年刊，首次上线日期未核 应力松弛 stress relaxation 受约束材料的应力随时间衰减，本文在接管根部追踪。 在同一接管根部比较两类载荷的损伤主导机制。">
+      <header class="paper-head">
+        <span class="number">05</span>
+        <div>
+          <div class="chips"><span>高温结构</span><span>2026年刊，首次上线日期未核</span></div>
+          <h2>先进核反应堆Haynes 230结构材料高温非弹性响应及蠕变-疲劳损伤评估研究</h2>
+          
+          <p class="meta">强度与环境 · 2026 · 张芯 杜柔 魏悦广 刘小明
+ZHANG Xin;DU Rou;WEI Yueguang;LIU Xiaoming(The State Key Laboratory of Nonlinear Mechanics,Institute of Mechanics,Chinese Academy of Sciences,Beijing 100190,China;School of Engineering Science,University of Chinese Academy of Sciences,Beijing 100049,China;College of Engineering,Peking University,Beijing 100871,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>800℃圆筒接管模型中，长时保载使根部最大等效应力从70降至33 MPa，短周期下疲劳贡献增加。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>在同一接管根部比较两类载荷的损伤主导机制。</li></ul></section>
+        <section><h3>不足</h3><ul><li>借用A617损伤包络评估Haynes 230带来材料迁移误差。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>Mechanical以独立松弛曲线验证本构，再比较局部实体与壳模型的应变范围。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。借用A617损伤包络评估Haynes 230带来材料迁移误差。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>应力松弛<small>stress relaxation</small></h4><p>受约束材料的应力随时间衰减，本文在接管根部追踪。</p><p class="context"><b>本文语境</b> 在同一接管根部比较两类载荷的损伤主导机制。</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>针对先进核能系统中Haynes 230合金高温结构的非弹性响应与寿命评估问题,基于统一黏塑性本构模型框架,对800℃下圆筒-接管典型结构开展高温非弹性分析。设置长时保载和对称循环两类典型工况,研究接管根部的应力松弛、非弹性变形及疲劳-蠕变损伤特征。结果表明:长时保载工况下,接管根部最大Mises应力由70 MPa降至33 MPa,表现出明显的高温应力松弛;对称循环工况下,正、负载荷峰值对应的最大Mises应力为241 MPa。两类工况的损伤控制区域均集中于圆筒-接管连接根部。基于Haynes 230合金低周疲劳和蠕变断裂数据计算了疲劳与蠕变寿命分数,并采用A617合金疲劳-蠕变损伤包络线进行损伤交互评估。结果显示,长时保载工况以蠕变损伤为主,而短周期对称循环工况中疲劳损伤贡献明显增加。研究结果可为Haynes 230合金高温结构的非弹性分析及疲劳-蠕变完整性评定提供参考。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204970731" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204970731" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article></div><div class="empty" id="empty">没有找到匹配的文献。</div><section class="research"><div class="eyebrow">ANALYSIS · 基于当日摘要的独立判断</div><h2>研究判断与发文机会</h2><p class="research-lede">从本批资料选取可用测量或公开基准检验的研究问题。</p><article class="opportunity">
+          <div class="opportunity-head"><span>优先核对公开试验输入</span><h3>格架接触简化的适用范围</h3></div>
+          <div class="opportunity-grid">
+            <section><h4>研究空白</h4><p>定位格架的整体屈曲和单棒装配变形分别已有模型。简化弹簧能否在不同夹持力下兼顾插入力、残余弓曲与屈曲位移，仍需逐项核验。</p></section>
+            <section><h4>为什么值得开展</h4><p>给出能够跨工况复用的接触模型及误差界限。</p></section>
+            <section><h4>建议工作</h4><ol><li>核对试样几何和完整载荷位移曲线。</li><li>以单栅元刚度与拉棒力标定，用不同夹持力下的静压或装配试验独立验证。</li></ol></section>
+            <section><h4>可形成的论文贡献</h4><ul><li>对比实体接触与等效支承，报告整体响应和局部位移偏差。</li></ul></section>
+          </div>
+          <details><summary>查看当日文献依据与主要风险</summary><div class="evidence-grid"><div><h4>当日文献依据</h4><ul><li>维普定位格架屈曲与燃料棒组装试验摘要</li><li>倾斜落棒梁模型的摩擦接触分析</li></ul></div><div><h4>主要风险</h4><ul><li>初始间隙、夹持力与摩擦系数可能产生相似的全局力曲线。</li></ul></div></div></details>
+        </article><article class="opportunity">
+          <div class="opportunity-head"><span>具备局部参考量后开展</span><h3>逐棒热源与粗网格换热的误差分解</h3></div>
+          <div class="opportunity-grid">
+            <section><h4>研究空白</h4><p>逐棒RMC和基于源项修正的粗网格计算已有研究。局部最高温度偏差仍可能同时来自径向中子泄漏与热工几何均匀化。</p></section>
+            <section><h4>为什么值得开展</h4><p>在守恒移交的基础上，量化核热耦合中各简化层对局部结果的贡献。</p></section>
+            <section><h4>建议工作</h4><ol><li>保持积分功率一致，用同一热模型比较逐棒与均匀热源。</li><li>固定热源再比较显式流道与粗网格模型，记录热点位置和守恒。</li></ol></section>
+            <section><h4>可形成的论文贡献</h4><ul><li>用可复核对照区分热源映射误差和热工模型误差。</li></ul></section>
+          </div>
+          <details><summary>查看当日文献依据与主要风险</summary><div class="evidence-grid"><div><h4>当日文献依据</h4><ul><li>RMC逐棒热工燃耗耦合与物理信息粗网格摘要</li><li>液态金属堵塞子通道中共轭与非共轭结果对照</li></ul></div><div><h4>主要风险</h4><ul><li>只核对出口温度会掩盖局部壁温偏差。</li></ul></div></div></details>
+        </article><article class="opportunity">
+          <div class="opportunity-head"><span>先确认可用的独立回路工况</span><h3>稀疏测温下的热峰值与流量重构</h3></div>
+          <div class="opportunity-grid">
+            <section><h4>研究空白</h4><p>已经有浅层循环解码器用DYNASTY测温重构自然循环状态。模型在流量反向或入口扰动下的峰值误差值得用同一数据划分比较。</p></section>
+            <section><h4>为什么值得开展</h4><p>明确传感器布局、工况留出方式和模型选择对峰值可辨识性的影响。</p></section>
+            <section><h4>建议工作</h4><ol><li>以整个试验工况留出，固定测点布局。</li><li>对照POD基线与循环解码器，记录流量反向时刻和最高温度误差。</li></ol></section>
+            <section><h4>可形成的论文贡献</h4><ul><li>对同一试验的平均误差、极值和响应时刻进行配对评估。</li></ul></section>
+          </div>
+          <details><summary>查看当日文献依据与主要风险</summary><div class="evidence-grid"><div><h4>当日文献依据</h4><ul><li>DYNASTY浅层循环解码器研究</li><li>大破口失水代理模型的高分位偏差</li></ul></div><div><h4>主要风险</h4><ul><li>训练参考场来自系统模型，实测独立验证只能覆盖实际布置的测点。</li></ul></div></div></details>
+        </article><p class="research-note">这些判断用于筛选课题，不等同于系统性查新或论文可发表性保证。正式立项前仍需阅读全文、检索同题工作并确认可获得的几何、材料、边界条件与验证数据。</p></section><section class="research web-research"><div class="eyebrow">WEB PRIOR-ART SCAN · 联网查新后的二次判断</div><h2>相关工作查新与二次研究判断</h2><p class="research-lede">逐一核对已有验证对象与条件，以独立工况和局部量判断研究增量。</p><p class="research-note">检索范围：定位格架力学、多孔介质反应堆热工和自然循环回路状态重构。　检索时间：2026-12-12</p><article class="opportunity web-opportunity">
+          <div class="opportunity-head"><span>核对试验后优先</span><h3>格架接触简化的适用范围</h3></div>
+          <p class="priority-change"><b>优先级变化</b> </p>
+          <div class="opportunity-grid">
+            <section><h4>相关工作已经做到哪里</h4><p>现有格架有限元研究已用弹簧和刚凸支撑刚度、拉棒力、静压及撞击试验交叉核验。</p></section>
+            <section><h4>仍有研究价值的缺口</h4><p class="muted">摘要未披露</p></section>
+            <section><h4>二次研究判断</h4><p>使用Mechanical实施既有模型属于复现。研究增量应落在参数可辨识性和对独立夹持工况的预测能力。</p></section>
+            <section><h4>建议论文切口</h4><p></p></section>
+          </div>
+          <details><summary>查看最低验证要求、新颖性风险与代表性工作</summary><div class="evidence-grid"><div><h4>最低验证要求</h4><ul><li>分别保留刚度、拉棒力及一组完整静压曲线。</li></ul><h4>新颖性风险</h4><p class="muted">摘要未披露</p></div><div><h4>代表性工作</h4><ol class="source-list"><li><a href="https://doi.org/10.1016/j.nucengdes.2019.110179" target="_blank" rel="noopener">Finite element analysis of the mechanical behavior of a nuclear fuel assembly spacer grid（2019）↗</a><p>提供几类格架力学试验和建模对照。</p></li></ol></div></div></details>
+        </article><article class="opportunity web-opportunity">
+          <div class="opportunity-head"><span>中优先</span><h3>逐棒热源与粗网格换热的误差分解</h3></div>
+          <p class="priority-change"><b>优先级变化</b> </p>
+          <div class="opportunity-grid">
+            <section><h4>相关工作已经做到哪里</h4><p>GeN-Foam已针对MSRE考察多孔介质核热模拟中的石墨温度分布。</p></section>
+            <section><h4>仍有研究价值的缺口</h4><p class="muted">摘要未披露</p></section>
+            <section><h4>二次研究判断</h4><p>多孔等效已有基础，可以关注特定热源映射与局部峰值误差的分解。</p></section>
+            <section><h4>建议论文切口</h4><p></p></section>
+          </div>
+          <details><summary>查看最低验证要求、新颖性风险与代表性工作</summary><div class="evidence-grid"><div><h4>最低验证要求</h4><ul><li>同时核对局部壁温或石墨温度、压降与积分排热。</li></ul><h4>新颖性风险</h4><p class="muted">摘要未披露</p></div><div><h4>代表性工作</h4><ol class="source-list"><li><a href="https://www.sciencedirect.com/science/article/pii/S0029549326000099" target="_blank" rel="noopener">Modelling of MSRE graphite temperature in porous-medium multi-physics simulations（2026）↗</a><p>以MSRE为参考开展石墨温度多孔介质建模。</p></li></ol></div></div></details>
+        </article><article class="opportunity web-opportunity">
+          <div class="opportunity-head"><span>取得数据后开展</span><h3>稀疏测温下的热峰值与流量重构</h3></div>
+          <p class="priority-change"><b>优先级变化</b> </p>
+          <div class="opportunity-grid">
+            <section><h4>相关工作已经做到哪里</h4><p>米兰理工大学DYNASTY实验回路已有RELAP5对照研究。</p></section>
+            <section><h4>仍有研究价值的缺口</h4><p class="muted">摘要未披露</p></section>
+            <section><h4>二次研究判断</h4><p>可复用公开回路方案作为物理基线，创新性取决于是否具备独立测点和未见工况比较。</p></section>
+            <section><h4>建议论文切口</h4><p></p></section>
+          </div>
+          <details><summary>查看最低验证要求、新颖性风险与代表性工作</summary><div class="evidence-grid"><div><h4>最低验证要求</h4><ul><li>至少保留一段流动重组或未见热边界的完整测量过程。</li></ul><h4>新颖性风险</h4><p class="muted">摘要未披露</p></div><div><h4>代表性工作</h4><ol class="source-list"><li><a href="https://www.sciencedirect.com/science/article/pii/S2590123025035212" target="_blank" rel="noopener">Modeling and validation of the DYNASTY natural circulation loop with the RELAP5 code（2026卷期）↗</a><p>提供自然循环回路系统分析的既有验证入口。</p></li></ol></div></div></details>
+        </article><p class="research-note">这是面向选题的快速定向查新，不替代 Web of Science、Scopus 或专业数据库的系统综述。代表性工作用于判断拥挤度和可验证缺口，不据此保证论文录用。</p></section><aside class="method"><strong>阅读说明</strong><br>本页依据公开题录和摘要判断研究内容，提炼核心观点、创新点、不足与未来方向；“参数提醒”标出适合进一步下载全文并提取结构参数的文献。研究判断属于摘要证据上的分析推导，引用或开展工程分析前，请回到 DOI 或来源页面核对原文。<p>12月12日核能关注分组核对5页，全部期刊分组切换未完成。维普沿用12月10日43组查询，12日展开详情。英文DOI与题名经Crossref匹配，按题名、来源地址和DOI跨历史去重。仅据摘要研读，作者跟踪8条中未发现符合条件的新增材料论文。</p></aside></main>
+  <script>
+    const buttons=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('.paper-card')],search=document.querySelector('#search'),empty=document.querySelector('#empty');let filter='all';
+    function update(){const q=search.value.trim().toLowerCase();let shown=0;cards.forEach(c=>{const ok=(filter==='all'||c.dataset.source===filter)&&(!q||c.dataset.search.includes(q));c.hidden=!ok;if(ok)shown++});empty.style.display=shown?'none':'block'}
+    buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;update()}));search.addEventListener('input',update);
+    document.querySelector('#share').addEventListener('click',async()=>{const data={title:document.title,text:'先进反应堆每日文献阅读',url:location.href};if(navigator.share){await navigator.share(data)}else{await navigator.clipboard.writeText(location.href);const b=document.querySelector('#share');b.textContent='链接已复制';setTimeout(()=>b.textContent='分享本页',1800)}});
+  </script>
+</body></html>

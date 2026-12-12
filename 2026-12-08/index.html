@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="2026-12-08 先进反应堆每日文献阅读：X-MOL 英文文献与维普中文文献双语摘要、核心观点、创新点、不足和未来方向。">
+  <meta name="theme-color" content="#071827">
+  <title>2026-12-08 先进反应堆文献阅读</title>
+  <style>
+    :root{--ink:#e8f4f5;--muted:#93aeb5;--bg:#04111c;--panel:#0a2030;--line:#173c4d;--cyan:#59d9df;--blue:#3b82f6;--gold:#f6c85f;--paper:#f4fbfa;--dark:#08202c}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 82% -5%,#123c50 0,transparent 36%),var(--bg);color:var(--ink);font:15px/1.75 Inter,"PingFang SC","Microsoft YaHei",sans-serif}
+    a{color:inherit} .shell{width:min(1180px,calc(100% - 32px));margin:auto}
+    .hero{padding:72px 0 48px;border-bottom:1px solid var(--line)} .eyebrow{color:var(--cyan);font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    h1{font-size:clamp(36px,6vw,70px);line-height:1.05;max-width:900px;margin:14px 0 20px;letter-spacing:-.04em} .lede{max-width:760px;color:#bcd0d4;font-size:18px}
+    .stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px} .stat strong{font-size:30px;display:block;color:white} .stat span{color:var(--muted)}
+    .toolbar{position:sticky;top:0;z-index:9;background:rgba(4,17,28,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .toolbar .shell{display:flex;gap:10px;align-items:center;padding:12px 0;flex-wrap:wrap} button,.search{border:1px solid var(--line);background:#0b2434;color:var(--ink);border-radius:999px;padding:10px 15px;font:inherit}
+    button{cursor:pointer;font-weight:700} button.active{background:var(--cyan);color:#032029;border-color:var(--cyan)} .share{margin-left:auto;background:transparent}
+    .search{min-width:240px;flex:1;outline:none} .search:focus{border-color:var(--cyan)}
+    main{padding:36px 0 80px} .paper-card{background:var(--paper);color:var(--dark);border-radius:18px;padding:26px;margin:0 0 20px;box-shadow:0 10px 35px rgba(0,0,0,.18)}
+    .paper-head{display:grid;grid-template-columns:58px 1fr;gap:16px} .number{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--dark);color:var(--cyan);font-weight:900}
+    h2{font-size:24px;line-height:1.35;margin:8px 0 4px} .title-en{color:#4b6269;font-family:Georgia,serif;font-size:16px;margin:0 0 5px} .meta{color:#5f747b;margin:5px 0;font-size:13px}
+    .chips{display:flex;gap:7px;flex-wrap:wrap} .chips span{background:#dceff0;color:#155362;border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700}
+    .analysis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0} .analysis-grid section{background:white;border:1px solid #d9e8e8;border-radius:12px;padding:15px 18px}
+    h3{margin:0 0 7px;font-size:15px;color:#0c6170} ul{margin:0;padding-left:20px} li+li{margin-top:5px} .muted{color:#657a80}
+    .parameter-alert{border-left:4px solid var(--gold);background:#fff5d9;padding:10px 13px;margin:12px 0;border-radius:0 8px 8px 0}
+    .glossary{margin:22px 0;padding:18px;border:1px solid #c9dfdd;border-radius:14px;background:#edf8f6} .glossary>h3{font-size:17px;margin-bottom:12px} .term-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px} .term{background:white;border:1px solid #d7e7e5;border-radius:10px;padding:13px 14px} .term h4{margin:0 0 7px;color:#0a6470;font-size:15px} .term h4 small{display:block;color:#668087;font-weight:500;font-size:12px;margin-top:2px} .term p{margin:5px 0;font-size:14px} .term .context{color:#536c73} .term .context b{color:#0a6470;margin-right:4px}
+    .research{margin:54px 0 0;padding-top:42px;border-top:1px solid var(--line)} .research>h2{font-size:clamp(30px,5vw,48px);color:white;margin:8px 0} .research-lede{max-width:900px;color:#bed1d5;font-size:17px} .opportunity{margin:18px 0;padding:24px;background:#0b2434;border:1px solid #1c4c5f;border-radius:18px} .opportunity-head{display:flex;gap:14px;align-items:center} .opportunity-head span{flex:none;background:var(--gold);color:#352a08;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:900} .opportunity-head h3{margin:0;color:white;font-size:22px} .opportunity-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px} .opportunity-grid section{background:#102d3e;border-radius:12px;padding:15px 18px} .opportunity h4{color:var(--cyan);margin:0 0 7px} .opportunity p,.opportunity li{color:#c3d6da} .opportunity details{border-top-color:#1d4a5c} .evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px} .research-note{color:#91abb1;font-size:13px;margin-top:18px} .web-research{border-top-color:var(--cyan)} .web-opportunity{border-color:#287489} .priority-change{margin:12px 0 0;color:#9fd4d9!important} .priority-change b{color:var(--gold);margin-right:6px} .source-list{padding-left:21px} .source-list li{margin-bottom:12px} .source-list a{color:var(--cyan);font-weight:800;text-decoration:none} .source-list p{margin:3px 0 0}
+    details{border-top:1px solid #cfdfdf;margin-top:18px;padding-top:14px} summary{cursor:pointer;color:#116978;font-weight:800} .abstracts{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding-top:15px} .abstracts p{margin:0;text-align:justify}
+    footer{display:flex;gap:14px;align-items:center;border-top:1px solid #cfdfdf;margin-top:18px;padding-top:13px;color:#64777c;font-size:13px} footer a{font-weight:800;color:#0b697a;text-decoration:none} footer span{margin-left:auto}
+    .method{margin-top:42px;border:1px solid var(--line);border-radius:14px;padding:22px;color:#b8cdd1} .empty{display:none;text-align:center;padding:70px 0;color:var(--muted)}
+    @media(max-width:720px){.hero{padding-top:46px}.shell{width:min(100% - 22px,1180px)}.share{margin-left:0}.search{order:3;flex-basis:100%}.paper-card{padding:18px}.paper-head{grid-template-columns:1fr}.number{width:38px;height:38px}.analysis-grid,.abstracts,.opportunity-grid,.evidence-grid{grid-template-columns:1fr}footer{flex-wrap:wrap}footer span{margin-left:0;width:100%}}
+    @media print{.toolbar{display:none}body{background:white;color:#111}.hero{color:#111}.paper-card{box-shadow:none;border:1px solid #bbb;break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <header class="hero"><div class="shell"><div class="eyebrow">Daily Reactor Literature Brief</div><h1>先进反应堆<br>每日文献阅读</h1><p class="lede">聚焦地面动力堆、热管堆、气冷堆、燃料碎片/碎片床与核—热—力多物理场耦合，面向反应堆热工安全及 ANSYS 热工结构仿真的中英文摘要研读。</p><div class="stats"><div class="stat"><strong>2026-12-08</strong><span>本期日期</span></div><div class="stat"><strong>3</strong><span>X-MOL 英文文献</span></div><div class="stat"><strong>1</strong><span>维普中文文献</span></div></div></div></header>
+  <nav class="toolbar"><div class="shell"><button class="active" data-filter="all">全部 4</button><button data-filter="xmol">X-MOL 3</button><button data-filter="cqvip">维普 1</button><input class="search" id="search" placeholder="搜索题目、方向、期刊或作者" aria-label="搜索文献"><button class="share" id="share">分享本页</button></div></nav>
+  <main class="shell"><aside class="method">2026-12-08 回溯补报，实际审读日期为2026年12月12日。英文3篇、中文1篇。距当期目标下限还差英文7篇、中文4篇。英文按近30天来源日期筛选，中文按维普刊年核对。</aside><div id="papers">
+    <article class="paper-card" data-source="xmol" data-search="压水堆瞬态的可解释混合分类 a data-engineered cnn–gbm hybrid framework for explainable transient classification in pressurized water reactors 数据驱动 annals of nuclear energy · 2026-12-08 · ankur biswas, rita banik 近30天未读回溯 分组划分 group split 同次运行的数据保留在同一集合，避免窗口重叠带来泄漏。 用窗口统计和多尺度卷积联合处理标签矛盾及恒定通道。">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>数据驱动</span><span>近30天未读回溯</span></div>
+          <h2>压水堆瞬态的可解释混合分类</h2>
+          <p class="title-en">A data-engineered CNN–GBM hybrid framework for explainable transient classification in pressurized water reactors</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-12-08 · Ankur Biswas, Rita Banik</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>PCTRAN五状态分类按运行批次拆分，10秒窗口准确率88.05±0.70%。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>用窗口统计和多尺度卷积联合处理标签矛盾及恒定通道。</li></ul></section>
+        <section><h3>不足</h3><ul><li>仿真信号向现场迁移的偏差尚待量化。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>在更高保真程序和实际电厂遥测数据上验证。</li></ul><b>分析推导</b><ul><li>整组留出未见瞬态并报告误报与检测时延。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。仿真信号向现场迁移的偏差尚待量化。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>分组划分<small>group split</small></h4><p>同次运行的数据保留在同一集合，避免窗口重叠带来泄漏。</p><p class="context"><b>本文语境</b> 用窗口统计和多尺度卷积联合处理标签矛盾及恒定通道。</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>核电站的异常检测和故障分类对于保障安全和降低反应堆系统崩溃风险至关重要。深度学习方法在多变量传感器遥测数据方面具有潜在的应用价值。然而，异构数据格式、瞬态前标签矛盾以及零方差安全通道导致的数值不稳定性阻碍了其应用。本研究基于PCTRAN压水反应堆数据集，提出了一种可复现的数据工程和深度学习方法。瞬态前标签矛盾通过局部逻辑滤波器解决，而动态零方差滤波则消除了归一化过程中产生的“NaN”值损失。为了解决两个最关键的数据完整性问题，我们采用了一种基于类别分层和分组感知的时间窗口划分和分割方法。利用10秒滑动窗口，所提出的框架能够检测出五种运行状态。我们提出了一种两阶段混合方法，该方法将工程化的窗口统计信息与注意力增强的多尺度一维CNN嵌入相结合，并使用梯度提升模型对组合特征进行分类。该模型利用精确的TreeSHAP解释进行了高效验证。在采用运行级训练/测试集划分的模拟器数据上，该模型达到了88.05 ± 0.70%的准确率，F1值为88.03 ± 0.77。因此，该防止数据泄漏的分析流程为核反应堆状态的高精度诊断提供了一个基准。由此可见，所提出的管道在所选的PCTRAN模拟场景中展现出令人鼓舞的数据处理和诊断技术，为未来在高保真度代码和实际电厂遥测数据中进行验证提供了可复现的基础。</p></div>
+          <div><h3>English abstract</h3><p lang="en">Anomaly detection and fault classification in nuclear power plants are essential for safety and reducing potential system crashes in such reactors. Deep learning methods have potential applications to multivariate sensor telemetry. However, their usage is impeded by heterogenous data formatting, pre-transient label contradictions, and numeric instability through zero-variance safety channels. In this study, a reproducible data engineering and deep learning approach is provided based on the PCTRAN Pressurized Water Reactor dataset. Pre-transient label contradictions are solved using localized logical filters, while dynamic zero-variance filtering eliminates ‘NaN’ losses arising during normalization. To address the two most crucial data integrity issues, a class-stratified and group-aware temporal windowing and splitting method is used. Using a 10-second sliding window, the proposed framework detects five operational states. We propose a two-stage hybrid approach integrating engineered window statistics with attention-enhanced, multi-scaled one-dimensional CNN embedding and classifying the combined features with a gradient boosted model. The model is validated efficiently using exact TreeSHAP explanations. On simulator data with run-level train/test splits, the model achieved 88.05 ± 0.70% accuracy with an F1-score of 88.03 ± 0.77. The leak-proof pipeline thus provides a benchmark against which a highly accurate diagnosis of the nuclear reactor state can be carried out. Thus, the proposed pipeline presents an encouraging data-conditioning and diagnostics technique on the chosen PCTRAN simulation scenarios, providing a reproducible foundation for future validation in higher-fidelity codes and actual plant telemetry.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2130581166293090304" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.113108" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2130581166293090304" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="核电站浮式竖向隔震的解析与有限元研究 analytical study on dynamic behavior of floating seismic isolation for nuclear power plants under vertical seismic motions 结构模型简化 nuclear engineering and design · 2026-12-02 · yuki sato, tatsuya itoi, shunji kataoka 近30天未读回溯 水声模态 acoustic mode 水体压力波形成的振动模式，本文考察间隙对其频率的影响。 区分池体和浮体柔性对共振响应方向的影响。">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>结构模型简化</span><span>近30天未读回溯</span></div>
+          <h2>核电站浮式竖向隔震的解析与有限元研究</h2>
+          <p class="title-en">Analytical study on dynamic behavior of floating seismic isolation for nuclear power plants under vertical seismic motions</p>
+          <p class="meta">Nuclear Engineering and Design · 2026-12-02 · Yuki Sato, Tatsuya Itoi, Shunji Kataoka</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>三自由度模型和ABAQUS声固耦合分析识别浮力、气弹簧与水声三种模态。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>区分池体和浮体柔性对共振响应方向的影响。</li></ul></section>
+        <section><h3>不足</h3><ul><li>简化模型对高阶模态及阻尼的适用范围需要核实。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>用Mechanical比较刚体与柔性边界的频响峰值和有效模态质量。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>水声模态<small>acoustic mode</small></h4><p>水体压力波形成的振动模式，本文考察间隙对其频率的影响。</p><p class="context"><b>本文语境</b> 区分池体和浮体柔性对共振响应方向的影响。</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>为了减轻核电站的垂直地震响应，多个研究团队对利用封闭水池中气室的浮式垂直隔震系统进行了研究；然而，其基本的垂直动力学特性尚未从理论角度得到充分阐明。本研究采用以下两种方法，研究了封闭水池中底部带有气室的浮体的基本垂直动力学行为：(i) 简化的三自由度 (3DOF) 模型；(ii) ABAQUS 中的声结构耦合有限元分析。分析结果表明，浮体垂直运动主要受三种振动模态的影响：浮力模态、气弹簧模态和水声模态。灵敏度分析表明，水间隙的变化主要影响声模态的固有频率，而底部空气面积的增加会提高与气弹簧模态相关的有效模态质量。频率响应分析进一步表明，池体柔性可以降低浮体的响应，而浮体的柔性则可能通过声共振附近的声-结构耦合放大响应。这些结果突出了提高垂直隔振性能以及避免封闭水池结构中声-结构耦合的关键设计参数。</p></div>
+          <div><h3>English abstract</h3><p lang="en">To mitigate vertical seismic responses for nuclear power plants (NPPs), floating-type vertical seismic isolation systems, which utilize air chambers in a closed-pool, have been studied by several research groups; however, their fundamental vertical dynamics have not been fully clarified from a theoretical perspective. This study investigates the fundamental vertical dynamic behavior of a floating body with bottom air chambers in a closed-pool using (i) a simplified three-degrees-of-freedom (3DOF) model and (ii) coupled acoustic-structure finite-element analyses in ABAQUS. The analyses identify three kinds of dominant vibration modes governing the vertical motion of a floating body: buoyancy mode, air-spring mode, and water acoustic mode. The sensitivity study indicates that variations of water gaps predominantly affect the natural frequencies of acoustic mode, whereas the ratio of the bottom air area increases the effective modal mass associated with the air-spring mode. The frequency response analyses further demonstrate that the flexibility of the pool vessel can reduce the response of the floating body, while the flexibility of a floating body may amplify the response through the acoustic-structure coupling near acoustic resonances. These results highlight key design parameters for enhancing vertical isolation performance as well as for avoiding acoustic-structure coupling in closed-pool configurations.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2128821237102247936" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.nucengdes.2026.115360" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2128821237102247936" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="弯管热分层切向振荡与热疲劳 numerical investigation on tangential oscillation of thermal stratification with varying vertical temperature gradients 热工结构 annals of nuclear energy · 2026-12-07 · zhongkang ma, oriol costa garrido, junchen li, mi zhou, naiqiang zhang 近30天未读回溯 热分层 thermal stratification 密度不同的冷热流体形成分层，本文分析弯管扰动对稳定性的影响。 用热势能与理查森数共同解释分层稳定性，并追踪应力集中位置。">
+      <header class="paper-head">
+        <span class="number">03</span>
+        <div>
+          <div class="chips"><span>热工结构</span><span>近30天未读回溯</span></div>
+          <h2>弯管热分层切向振荡与热疲劳</h2>
+          <p class="title-en">Numerical investigation on tangential oscillation of thermal stratification with varying vertical temperature gradients</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-12-07 · Zhongkang Ma, Oriol Costa Garrido, Junchen Li, Mi Zhou, Naiqiang Zhang</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>在四种入口温度分布的大涡模拟中，持续振荡工况的最大热应力幅值出现在弯管后方截面内弧处。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>用热势能与理查森数共同解释分层稳定性，并追踪应力集中位置。</li></ul></section>
+        <section><h3>不足</h3><ul><li>176天属于高入口温差案例的计算寿命，需要核验载荷谱和疲劳曲线。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>对照等效均匀换热与周向时变温度载荷的应力幅值。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>热分层<small>thermal stratification</small></h4><p>密度不同的冷热流体形成分层，本文分析弯管扰动对稳定性的影响。</p><p class="context"><b>本文语境</b> 用热势能与理查森数共同解释分层稳定性，并追踪应力集中位置。</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>热分层流动的切向振荡会引起管内周期性温度变化，可能导致热疲劳。分层稳定性通常用理查森数Ri评价，对切向振荡的发展十分重要，但单靠一个参数能否判断稳定性仍不明确。本研究对流经90°弯管的热分层流体进行大涡模拟，比较四种垂向温度梯度的入口边界。冷热流体界面通过弯管时受到扰动，分层稳定性降低，混合增强，并产生切向振荡。热势能可与Ri一同定性解释流动形态和稳定性。在温度梯度较小且管顶热流体区域较宽的算例中，切向振荡受到抑制，即使Ri较低，流动也重新建立稳定分层。在持续振荡的算例中，温度波动和最大热应力幅值位于紧邻弯管下游的截面内弧处。疲劳分析表明，仅高入口温差的算例出现可使构件计算寿命降至176天的疲劳损伤，这些算例的弯管下游存在持续切向振荡。</p></div>
+          <div><h3>English abstract</h3><p lang="en">Tangential oscillation of thermally stratified flows is the cause of periodic temperature changes in pipes, which may lead to thermal fatigue damage. The stability of the thermal stratification, typically evaluated by the Richardson number (Ri), is a crucial factor in the development of tangential oscillation. However, it is still uncertain whether it can be evaluated by a single parameter. In this study, four inlet boundary conditions characterized by different vertical temperature gradients are used in Large-Eddy Simulations (LES) of thermally stratified flows through a 90° elbow. The results show that when thermal stratification flows through the elbow, the interface between the hot and cold fluids is disturbed, leading to a decrease in the stability, mixing enhancement and tangential oscillation. It is also proposed that the thermal potential energy is able to qualitatively explain together with the Ri number the different flow behaviors and the stability of thermal stratification. In the case with a low temperature gradient and a large zone of hot fluid at the top of the pipe, tangential oscillation is suppressed allowing the fluid to re-establish a stable state despite the low Ri number. In the cases where tangential oscillation persists, the fluid temperature fluctuations and the largest thermal-stress amplitudes have been found at the intrados of cross-sections right downstream of the elbow. Fatigue analysis consequently shows that fatigue damage, leading to finite component life of 176 days, occurs exclusively in cases characterized by high inlet temperature differences, which indicate continuous tangential oscillation downstream.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2130581167018704896" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.113121" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2130581167018704896" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="小型反应堆屏蔽材料性能实验与仿真研究  小堆屏蔽验证 材料开发与应用 · 2026 · 高歌 李亚飞 赵志明 赵富龙 谭思超 田瑞峰
+gao ge;li yafei;zhao zhiming;zhao fulong;tan sihao;tian ruifeng(college of nuclear science and technology,harbin engineering university,harbin 150001,china;china nuclear power engineering co.,ltd.,beijing 100840,china;shanghai institute of aerospace systems engineering,shanghai 201109,china) 2026年刊，首次上线日期未核 透射率 transmittance 穿过试件的强度与入射强度之比，本文用其比较实验和计算。 由实验厚度曲线检查跨材料模拟的适用性。">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>小堆屏蔽验证</span><span>2026年刊，首次上线日期未核</span></div>
+          <h2>小型反应堆屏蔽材料性能实验与仿真研究</h2>
+          
+          <p class="meta">材料开发与应用 · 2026 · 高歌 李亚飞 赵志明 赵富龙 谭思超 田瑞峰
+GAO Ge;LI Yafei;ZHAO Zhiming;ZHAO Fulong;TAN Sihao;TIAN Ruifeng(College of Nuclear Science and technology,Harbin Engineering University,Harbin 150001,China;China Nuclear Power Engineering Co.,Ltd.,Beijing 100840,China;Shanghai Institute of Aerospace Systems Engineering,Shanghai 201109,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>在0.662 MeV光子条件下，四类材料的实测与计算透射率最大相对误差不超过8%。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>由实验厚度曲线检查跨材料模拟的适用性。</li></ul></section>
+        <section><h3>不足</h3><ul><li>单能光子数据不能直接说明混合场表现。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>用RMC独立复核公开曲线，区分计数波动与测量误差。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。单能光子数据不能直接说明混合场表现。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>透射率<small>transmittance</small></h4><p>穿过试件的强度与入射强度之比，本文用其比较实验和计算。</p><p class="context"><b>本文语境</b> 由实验厚度曲线检查跨材料模拟的适用性。</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>小型反应堆具有高安全性、灵活部署等特点,被广泛应用于深空探测任务,其在运行过程中会释放大量的γ射线和中子,造成电子仪器性能不稳定甚至损伤,因此必须选择高效的屏蔽材料以确保小型反应堆系统可靠安全的运行。本研究采用仿真与实验相结合的方法研究材料的屏蔽性能,为小型反应堆辐射屏蔽设计中高效的选择屏蔽材料提供方法。钨、铅、铋和体积分数为80%的铅的硼聚乙烯对0.662 MeV光子的屏蔽效果为:钨&gt;铅&gt;铋&gt;铅硼聚乙烯,3.0 cm厚的钨可对0.662 MeV光子的屏蔽效率大于99%。各材料透射率测量结果与计算结果之间的相对误差最大不超过8%,表明仿真模型计算结果的可靠性。通过实验数据拟合厚度-透射率曲线,并利用该仿真模型计算了不同能量的光子透射率随铅硼聚乙烯厚度变化的情况。该仿真模型可有效节省实验测量的时间和成本。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204876786" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204876786" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article></div><div class="empty" id="empty">没有找到匹配的文献。</div><aside class="method"><strong>阅读说明</strong><br>本页依据公开题录和摘要判断研究内容，提炼核心观点、创新点、不足与未来方向；“参数提醒”标出适合进一步下载全文并提取结构参数的文献。研究判断属于摘要证据上的分析推导，引用或开展工程分析前，请回到 DOI 或来源页面核对原文。<p>12月12日核能关注分组核对5页，全部期刊分组切换未完成。维普沿用12月10日43组查询，12日展开详情。英文DOI与题名经Crossref匹配，按题名、来源地址和DOI跨历史去重。仅据摘要研读，作者跟踪8条中未发现符合条件的新增材料论文。</p></aside></main>
+  <script>
+    const buttons=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('.paper-card')],search=document.querySelector('#search'),empty=document.querySelector('#empty');let filter='all';
+    function update(){const q=search.value.trim().toLowerCase();let shown=0;cards.forEach(c=>{const ok=(filter==='all'||c.dataset.source===filter)&&(!q||c.dataset.search.includes(q));c.hidden=!ok;if(ok)shown++});empty.style.display=shown?'none':'block'}
+    buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;update()}));search.addEventListener('input',update);
+    document.querySelector('#share').addEventListener('click',async()=>{const data={title:document.title,text:'先进反应堆每日文献阅读',url:location.href};if(navigator.share){await navigator.share(data)}else{await navigator.clipboard.writeText(location.href);const b=document.querySelector('#share');b.textContent='链接已复制';setTimeout(()=>b.textContent='分享本页',1800)}});
+  </script>
+</body></html>

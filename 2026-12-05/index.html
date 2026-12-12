@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="2026-12-05 先进反应堆每日文献阅读：X-MOL 英文文献与维普中文文献双语摘要、核心观点、创新点、不足和未来方向。">
+  <meta name="theme-color" content="#071827">
+  <title>2026-12-05 先进反应堆文献阅读</title>
+  <style>
+    :root{--ink:#e8f4f5;--muted:#93aeb5;--bg:#04111c;--panel:#0a2030;--line:#173c4d;--cyan:#59d9df;--blue:#3b82f6;--gold:#f6c85f;--paper:#f4fbfa;--dark:#08202c}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 82% -5%,#123c50 0,transparent 36%),var(--bg);color:var(--ink);font:15px/1.75 Inter,"PingFang SC","Microsoft YaHei",sans-serif}
+    a{color:inherit} .shell{width:min(1180px,calc(100% - 32px));margin:auto}
+    .hero{padding:72px 0 48px;border-bottom:1px solid var(--line)} .eyebrow{color:var(--cyan);font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    h1{font-size:clamp(36px,6vw,70px);line-height:1.05;max-width:900px;margin:14px 0 20px;letter-spacing:-.04em} .lede{max-width:760px;color:#bcd0d4;font-size:18px}
+    .stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px} .stat strong{font-size:30px;display:block;color:white} .stat span{color:var(--muted)}
+    .toolbar{position:sticky;top:0;z-index:9;background:rgba(4,17,28,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .toolbar .shell{display:flex;gap:10px;align-items:center;padding:12px 0;flex-wrap:wrap} button,.search{border:1px solid var(--line);background:#0b2434;color:var(--ink);border-radius:999px;padding:10px 15px;font:inherit}
+    button{cursor:pointer;font-weight:700} button.active{background:var(--cyan);color:#032029;border-color:var(--cyan)} .share{margin-left:auto;background:transparent}
+    .search{min-width:240px;flex:1;outline:none} .search:focus{border-color:var(--cyan)}
+    main{padding:36px 0 80px} .paper-card{background:var(--paper);color:var(--dark);border-radius:18px;padding:26px;margin:0 0 20px;box-shadow:0 10px 35px rgba(0,0,0,.18)}
+    .paper-head{display:grid;grid-template-columns:58px 1fr;gap:16px} .number{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--dark);color:var(--cyan);font-weight:900}
+    h2{font-size:24px;line-height:1.35;margin:8px 0 4px} .title-en{color:#4b6269;font-family:Georgia,serif;font-size:16px;margin:0 0 5px} .meta{color:#5f747b;margin:5px 0;font-size:13px}
+    .chips{display:flex;gap:7px;flex-wrap:wrap} .chips span{background:#dceff0;color:#155362;border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700}
+    .analysis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0} .analysis-grid section{background:white;border:1px solid #d9e8e8;border-radius:12px;padding:15px 18px}
+    h3{margin:0 0 7px;font-size:15px;color:#0c6170} ul{margin:0;padding-left:20px} li+li{margin-top:5px} .muted{color:#657a80}
+    .parameter-alert{border-left:4px solid var(--gold);background:#fff5d9;padding:10px 13px;margin:12px 0;border-radius:0 8px 8px 0}
+    .glossary{margin:22px 0;padding:18px;border:1px solid #c9dfdd;border-radius:14px;background:#edf8f6} .glossary>h3{font-size:17px;margin-bottom:12px} .term-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px} .term{background:white;border:1px solid #d7e7e5;border-radius:10px;padding:13px 14px} .term h4{margin:0 0 7px;color:#0a6470;font-size:15px} .term h4 small{display:block;color:#668087;font-weight:500;font-size:12px;margin-top:2px} .term p{margin:5px 0;font-size:14px} .term .context{color:#536c73} .term .context b{color:#0a6470;margin-right:4px}
+    .research{margin:54px 0 0;padding-top:42px;border-top:1px solid var(--line)} .research>h2{font-size:clamp(30px,5vw,48px);color:white;margin:8px 0} .research-lede{max-width:900px;color:#bed1d5;font-size:17px} .opportunity{margin:18px 0;padding:24px;background:#0b2434;border:1px solid #1c4c5f;border-radius:18px} .opportunity-head{display:flex;gap:14px;align-items:center} .opportunity-head span{flex:none;background:var(--gold);color:#352a08;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:900} .opportunity-head h3{margin:0;color:white;font-size:22px} .opportunity-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px} .opportunity-grid section{background:#102d3e;border-radius:12px;padding:15px 18px} .opportunity h4{color:var(--cyan);margin:0 0 7px} .opportunity p,.opportunity li{color:#c3d6da} .opportunity details{border-top-color:#1d4a5c} .evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px} .research-note{color:#91abb1;font-size:13px;margin-top:18px} .web-research{border-top-color:var(--cyan)} .web-opportunity{border-color:#287489} .priority-change{margin:12px 0 0;color:#9fd4d9!important} .priority-change b{color:var(--gold);margin-right:6px} .source-list{padding-left:21px} .source-list li{margin-bottom:12px} .source-list a{color:var(--cyan);font-weight:800;text-decoration:none} .source-list p{margin:3px 0 0}
+    details{border-top:1px solid #cfdfdf;margin-top:18px;padding-top:14px} summary{cursor:pointer;color:#116978;font-weight:800} .abstracts{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding-top:15px} .abstracts p{margin:0;text-align:justify}
+    footer{display:flex;gap:14px;align-items:center;border-top:1px solid #cfdfdf;margin-top:18px;padding-top:13px;color:#64777c;font-size:13px} footer a{font-weight:800;color:#0b697a;text-decoration:none} footer span{margin-left:auto}
+    .method{margin-top:42px;border:1px solid var(--line);border-radius:14px;padding:22px;color:#b8cdd1} .empty{display:none;text-align:center;padding:70px 0;color:var(--muted)}
+    @media(max-width:720px){.hero{padding-top:46px}.shell{width:min(100% - 22px,1180px)}.share{margin-left:0}.search{order:3;flex-basis:100%}.paper-card{padding:18px}.paper-head{grid-template-columns:1fr}.number{width:38px;height:38px}.analysis-grid,.abstracts,.opportunity-grid,.evidence-grid{grid-template-columns:1fr}footer{flex-wrap:wrap}footer span{margin-left:0;width:100%}}
+    @media print{.toolbar{display:none}body{background:white;color:#111}.hero{color:#111}.paper-card{box-shadow:none;border:1px solid #bbb;break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <header class="hero"><div class="shell"><div class="eyebrow">Daily Reactor Literature Brief</div><h1>先进反应堆<br>每日文献阅读</h1><p class="lede">聚焦地面动力堆、热管堆、气冷堆、燃料碎片/碎片床与核—热—力多物理场耦合，面向反应堆热工安全及 ANSYS 热工结构仿真的中英文摘要研读。</p><div class="stats"><div class="stat"><strong>2026-12-05</strong><span>本期日期</span></div><div class="stat"><strong>2</strong><span>X-MOL 英文文献</span></div><div class="stat"><strong>2</strong><span>维普中文文献</span></div></div></div></header>
+  <nav class="toolbar"><div class="shell"><button class="active" data-filter="all">全部 4</button><button data-filter="xmol">X-MOL 2</button><button data-filter="cqvip">维普 2</button><input class="search" id="search" placeholder="搜索题目、方向、期刊或作者" aria-label="搜索文献"><button class="share" id="share">分享本页</button></div></nav>
+  <main class="shell"><aside class="method">2026-12-05 回溯补报，实际审读日期为2026年12月12日。英文2篇、中文2篇。距当期目标下限还差英文8篇、中文3篇。英文按近30天来源日期筛选，中文按维普刊年核对。</aside><div id="papers">
+    <article class="paper-card" data-source="xmol" data-search="铅铋快堆螺旋肋组件横竖布置对比 comparative study of the thermal–hydraulic and oxidation-corrosion characteristics of helically ribbed fuel assemblies in vertical and horizontal lead–bismuth-cooled fast reactors 腐蚀与热工 annals of nuclear energy · 2026-12-01 · shengcai zhang, qian li, kuo zhang, nianmei zhang, chen hu, xian zeng, yulong mao, weihua cai 近30天未读回溯 理查森数 richardson number 衡量浮力与惯性相对强弱，文中用于解释方向敏感度。 联合比较流动方向与两层氧化物的生长及去除。">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>腐蚀与热工</span><span>近30天未读回溯</span></div>
+          <h2>铅铋快堆螺旋肋组件横竖布置对比</h2>
+          <p class="title-en">Comparative study of the thermal–hydraulic and oxidation-corrosion characteristics of helically ribbed fuel assemblies in vertical and horizontal lead–bismuth-cooled fast reactors</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-12-01 · Shengcai Zhang, Qian Li, Kuo Zhang, Nianmei Zhang, Chen Hu, Xian Zeng, Yulong Mao, Weihua Cai</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>两种布置平均换热系数及压降相差约0.012%与0.008%，局部氧化层仍有周向差异。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>联合比较流动方向与两层氧化物的生长及去除。</li></ul></section>
+        <section><h3>不足</h3><ul><li>强迫流动占优，低流量下重力效应可能改变排序。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>在Fluent中复核周向壁温及低流量下的方向效应。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。强迫流动占优，低流量下重力效应可能改变排序。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>理查森数<small>Richardson number</small></h4><p>衡量浮力与惯性相对强弱，文中用于解释方向敏感度。</p><p class="context"><b>本文语境</b> 联合比较流动方向与两层氧化物的生长及去除。</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>作为第四代核能系统极具发展前景的概念之一，铅铋冷快堆（LFR）具有诸多固有优势，例如优异的中子经济性、高效的燃料利用率、强大的核废料嬗变能力以及低压运行条件。凭借这些特性，LFR在海洋核电系统中展现出巨大的应用潜力。本研究采用数值模拟方法，对螺旋肋燃料组件进行了研究。分别针对垂直和水平两种构型，对比评估了其热工水力特性和长期氧化腐蚀行为。此外，通过考虑双层氧化层的生长和去除，系统地考察了组件方向对氧化腐蚀动力学的影响。结果表明，两种构型在温度分布、二次流速度以及整体传热和流动阻力特性方面高度吻合。平均传热系数和进出口压降的相对差异分别约为0.012%和0.008%。理查森数保持在10⁻⁵量级，这表明燃料组件内部的流动和传热主要受螺旋肋结构引起的强制对流和横向混合的影响，而浮力效应相对较小。磁铁矿层和尖晶石层的厚度均沿LBE流动方向逐渐增加，并随腐蚀时间呈现典型的抛物线增长。燃料棒周围不同位置的温度、压力和氧化皮厚度的周向分布均表现出不同程度的不均匀性。</p></div>
+          <div><h3>English abstract</h3><p lang="en">As one of the promising concepts for Generation IV nuclear energy systems, the lead–bismuth-cooled fast reactor (LFR) exhibits several inherent advantages, such as favorable neutron economy, efficient fuel utilization, a strong capability of nuclear waste transmutation, and operation under low-pressure conditions. Owing to these characteristics, LFRs show considerable potential for application in marine nuclear power systems. This study investigates helically ribbed fuel assemblies using numerical simulations. The thermal–hydraulic characteristics and long-term oxidation-corrosion behavior are comparatively evaluated for vertical and horizontal configurations. Furthermore, by accounting for the growth and removal of the duplex oxide layer, the effects of assembly orientation on oxidation-corrosion kinetics are systematically examined. The results demonstrate close agreement between the two configurations in terms of temperature distribution, secondary-flow velocity, and overall heat transfer and flow resistance characteristics. The relative differences in the average heat transfer coefficient and the pressure drop between the inlet and outlet are approximately 0.012 % and 0.008 %, respectively. The Richardson number remains on the order of 10-5, suggesting that the flow and heat transfer within the fuel assembly are dominated by forced convection and transverse mixing induced by the helically ribbed structure, whereas buoyancy effects are comparatively insignificant. The thicknesses of both the magnetite and spinel layers progressively increase along the LBE flow direction and exhibit characteristic parabolic growth with corrosion time. The circumferential distributions of temperature, pressure, and oxide scale thickness around fuel rods at different locations show varying degrees of non-uniformity.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2129707112598175744" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.113089" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2129707112598175744" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="铅铋冷却系统腐蚀颗粒沉积受力 numerical analysis of the dominant forces acting on particles within the lbe system 液态金属传热 annals of nuclear energy · 2026-12-02 · xianmin dong, xiaochang li, ye zhang, ruifeng tian, zhong xu, jiming lin, puzhen gao 近30天未读回溯 热泳 thermophoresis 温度梯度引起的颗粒迁移，文中研究其对细颗粒沉积的作用。 分项比较多种力对不同粒径颗粒的沉积贡献。">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>液态金属传热</span><span>近30天未读回溯</span></div>
+          <h2>铅铋冷却系统腐蚀颗粒沉积受力</h2>
+          <p class="title-en">Numerical analysis of the dominant forces acting on particles within the LBE system</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-12-02 · Xianmin Dong, Xiaochang Li, Ye Zhang, Ruifeng Tian, Zhong Xu, Jiming Lin, Puzhen Gao</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>离散相模型显示升力作用随粒径改变，热泳显著抑制纳米颗粒沉积。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>分项比较多种力对不同粒径颗粒的沉积贡献。</li></ul></section>
+        <section><h3>不足</h3><ul><li>壁面捕集模型与颗粒分布可能共同影响结论。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>用Fluent对比不同粒径下沉积通量对壁面模型的敏感度。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>热泳<small>thermophoresis</small></h4><p>温度梯度引起的颗粒迁移，文中研究其对细颗粒沉积的作用。</p><p class="context"><b>本文语境</b> 分项比较多种力对不同粒径颗粒的沉积贡献。</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>在液态铅铋共晶（LBE）冷却系统中，腐蚀产生的氧化物颗粒在各种力的作用下会发生迁移、碰撞和团聚，最终沉积在传热表面上，显著改变传热特性以及系统的热工水力设计。本研究采用欧拉-拉格朗日离散相模型（DPM）结合CDR壁面沉积模型，研究了LBE系统中颗粒状腐蚀产物的迁移和沉积行为。该模型综合考虑了冲击角度、冲击速度、颗粒性质和局部流场参数。模型中考虑了阻力、浮力、重力、萨夫曼升力、虚拟质量力、热泳力和压力梯度力，并系统地分析了这些力在不同工况下的主导作用。结果表明，萨夫曼升力显著影响沉积速率，存在一个临界颗粒直径，低于该直径时，萨夫曼升力会促进沉积。浮力也会促进沉积，但其促进作用会随着流速和颗粒密度的增加而减弱。热泳力则显著抑制纳米级颗粒的沉积。虚拟质量力对较大颗粒的沉积作用仅有轻微增强，而压力梯度力对沉积作用的影响并不显著。本研究为LBE系统中颗粒迁移和沉积行为的理论建模和数值模拟奠定了基础。</p></div>
+          <div><h3>English abstract</h3><p lang="en">In liquid lead–bismuth eutectic (LBE) cooling systems, oxide particles generated by corrosion undergo migration, collision, and agglomeration under the action of various forces, eventually depositing on heat transfer surfaces and significantly altering heat transfer characteristics as well as system thermal–hydraulic design. This study investigates the migration and deposition behavior of particulate corrosion products in LBE systems using the Eulerian-Lagrangian discrete phase model (DPM) coupled with the CDR wall deposition model, which comprehensively accounts for impact angle, impact velocity, particle properties, and local flow field parameters. The model incorporates drag force, buoyancy, gravity, Saffman lift force, virtual mass force, thermophoretic force, and pressure gradient force, and systematically analyzes the dominant roles of these forces under different operating conditions. The results show that the Saffman lift force significantly affects the deposition rate, with a critical particle diameter below which the force enhances deposition. Buoyancy enhances deposition, but the enhancement weakens with increasing flow rate and particle density. The thermophoretic force significantly suppresses the deposition of nanoscale particles. The virtual mass force only slightly enhances deposition for larger particles, while the pressure gradient force has no significant effect on deposition. This study provides a foundation for theoretical modeling and numerical simulation of particle migration and deposition behavior in LBE systems.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2129707111235026944" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.113079" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2129707111235026944" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="微观缺陷演化驱动下钼铼合金辐照性能劣化  辐照材料 中国材料进展 · 2026 · 陈驰 陈东钺 邱玺 郭姗 王丽婷 吕沙沙 李垣明 李正操
+chen chi;chen dongyue;qiu xi;guo shan;wang liting;lv shasha;li yuanming;li zhengcao(school of materials science and engineering,tsinghua university,beijing 100084,china;national key laboratory of nuclear reactor technology,nuclear power institute of china,chengdu 610213,china) 2026年刊，首次上线日期未核 辐照肿胀 irradiation swelling 辐照引起的体积增长，文中关联空洞演化。 同时梳理缺陷演化与力学退化两类证据。">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>辐照材料</span><span>2026年刊，首次上线日期未核</span></div>
+          <h2>微观缺陷演化驱动下钼铼合金辐照性能劣化</h2>
+          
+          <p class="meta">中国材料进展 · 2026 · 陈驰 陈东钺 邱玺 郭姗 王丽婷 吕沙沙 李垣明 李正操
+CHEN Chi;CHEN Dongyue;QIU Xi;GUO Shan;WANG Liting;LV Shasha;LI Yuanming;LI Zhengcao(School of Materials Science and Engineering,Tsinghua University,Beijing 100084,China;National Key Laboratory of Nuclear Reactor Technology,Nuclear Power Institute of China,Chengdu 610213,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>综述将钼铼合金的缺陷团簇、铼偏聚和析出与宏观硬化、脆化及肿胀联系起来。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>同时梳理缺陷演化与力学退化两类证据。</li></ul></section>
+        <section><h3>不足</h3><ul><li>不同剂量和温度的试验数据需分层比较。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>在Mechanical中分别引入强度变化和体积应变，检查两项对约束应力的贡献。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>辐照肿胀<small>irradiation swelling</small></h4><p>辐照引起的体积增长，文中关联空洞演化。</p><p class="context"><b>本文语境</b> 同时梳理缺陷演化与力学退化两类证据。</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>钼铼合金凭借其优异的高温力学性能、耐腐蚀性能和加工性能,成为高温核反应堆堆芯结构材料及燃料包壳材料的候选材料之一。然而,钼铼合金在强辐照环境下面临显著的辐照硬化和脆化现象,严重地制约了它在高温堆内的应用。更关键的是,辐照肿胀和蠕变行为进一步加剧了材料失效的风险,导致体积膨胀和结构失稳,威胁反应堆的安全性和寿命。微观上,辐照产生大量缺陷团簇,后续演化形成位错环和空洞,同时辐照诱导偏析作用导致铼元素向缺陷势阱处偏聚形成第二相粒子,严重影响着钼铼合金的宏观性能;宏观上,低辐照剂量即可引发显著的力学性能劣化,表现为屈服强度大幅升高、延伸率急剧下降及韧脆转变温度大幅升高。系统地综述了近几十年钼铼合金辐照性能微观层面与宏观层面的研究进展,对钼铼合金中的微观缺陷演化,以及钼铼合金的辐照硬化和脆化行为、辐照蠕变行为和辐照肿胀行为进行了介绍。同时,分析了钼铼合金辐照损伤与微观辐照缺陷演化之间的联系与机制。最后,对钼铼合金的辐照研究工作进行了总结与展望,以期为钼铼合金的设计优化和实际入堆应用提供理论参考。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204834703" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204834703" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="压水堆燃料包壳crud沉积机制、影响因素及监测技术研究进展  包壳沉积 中国材料进展 · 2026 · 康翼遥 张兹瑜 吴欣强 谭季波
+kang yiyao;zhang ziyu;wu xinqiang;tan jibo(institute of metal research,chinese academy of sciences,shenyang 110016,china;college of materials science and engineering,university of science and technology of china,hefei 230026,china) 2026年刊，首次上线日期未核 腐蚀产物沉积物 crud 包壳表面的腐蚀产物聚集层，影响局部换热。 把水化学、气泡动力学与声发射监测放到同一沉积演化过程中。">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>包壳沉积</span><span>2026年刊，首次上线日期未核</span></div>
+          <h2>压水堆燃料包壳CRUD沉积机制、影响因素及监测技术研究进展</h2>
+          
+          <p class="meta">中国材料进展 · 2026 · 康翼遥 张兹瑜 吴欣强 谭季波
+KANG Yiyao;ZHANG Ziyu;WU Xinqiang;TAN Jibo(Institute of Metal Research,Chinese Academy of Sciences,Shenyang 110016,China;College of Materials Science and Engineering,University of Science and Technology of China,Hefei 230026,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>综述串联腐蚀产物吸附、成核、沸腾剥离以及沉积对热阻与轴向功率偏移的影响。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>把水化学、气泡动力学与声发射监测放到同一沉积演化过程中。</li></ul></section>
+        <section><h3>不足</h3><ul><li>孔隙率与厚度均能改变有效热阻，仅凭壁温难以独立确定。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>开展先进包壳评价、多场耦合、原位监测与智能预测。</li></ul><b>分析推导</b><ul><li>联合质量增量与温差约束沉积层热阻，留出水化学条件。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>腐蚀产物沉积物<small>CRUD</small></h4><p>包壳表面的腐蚀产物聚集层，影响局部换热。</p><p class="context"><b>本文语境</b> 把水化学、气泡动力学与声发射监测放到同一沉积演化过程中。</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>压水堆燃料包壳表面形成的污垢(CRUD)会显著影响燃料包壳传热、腐蚀及堆芯中子学特性,是影响核电站长期安全稳定运行的重要因素。系统综述了近年来CRUD沉积机制、影响因素及监测技术等方面的研究进展。首先介绍了CRUD的来源、形成过程及其对传热、CRUD诱导局部腐蚀和轴向功率偏移等的影响。随后从腐蚀产物释放及吸附,CRUD形核、生长及其中的传热传质、流体剪切和气泡动力学诱导剥离等方面归纳了CRUD沉积与演化的主要机理,并总结了DLVO理论、沉积-去除竞争模型及多物理场耦合模型的发展。总结了材料、水化学及热工参数对CRUD沉积行为的影响,主要包括包壳成分和表面特性、过冷核态沸腾、热流密度、冷却剂流速以及水化学参数(如pH值、溶解氧、溶解氢和Zn注入量)对CRUD沉积的成核、生长和去除过程的影响。最后,综述了声发射及流体力学计算数值模拟技术在CRUD沉积在线监测和预测中的研究进展,并对事故容错燃料包壳材料、多尺度多物理场耦合模拟、原位实时监测以及智能化预测技术的发展方向进行了展望。归纳了CRUD沉积与演化的主要规律,分析了现有研究中存在的问题,并对先进包壳材料适应性评价、多物理场模拟及智能原位监测预测等方向进行了展望,可为CRUD沉积机理研究、沉积行为调控及先进燃料包壳设计提供参考。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204834696" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204834696" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article></div><div class="empty" id="empty">没有找到匹配的文献。</div><aside class="method"><strong>阅读说明</strong><br>本页依据公开题录和摘要判断研究内容，提炼核心观点、创新点、不足与未来方向；“参数提醒”标出适合进一步下载全文并提取结构参数的文献。研究判断属于摘要证据上的分析推导，引用或开展工程分析前，请回到 DOI 或来源页面核对原文。<p>12月12日核能关注分组核对5页，全部期刊分组切换未完成。维普沿用12月10日43组查询，12日展开详情。英文DOI与题名经Crossref匹配，按题名、来源地址和DOI跨历史去重。仅据摘要研读，作者跟踪8条中未发现符合条件的新增材料论文。</p></aside></main>
+  <script>
+    const buttons=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('.paper-card')],search=document.querySelector('#search'),empty=document.querySelector('#empty');let filter='all';
+    function update(){const q=search.value.trim().toLowerCase();let shown=0;cards.forEach(c=>{const ok=(filter==='all'||c.dataset.source===filter)&&(!q||c.dataset.search.includes(q));c.hidden=!ok;if(ok)shown++});empty.style.display=shown?'none':'block'}
+    buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;update()}));search.addEventListener('input',update);
+    document.querySelector('#share').addEventListener('click',async()=>{const data={title:document.title,text:'先进反应堆每日文献阅读',url:location.href};if(navigator.share){await navigator.share(data)}else{await navigator.clipboard.writeText(location.href);const b=document.querySelector('#share');b.textContent='链接已复制';setTimeout(()=>b.textContent='分享本页',1800)}});
+  </script>
+</body></html>

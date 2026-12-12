@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="2026-12-03 先进反应堆每日文献阅读：X-MOL 英文文献与维普中文文献双语摘要、核心观点、创新点、不足和未来方向。">
+  <meta name="theme-color" content="#071827">
+  <title>2026-12-03 先进反应堆文献阅读</title>
+  <style>
+    :root{--ink:#e8f4f5;--muted:#93aeb5;--bg:#04111c;--panel:#0a2030;--line:#173c4d;--cyan:#59d9df;--blue:#3b82f6;--gold:#f6c85f;--paper:#f4fbfa;--dark:#08202c}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 82% -5%,#123c50 0,transparent 36%),var(--bg);color:var(--ink);font:15px/1.75 Inter,"PingFang SC","Microsoft YaHei",sans-serif}
+    a{color:inherit} .shell{width:min(1180px,calc(100% - 32px));margin:auto}
+    .hero{padding:72px 0 48px;border-bottom:1px solid var(--line)} .eyebrow{color:var(--cyan);font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    h1{font-size:clamp(36px,6vw,70px);line-height:1.05;max-width:900px;margin:14px 0 20px;letter-spacing:-.04em} .lede{max-width:760px;color:#bcd0d4;font-size:18px}
+    .stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px} .stat strong{font-size:30px;display:block;color:white} .stat span{color:var(--muted)}
+    .toolbar{position:sticky;top:0;z-index:9;background:rgba(4,17,28,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .toolbar .shell{display:flex;gap:10px;align-items:center;padding:12px 0;flex-wrap:wrap} button,.search{border:1px solid var(--line);background:#0b2434;color:var(--ink);border-radius:999px;padding:10px 15px;font:inherit}
+    button{cursor:pointer;font-weight:700} button.active{background:var(--cyan);color:#032029;border-color:var(--cyan)} .share{margin-left:auto;background:transparent}
+    .search{min-width:240px;flex:1;outline:none} .search:focus{border-color:var(--cyan)}
+    main{padding:36px 0 80px} .paper-card{background:var(--paper);color:var(--dark);border-radius:18px;padding:26px;margin:0 0 20px;box-shadow:0 10px 35px rgba(0,0,0,.18)}
+    .paper-head{display:grid;grid-template-columns:58px 1fr;gap:16px} .number{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--dark);color:var(--cyan);font-weight:900}
+    h2{font-size:24px;line-height:1.35;margin:8px 0 4px} .title-en{color:#4b6269;font-family:Georgia,serif;font-size:16px;margin:0 0 5px} .meta{color:#5f747b;margin:5px 0;font-size:13px}
+    .chips{display:flex;gap:7px;flex-wrap:wrap} .chips span{background:#dceff0;color:#155362;border-radius:999px;padding:3px 9px;font-size:12px;font-weight:700}
+    .analysis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0} .analysis-grid section{background:white;border:1px solid #d9e8e8;border-radius:12px;padding:15px 18px}
+    h3{margin:0 0 7px;font-size:15px;color:#0c6170} ul{margin:0;padding-left:20px} li+li{margin-top:5px} .muted{color:#657a80}
+    .parameter-alert{border-left:4px solid var(--gold);background:#fff5d9;padding:10px 13px;margin:12px 0;border-radius:0 8px 8px 0}
+    .glossary{margin:22px 0;padding:18px;border:1px solid #c9dfdd;border-radius:14px;background:#edf8f6} .glossary>h3{font-size:17px;margin-bottom:12px} .term-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px} .term{background:white;border:1px solid #d7e7e5;border-radius:10px;padding:13px 14px} .term h4{margin:0 0 7px;color:#0a6470;font-size:15px} .term h4 small{display:block;color:#668087;font-weight:500;font-size:12px;margin-top:2px} .term p{margin:5px 0;font-size:14px} .term .context{color:#536c73} .term .context b{color:#0a6470;margin-right:4px}
+    .research{margin:54px 0 0;padding-top:42px;border-top:1px solid var(--line)} .research>h2{font-size:clamp(30px,5vw,48px);color:white;margin:8px 0} .research-lede{max-width:900px;color:#bed1d5;font-size:17px} .opportunity{margin:18px 0;padding:24px;background:#0b2434;border:1px solid #1c4c5f;border-radius:18px} .opportunity-head{display:flex;gap:14px;align-items:center} .opportunity-head span{flex:none;background:var(--gold);color:#352a08;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:900} .opportunity-head h3{margin:0;color:white;font-size:22px} .opportunity-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px} .opportunity-grid section{background:#102d3e;border-radius:12px;padding:15px 18px} .opportunity h4{color:var(--cyan);margin:0 0 7px} .opportunity p,.opportunity li{color:#c3d6da} .opportunity details{border-top-color:#1d4a5c} .evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px} .research-note{color:#91abb1;font-size:13px;margin-top:18px} .web-research{border-top-color:var(--cyan)} .web-opportunity{border-color:#287489} .priority-change{margin:12px 0 0;color:#9fd4d9!important} .priority-change b{color:var(--gold);margin-right:6px} .source-list{padding-left:21px} .source-list li{margin-bottom:12px} .source-list a{color:var(--cyan);font-weight:800;text-decoration:none} .source-list p{margin:3px 0 0}
+    details{border-top:1px solid #cfdfdf;margin-top:18px;padding-top:14px} summary{cursor:pointer;color:#116978;font-weight:800} .abstracts{display:grid;grid-template-columns:1fr 1fr;gap:22px;padding-top:15px} .abstracts p{margin:0;text-align:justify}
+    footer{display:flex;gap:14px;align-items:center;border-top:1px solid #cfdfdf;margin-top:18px;padding-top:13px;color:#64777c;font-size:13px} footer a{font-weight:800;color:#0b697a;text-decoration:none} footer span{margin-left:auto}
+    .method{margin-top:42px;border:1px solid var(--line);border-radius:14px;padding:22px;color:#b8cdd1} .empty{display:none;text-align:center;padding:70px 0;color:var(--muted)}
+    @media(max-width:720px){.hero{padding-top:46px}.shell{width:min(100% - 22px,1180px)}.share{margin-left:0}.search{order:3;flex-basis:100%}.paper-card{padding:18px}.paper-head{grid-template-columns:1fr}.number{width:38px;height:38px}.analysis-grid,.abstracts,.opportunity-grid,.evidence-grid{grid-template-columns:1fr}footer{flex-wrap:wrap}footer span{margin-left:0;width:100%}}
+    @media print{.toolbar{display:none}body{background:white;color:#111}.hero{color:#111}.paper-card{box-shadow:none;border:1px solid #bbb;break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <header class="hero"><div class="shell"><div class="eyebrow">Daily Reactor Literature Brief</div><h1>先进反应堆<br>每日文献阅读</h1><p class="lede">聚焦地面动力堆、热管堆、气冷堆、燃料碎片/碎片床与核—热—力多物理场耦合，面向反应堆热工安全及 ANSYS 热工结构仿真的中英文摘要研读。</p><div class="stats"><div class="stat"><strong>2026-12-03</strong><span>本期日期</span></div><div class="stat"><strong>2</strong><span>X-MOL 英文文献</span></div><div class="stat"><strong>2</strong><span>维普中文文献</span></div></div></div></header>
+  <nav class="toolbar"><div class="shell"><button class="active" data-filter="all">全部 4</button><button data-filter="xmol">X-MOL 2</button><button data-filter="cqvip">维普 2</button><input class="search" id="search" placeholder="搜索题目、方向、期刊或作者" aria-label="搜索文献"><button class="share" id="share">分享本页</button></div></nav>
+  <main class="shell"><aside class="method">2026-12-03 回溯补报，实际审读日期为2026年12月12日。英文2篇、中文2篇。距当期目标下限还差英文8篇、中文3篇。英文按近30天来源日期筛选，中文按维普刊年核对。</aside><div id="papers">
+    <article class="paper-card" data-source="xmol" data-search="peluit球床堆失压失去强迫冷却分析 monte carlo transport-coupled quasi-static thermal–hydraulic analysis of dlofc in peluit reactor under rccs failure and alternative siting conditions 气冷堆余热排出 annals of nuclear energy · 2026-12-03 · ahmad muzaki mabruri, zaki su’ud, nuri trianti, topan setiadipura, ratna dewi syarifah 近30天未读回溯 反应堆腔室冷却系统 reactor cavity cooling system 通过堆腔边界排热，文中比较其运行和失效情形。 交叉考察布置位置与腔室冷却可用性。">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>气冷堆余热排出</span><span>近30天未读回溯</span></div>
+          <h2>PeLUIt球床堆失压失去强迫冷却分析</h2>
+          <p class="title-en">Monte Carlo transport-coupled quasi-static thermal–hydraulic analysis of DLOFC in PeLUIt reactor under RCCS failure and alternative siting conditions</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-12-03 · Ahmad Muzaki Mabruri, Zaki Su’ud, Nuri Trianti, Topan Setiadipura, Ratna Dewi Syarifah</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>蒙卡耦合二维准静态模型给出燃料峰值888.4℃，腔室冷却失效时内层混凝土最先超过文中限值。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>交叉考察布置位置与腔室冷却可用性。</li></ul></section>
+        <section><h3>不足</h3><ul><li>轴对称假设和混凝土导热率影响局部判断。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>用三维局部模型检查周向不均匀边界下的温升。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。轴对称假设和混凝土导热率影响局部判断。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>反应堆腔室冷却系统<small>reactor cavity cooling system</small></h4><p>通过堆腔边界排热，文中比较其运行和失效情形。</p><p class="context"><b>本文语境</b> 交叉考察布置位置与腔室冷却可用性。</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>失压失去强迫冷却（DLOFC）是球床反应堆被动散热面临的一项严重事故。本研究开发了一种耦合蒙特卡罗中子学和准静态二维R-Z热工水力学框架，用于评估在DLOFC条件下，反应堆腔体冷却系统（RCCS）运行状态和失效状态下的PeLUIt反应堆，并考虑了地上和地下两种堆址。在稳态下，活性堆芯的温度偏差低于THERMIX-KONVEK和TINTE模型的10%，反射层相对实验数据的温度偏差最大为7.65%。在DLOFC过程中，预测的100小时燃料温度分别与PANGU-DAYU和PEBBED模型的偏差为2.65%和4.58%。所有情况下，燃料峰值温度均为888.4℃，远低于1230℃的限值。在RCCS运行状态下，所有部件的温度在400小时内均保持在限值以下。在反应堆腔室冷却系统（RCCS）失效的情况下，反应堆内混凝土、反应堆压力容器和堆芯筒分别在约3.5小时、137小时和305小时后超过了事故极限温度。选址主要影响外层混凝土表面，其在地下的温度高达93.7℃，而地上温度仅为46.3℃，反应堆压力容器和内层混凝土的温度差异小于1.1℃。敏感性分析表明，衰变热、初始功率和混凝土导热系数是主要影响因素。这些结果证实，RCCS是失压失去强迫冷却（DLOFC）的主要被动散热途径，因此其冗余设计至关重要，以确保不会出现因同一原因导致的RCCS装置同时失效的情况。</p></div>
+          <div><h3>English abstract</h3><p lang="en">Depressurized Loss of Forced Cooling (DLOFC) is a severe accident scenario challenging passive heat removal in pebble bed reactors. This study develops a coupled Monte Carlo neutronics and quasi-static 2D R–Z thermal–hydraulic framework to evaluate the PeLUIt under DLOFC with an operational and a failed Reactor Cavity Cooling System (RCCS), for above-ground and underground siting. In the steady state, temperature deviations were below 10% from THERMIX-KONVEK and TINTE in the active core and at most 7.65% from experimental data in the reflector. During DLOFC, the predicted fuel temperature at 100 h deviated by 2.65% and 4.58% from PANGU-DAYU and PEBBED, respectively. The peak fuel temperature of 888.4 °C remained far below the 1230 °C limit in all cases. With the RCCS operational, all components remained below their temperature limits over 400 h. Under RCCS failure, the inner concrete, reactor pressure vessel and core barrel exceeded their accident limits after about 3.5 h, 137 h and 305 h, respectively. Siting mainly affected the outer concrete surface, which reached 93.7 °C underground compared with 46.3 °C above ground, while the RPV and inner concrete temperatures differed by less than 1.1 °C. Sensitivity analysis identified the decay heat, initial power and concrete thermal conductivity as the dominant parameters. These results confirm that the RCCS is the principal passive heat removal path during DLOFC, making its redundancy a critical design requirement so that no common-cause failure can disable all RCCS trains simultaneously.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2129707104561889280" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.113033" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2129707104561889280" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="xmol" data-search="微型中子源堆失冷后的空气排热试验 experimental and analytical investigation of decay heat removal by air cooling in mnsr during loss-of-coolant accident scenario 余热排出 annals of nuclear energy · 2026-12-01 · yasser abbassi, javad mokhtari, ehsan boustani, mohammad hosein choopan dastjerdi 近30天未读回溯 衰变热 decay heat 停堆后放射性衰变持续释放的热量，文中通过电加热模拟。 用时变电加热复现衰变热并检验自然对流估算。">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>余热排出</span><span>近30天未读回溯</span></div>
+          <h2>微型中子源堆失冷后的空气排热试验</h2>
+          <p class="title-en">Experimental and analytical investigation of decay heat removal by air cooling in MNSR during loss-of-coolant accident scenario</p>
+          <p class="meta">Annals of Nuclear Energy · 2026-12-01 · Yasser Abbassi, Javad Mokhtari, Ehsan Boustani, Mohammad Hosein Choopan Dastjerdi</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>电加热棒峰温约90℃，解析与实验差异小于5%，不利组合下模型峰值134℃。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>用时变电加热复现衰变热并检验自然对流估算。</li></ul></section>
+        <section><h3>不足</h3><ul><li>134℃来自参数组合计算，外推取决于边界和热容。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>摘要未明确列出后续研究计划。</li></ul><b>分析推导</b><ul><li>用瞬态热模型独立检查峰温和到峰时间。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。134℃来自参数组合计算，外推取决于边界和热容。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>衰变热<small>decay heat</small></h4><p>停堆后放射性衰变持续释放的热量，文中通过电加热模拟。</p><p class="context"><b>本文语境</b> 用时变电加热复现衰变热并检验自然对流估算。</p></div></div></section>
+      <details>
+        <summary>展开中英文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>本研究探讨了在完全失冷事故工况下，空气冷却能否有效去除微型中子源反应堆（MNSR）堆芯的衰变热。设计并制造了一个与MNSR堆芯几何形状完全相似的实验测试段，并使用电加热棒模拟衰变热的产生。通过控制输入功率，使其与中子学计算得到的衰变热分布曲线保持一致，并使用校准后的热电偶测量温度。结果表明，燃料棒温度在几分钟内达到约90℃的峰值后趋于稳定，远低于燃料的共晶温度。为了补充实验结果，建立了理论关联式，其中引入了基于瑞利-普朗特方程的努塞尔特关联式估算的传热系数。分析模型与实验测量结果的差异小于5%。此外，还对传热系数、衰变热不确定性和燃料比热容进行了敏感性分析。即使在最坏情况下的参数组合中，预测的最高温度也保持在 134 °C，远低于安全阈值，这表明在设计扩展条件下，空气冷却可以为 MNSR 提供安全的衰变热移除方法。</p></div>
+          <div><h3>English abstract</h3><p lang="en">This study investigates the capability of air cooling to remove decay heat from the Miniature Neutron Source Reactor (MNSR) core under a complete loss-of-coolant accident scenario. An experimental test section was designed and fabricated with full geometric similarity to the MNSR core, using electrically heated rods to simulate decay heat generation. The power input was controlled to follow the decay heat profile obtained from neutronic calculations, and temperatures were measured using calibrated thermocouples. The results showed that fuel rod temperatures reached a maximum of about 90 °C within several minutes before stabilizing, well below the eutectic limit of the fuel. To complement the experiments, theoretical correlations were developed, incorporating heat transfer coefficients estimated from Rayleigh–Prandtl-based Nusselt correlations. The comparison between the analytical model and experimental measurement shows a difference of less than 5 %. A sensitivity analysis on heat transfer coefficients, decay heat uncertainty, and fuel heat capacity was performed. Even in worst-case parametric combinations, the maximum predicted temperature remained at 134 °C, significantly below safety thresholds, and it demonstrates that air cooling can provide a safe means of decay heat removal in MNSR during this design extension condition.</p></div>
+        </div>
+      </details>
+      <p class="meta"><b>全文PDF：</b>未找到可下载的合法开放 PDF</p>
+      <footer><a href="https://www.x-mol.com/paper/2128833133922582528" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://doi.org/10.1016/j.anucene.2026.113091" target="_blank" rel="noopener">DOI ↗</a> <a href="https://www.x-mol.com/paper/2128833133922582528" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="移动式气冷微堆燃气轮机发电系统功率调节瞬态特性研究  气冷微堆 核技术 · 2026 · 杨逸豪 张恺 郭荃鑫 王成龙 田文喜
+yang yihao;zhang kai;guo quanxin;wang chenglong;tian wenxi(school of nuclear science and technology,xi&#x27;an jiaotong university,xi&#x27;an 710049,china) 2026年刊，首次上线日期未核 热惯性 thermal inertia 储热使系统响应滞后，本文关注输出功率的峰值时刻。 将堆芯热惯性一直追踪到动力涡轮输出。">
+      <header class="paper-head">
+        <span class="number">01</span>
+        <div>
+          <div class="chips"><span>气冷微堆</span><span>2026年刊，首次上线日期未核</span></div>
+          <h2>移动式气冷微堆燃气轮机发电系统功率调节瞬态特性研究</h2>
+          
+          <p class="meta">核技术 · 2026 · 杨逸豪 张恺 郭荃鑫 王成龙 田文喜
+YANG Yihao;ZHANG Kai;GUO Quanxin;WANG Chenglong;TIAN Wenxi(School of Nuclear Science and Technology,Xi&#x27;an Jiaotong University,Xi&#x27;an 710049,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>GTM-TAP与HTRE-3试验相比，关键量最大误差5.50%，升功率模拟中输出峰值滞后反应性峰值约32秒。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>将堆芯热惯性一直追踪到动力涡轮输出。</li></ul></section>
+        <section><h3>不足</h3><ul><li>误差统计来自装置对照，32秒属于特定瞬态的计算值。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>结合热工状态预测补偿功率响应延迟。</li></ul><b>分析推导</b><ul><li>用独立阶跃记录区分燃料蓄热与涡轮响应时间。</li></ul></section>
+      </div>
+      <div class="parameter-alert">⚑ 精读时核对原文图表与边界条件。误差统计来自装置对照，32秒属于特定瞬态的计算值。</div>
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>热惯性<small>thermal inertia</small></h4><p>储热使系统响应滞后，本文关注输出功率的峰值时刻。</p><p class="context"><b>本文语境</b> 将堆芯热惯性一直追踪到动力涡轮输出。</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>移动式气冷微堆燃气轮机发电系统结合了核反应堆的高能量密度与开式布雷顿循环的结构紧凑性,是实现极端环境下应急供能与野外移动电源的理想形式。由于该系统缺乏配套仿真模拟程序,需建立物性库模型、堆芯物理热工模型、燃气发生器及动力涡轮模型,开发燃气轮机微堆瞬态分析程序(Gas Turbine Microreactor Transient Analysis Program,GTM-TAP)并进行验证。通过与气冷堆热工实验装置(Heat Transfer Reactor Experiment No.3,HTRE-3)的实验数据对比发现,关键参数最大相对误差为5.50%,全系统平均相对误差为1.98%,验证了模型的准确性与程序的可靠性。仿真结果表明:该系统具有显著热惯性;在升功率过程中,输出功率峰值滞后于反应性峰值约32 s;在降功率过程中,输出功率在经历短暂的惯性缓冲后迅速下降,且其谷值出现时间早于堆芯热功率,随后受燃料余热影响缓慢趋于稳态。研究指出,在执行负荷调节任务时,控制指令需超前下达,并结合热工状态预测以补偿传递延迟,该结论可为移动核电源控制策略的制定提供理论依据。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204915858" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204915858" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article>
+    <article class="paper-card" data-source="cqvip" data-search="先进非轻水反应堆严重事故定义、评价与管理技术研究  先进堆安全评价 核安全 · 2026 · 李天泽 莫晨枫 杨志义 依岩 种毅敏 张佳佳
+li tianze;mo chenfeng;yang zhiyi;yi yan;chong yimin;zhang jiajia(nuclear and radiation safety center,ministry of ecology and environment,beijing 100082,china) 2026年刊，首次上线日期未核 设计扩展工况 design extension conditions 设计中进一步考察的复杂工况，文中讨论如何适配不同堆型。 提出按均匀与非均匀堆芯分类的判据框架。">
+      <header class="paper-head">
+        <span class="number">02</span>
+        <div>
+          <div class="chips"><span>先进堆安全评价</span><span>2026年刊，首次上线日期未核</span></div>
+          <h2>先进非轻水反应堆严重事故定义、评价与管理技术研究</h2>
+          
+          <p class="meta">核安全 · 2026 · 李天泽 莫晨枫 杨志义 依岩 种毅敏 张佳佳
+LI Tianze;MO Chenfeng;YANG Zhiyi;YI Yan;CHONG Yimin;ZHANG Jiajia(Nuclear and Radiation Safety Center,Ministry of Ecology and Environment,Beijing 100082,China)</p>
+          <p class="meta">回溯补充（以来源年份/日期为准）</p><p class="meta">12月12日实际审读，按来源刊年或页面日期回溯归档。</p>
+        </div>
+      </header>
+      <div class="analysis-grid">
+        <section><h3>核心观点</h3><ul><li>作者按堆芯结构与屏障失效后果比较非轻水堆严重事故评价路径。</li></ul></section>
+        <section><h3>创新点</h3><ul><li>提出按均匀与非均匀堆芯分类的判据框架。</li></ul></section>
+        <section><h3>不足</h3><ul><li>文中剂量数字属于论文提案，具体适用性取决于监管体系。</li></ul></section>
+        <section><h3>未来方向</h3><b>作者展望</b><ul><li>强化堆型特有现象试验并完善专用分析与标准体系。</li></ul><b>分析推导</b><ul><li>选取公开案例比较不同定义对同一后果分级的影响。</li></ul></section>
+      </div>
+      
+      <section class="glossary"><h3>专有名词解释</h3><div class="term-grid"><div class="term"><h4>设计扩展工况<small>design extension conditions</small></h4><p>设计中进一步考察的复杂工况，文中讨论如何适配不同堆型。</p><p class="context"><b>本文语境</b> 提出按均匀与非均匀堆芯分类的判据框架。</p></div></div></section>
+      <details>
+        <summary>查看中文摘要</summary>
+        <div class="abstracts">
+          <div><h3>中文摘要</h3><p>【目的】当前高温气冷堆、熔盐堆、钠冷快堆、铅冷快堆等先进非轻水反应堆技术快速发展,其燃料形态、冷却剂特性与堆芯结构与传统压水堆存在本质差异。基于“堆芯熔化”建立的传统严重事故定义与分析框架已无法完全适配多元堆型的安全评价需求,且国际范围内尚未形成统一的严重事故定义与技术标准,直接沿用压水堆体系难以准确表征先进堆事故风险,也无法支撑安全设计审评与监管决策。本文旨在构建适配先进堆技术特性的严重事故定义与验收准则体系,梳理事故评价与管理的核心技术要点,为我国先进核能安全监管提供统一技术支撑。【方法】本文系统梳理压水堆设计扩展工况与严重事故的技术发展脉络,整合美国核能研究所风险指引型执照基准方法、第四代核能系统国际论坛分堆型安全设计准则以及国际原子能机构非水冷堆严重事故专项会议的最新研究成果;基于均匀堆芯与非均匀堆芯的结构差异对比国际定义的共识与分歧,从确定论安全分析、概率安全评价、事故管理体系构建三个维度,归纳提炼适配先进堆特性的严重事故评价与管理技术路径。【结果】研究提炼出国际先进堆严重事故定义的共性特征,提出基于堆芯结构类型的分类式严重事故定义体系:非均匀堆芯型先进堆沿用两级设计扩展工况划分,明确两类工况下非居住区边界公众有效剂量限值分别为10 mSv与50 mSv;均匀堆芯型先进堆结合事故发生频率梯度设定放射性后果限值,同时规定所有堆型中有效剂量超过50 mSv的事故序列需在设计上予以实际消除。本文厘清了四类主流先进堆的特有事故现象与研究重点,明确了严重事故管理指南的编制原则与实施框架。【结论】先进非轻水反应堆的严重事故判定逻辑需突破传统“堆芯熔化”的物理形态限制,转向以安全屏障失效程度与放射性后果水平为核心的判定标准。本文提出的分类式定义体系可覆盖当前主流先进堆型,能够为安全审评提供统一技术参照。未来需深化各堆型特有事故机理的试验验证,完善专用分析方法与标准体系,持续强化风险指引型方法的审评应用,保障我国先进核能技术安全高质量发展。</p></div>
+          
+        </div>
+      </details>
+      
+      <footer><a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204788872" target="_blank" rel="noopener">查看来源 ↗</a> <a href="https://qikan.cqvip.com/Qikan/Article/Detail?id=7204788872" target="_blank" rel="noopener">摘要核验 ↗</a><span>依据摘要研读 · 未阅读全文</span></footer>
+    </article></div><div class="empty" id="empty">没有找到匹配的文献。</div><aside class="method"><strong>阅读说明</strong><br>本页依据公开题录和摘要判断研究内容，提炼核心观点、创新点、不足与未来方向；“参数提醒”标出适合进一步下载全文并提取结构参数的文献。研究判断属于摘要证据上的分析推导，引用或开展工程分析前，请回到 DOI 或来源页面核对原文。<p>12月12日核能关注分组核对5页，全部期刊分组切换未完成。维普沿用12月10日43组查询，12日展开详情。英文DOI与题名经Crossref匹配，按题名、来源地址和DOI跨历史去重。仅据摘要研读，作者跟踪8条中未发现符合条件的新增材料论文。</p></aside></main>
+  <script>
+    const buttons=[...document.querySelectorAll('[data-filter]')],cards=[...document.querySelectorAll('.paper-card')],search=document.querySelector('#search'),empty=document.querySelector('#empty');let filter='all';
+    function update(){const q=search.value.trim().toLowerCase();let shown=0;cards.forEach(c=>{const ok=(filter==='all'||c.dataset.source===filter)&&(!q||c.dataset.search.includes(q));c.hidden=!ok;if(ok)shown++});empty.style.display=shown?'none':'block'}
+    buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;update()}));search.addEventListener('input',update);
+    document.querySelector('#share').addEventListener('click',async()=>{const data={title:document.title,text:'先进反应堆每日文献阅读',url:location.href};if(navigator.share){await navigator.share(data)}else{await navigator.clipboard.writeText(location.href);const b=document.querySelector('#share');b.textContent='链接已复制';setTimeout(()=>b.textContent='分享本页',1800)}});
+  </script>
+</body></html>
